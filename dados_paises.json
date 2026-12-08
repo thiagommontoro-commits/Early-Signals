@@ -2093,19 +2093,19 @@
       {
         "titulo": "Export. p/ EUA",
         "icone": "🥑",
-        "tendencia": "estavel",
-        "direcao": "estavel",
-        "descricao": "Demanda externa resiliente ante Novembro, mas pressão de importações de carne sem aranceles afeta pecuaristas.",
-        "impactos": "Demanda por tratores e pulverizadores tende a ficar neutra devido às incertezas comerciais.",
-        "fonte": "AgroLatam"
+        "tendencia": "restritiva",
+        "direcao": "piorando",
+        "descricao": "Barreiras comerciais e sanitárias crescentes ante Novembro reduzem o fluxo de exportações.",
+        "impactos": "A retração nas vendas externas afeta a receita, levando produtores a adiar a aquisição de tratores e colheitadeiras.",
+        "fonte": "LatinUS, reporteagricola.cl"
       },
       {
         "titulo": "Escassez Hídrica",
         "icone": "🏜️",
         "tendencia": "negativo",
         "direcao": "piorando",
-        "descricao": "Seca severa reduziu colheitas de milho ante Novembro em regiões como Yecapixtla e Veracruz.",
-        "impactos": "Adiada a aquisição de colheitadeiras e plantadeiras pelo impacto negativo na renda.",
+        "descricao": "Ciclos agrícolas limitados por falta de água em regiões como Chihuahua agravam o cenário ante Novembro.",
+        "impactos": "A baixa disponibilidade hídrica freia o investimento em pulverizadores e plantadeiras de grande porte.",
         "fonte": "El Sol de México"
       },
       {
@@ -2113,148 +2113,147 @@
         "icone": "🌵",
         "tendencia": "estavel",
         "direcao": "estavel",
-        "descricao": "Mercado regional estável, com foco em manutenção da produção local e investimentos pontuais.",
-        "impactos": "Compra de tratores de média potência tende a ficar neutra ante Novembro.",
-        "fonte": "Mediatik"
+        "descricao": "Produção mantém ritmo estável ante o mês anterior, sem grandes variações nos insumos.",
+        "impactos": "Demanda neutra por tratores de média potência e equipamentos de pequeno porte.",
+        "fonte": "AgroLatam"
       },
       {
         "titulo": "Remessas/Agro Fam.",
         "icone": "👨‍👩‍👧‍👦",
         "tendencia": "positivo",
         "direcao": "melhorando",
-        "descricao": "Acordos de preços justos para café impulsionam a renda familiar ante Novembro.",
-        "impactos": "Acelera a busca por tratores de baixa potência e implementos menores.",
-        "fonte": "La Jornada"
+        "descricao": "Aportes estaduais e apoios a pequenos produtores superam os volumes de Novembro.",
+        "impactos": "Estimula a compra pontual de tratores de baixa potência e implementos leves.",
+        "fonte": "El Informador"
       },
       {
         "titulo": "Margens Produtor",
         "icone": "📊",
-        "tendencia": "incerto",
+        "tendencia": "negativo",
         "direcao": "piorando",
-        "descricao": "Queda de 16% na produção de grãos e baixos preços comprimem margens ante Novembro.",
-        "impactos": "Produtores tendem a adiar investimentos em colheitadeiras e tratores de alta potência.",
-        "fonte": "Imagen Radio"
+        "descricao": "Custos elevados de fertilizantes e restrições de crédito comprimem as margens ante Novembro.",
+        "impactos": "Produtores priorizam manutenção e adiam renovação de colheitadeiras e plantadeiras.",
+        "fonte": "AgroLatam, Debate"
       }
     ],
     "sintese_estrategica": {
-      "manchete": "Queda na produção de grãos e preços baixos pressionam margens, exigindo cautela no crédito.",
+      "manchete": "Crédito restrito e crise hídrica limitam investimentos em maquinário agrícola no México.",
       "termometro": "incerto",
-      "leitura": "O campo mexicano enfrenta o desafio de margens apertadas pela queda na produção de grãos e baixos preços, apesar do apoio pontual ao preço do café e milho. A escassez hídrica em algumas regiões limita o otimismo, enquanto restrições à importação de carne geram debate. Com isso, a demanda por máquinas deve oscilar entre adiamentos e investimentos pontuais.",
+      "leitura": "O aperto no financiamento rural e os altos custos de insumos, somados a restrições hídricas severas no norte, enfraquecem a confiança do produtor. Embora existam apoios governamentais pontuais, a cautela prevalece, adiando decisões de compra de novos tratores e colheitadeiras para o próximo semestre.",
       "riscos": [
-        "Queda de 16% na produção de grãos reduz o fluxo de caixa.",
-        "Problemas climáticos e seca severa em regiões produtoras.",
-        "Dificuldades de acesso ao crédito para produtores hortícolas."
+        "Aprofundamento da escassez de água em regiões produtoras-chave.",
+        "Falta de crédito estruturado para modernização da frota.",
+        "Barreiras sanitárias afetando exportações pecuárias."
       ],
       "oportunidades": [
-        "Acordos de preços justos para o café melhoram a renda regional.",
-        "Incentivos governamentais para comercialização de milho.",
-        "Projetos de energia solar e irrigação no setor agrícola."
+        "Programas estaduais de apoio à agricultura familiar.",
+        "Demanda por equipamentos eficientes no uso de água.",
+        "Financiamento alternativo para insumos."
       ],
       "monitorar": [
-        "Efeitos das chuvas de dezembro na campanha gruesa.",
-        "Decisões sobre importação de carne sem aranceles.",
-        "Evolução do crédito rural para a safra."
+        "Reabertura das exportações de gado em Sonora em 10 de dezembro.",
+        "Evolução das negociações sobre importação de carne até o meio de 2027."
       ]
     },
     "noticias": [
       {
         "tema": "Política & Eleições",
-        "id_noticia": "N6",
-        "titulo_noticia": "Presidenta Claudia Sheinbaum celebra acuerdo con Nestlé",
+        "id_noticia": "N3",
+        "titulo_noticia": "Destina Gobierno Estatal más de 15mdp en proyectos productivos",
         "tendencia_noticia": "positivo",
-        "corpo_noticia": "Governo federal e Nestlé firmam acordo para elevar o pagamento do quilo do café robusta a 53 pesos, beneficiando produtores mexicanos.",
+        "corpo_noticia": "Governo estadual injeta mais de 15 milhões de pesos em projetos produtivos em Tehuacán, impulsionando a economia local.",
         "relevancia": "media",
         "horizonte": "3-6 meses",
-        "por_que_importa": "O aumento na receita dos cafeicultores melhora a capacidade de investimento em pequenas máquinas e tratores de baixa potência.",
+        "por_que_importa": "Incentivos diretos melhoram o fluxo de caixa de pequenos produtores, estimulando investimentos localizados em mecanização leve.",
         "impacto_produtos": {
           "tratores": {
             "tendencia": "positivo",
-            "descricao": "Aumento na demanda por tratores de baixa potência.",
+            "descricao": "Demanda por unidades compactas para agricultura familiar.",
             "segmento_impactado": "Baixa Potência (<80cv)"
           },
           "colheitadeiras": {
             "tendencia": "incerto",
-            "descricao": "Demanda estável para o setor cafeeiro.",
+            "descricao": "Sem impacto direto nos projetos de menor escala.",
             "segmento_impactado": ""
           },
           "pulverizadores": {
-            "tendencia": "incerto",
-            "descricao": "Sem impacto direto imediato.",
-            "segmento_impactado": ""
+            "tendencia": "positivo",
+            "descricao": "Aumento na busca por pulverizadores de arrasto.",
+            "segmento_impactado": "De Arrasto"
           },
           "plantadeiras": {
             "tendencia": "incerto",
-            "descricao": "Sem impacto direto imediato.",
+            "descricao": "Demanda estável.",
             "segmento_impactado": ""
           }
         },
-        "url_noticia": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDRpbDF5U2M1em05S05COEFLbjdISmpTcGI2ano2RXJORGMtcE9LeVFwNnVQeGxFaDNKV1dpNkVVZU1sU2xVOE5tRVMwcjNpR3JXdXFWV2Q1SHpzNVBYZ2tNcEl1SXBWLW92cUVhLW1ld3pOaTNzYVEta1RaVVBFVVYtTXJJRkFKemgwR1FMX3IxdFVKVmptc1h4TkxFZkREZ2NlY0NDcXJNSDkzLTdCWm53cnZkQUJhMkJMWDEwcFkteF9jd3E4S0lTZDNwXzRJYndIdkFVX3NDQThLSEZ4N3k1Qks2YnRQODJEclJR?oc=5",
-        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi7gFBVV95cUxPRDRpbDF5U2M1em05S05COEFLbjdISmpTcGI2ano2RXJORGMtcE9LeVFwNnVQeGxFaDNKV1dpNkVVZU1sU2xVOE5tRVMwcjNpR3JXdXFWV2Q1SHpzNVBYZ2tNcEl1SXBWLW92cUVhLW1ld3pOaTNzYVEta1RaVVBFVVYtTXJJRkFKemgwR1FMX3IxdFVKVmptc1h4TkxFZkREZ2NlY0NDcXJNSDkzLTdCWm53cnZkQUJhMkJMWDEwcFkteF9jd3E4S0lTZDNwXzRJYndIdkFVX3NDQThLSEZ4N3k1Qks2YnRQODJEclJR?oc=5\" target=\"_blank\" rel=\"noopener\">CDMX · 03/12/2026</a>",
-        "data_publicacao": "2026-12-03"
+        "url_noticia": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOTy00S1Zaam1rRGQyeG5wVndONW9SbU81dlJyT2tPRFkzcFl3V1lOZVdqd2xISGVQX2tsRXdXeGpvNHZOTWpRV00wZW90ODZTbTR6TzNmcW9HcWRleWlIODJZQ2l1aG9DLU1yNS1XWHlpQlRGMURBMFN0Tk9ZalJ0WmhlV0M1NEkzWk16VUtCU3R1dU1nX041ejZSVmtoOFRVZnRCVERTZFdOVHpLRG5ELUVkUHZLSXY2eHc?oc=5",
+        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxOTy00S1Zaam1rRGQyeG5wVndONW9SbU81dlJyT2tPRFkzcFl3V1lOZVdqd2xISGVQX2tsRXdXeGpvNHZOTWpRV00wZW90ODZTbTR6TzNmcW9HcWRleWlIODJZQ2l1aG9DLU1yNS1XWHlpQlRGMURBMFN0Tk9ZalJ0WmhlV0M1NEkzWk16VUtCU3R1dU1nX041ejZSVmtoOFRVZnRCVERTZFdOVHpLRG5ELUVkUHZLSXY2eHc?oc=5\" target=\"_blank\" rel=\"noopener\">Ambas Manos · 07/12/2026</a>",
+        "data_publicacao": "2026-12-07"
       },
       {
         "tema": "Política Agrícola & Crédito",
-        "id_noticia": "N9",
-        "titulo_noticia": "El maíz mexicano recibe un impulso millonario",
-        "tendencia_noticia": "positivo",
-        "corpo_noticia": "Governo injeta recursos para comercializar 3,5 milhões de toneladas de milho, buscando aliviar a situação dos produtores locais diante de preços baixos.",
-        "relevancia": "alta",
-        "horizonte": "imediato",
-        "por_que_importa": "O aporte financeiro estabiliza o fluxo de caixa do milho, reduzindo inadimplências e permitindo a manutenção de planos de aquisição de máquinas.",
-        "impacto_produtos": {
-          "tratores": {
-            "tendencia": "positivo",
-            "descricao": "Estabilidade garante compra de tratores médios.",
-            "segmento_impactado": "Média Potência (80-170cv)"
-          },
-          "colheitadeiras": {
-            "tendencia": "positivo",
-            "descricao": "Suporte à comercialização favorece renovação de frota.",
-            "segmento_impactado": "Médio Porte (Classes 4-6)"
-          },
-          "pulverizadores": {
-            "tendencia": "incerto",
-            "descricao": "Demanda neutra.",
-            "segmento_impactado": ""
-          },
-          "plantadeiras": {
-            "tendencia": "incerto",
-            "descricao": "Demanda neutra.",
-            "segmento_impactado": ""
-          }
-        },
-        "url_noticia": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeE9nRzEyeEtBRHVGU2d1ZnU1Sl9kX1VxcXR3MHZqTm5EOTlZVU1tcEQ5OGVENjdLbW1ESGRoWklucGFZV0JZR0htNGY0ZGo5VnhFYXNRTVV0dmNlZVgzVGtCZEFGb0M1U2tZU2dMYldfLXhNUUhzX2xRbm1FcE0xbXREa1Uwa3NuTXpNb3l4SGNuQ3FrMFFyYnNwdWkzQTg3aDZvVDlCZDNlTUVXV2wwaXFQZzFWelZRa2lQdlRPYWtkdXJrOTI5dDlnMlpwa05BVXVBQWppRnJUR28?oc=5",
-        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi2wFBVV95cUxNeE9nRzEyeEtBRHVGU2d1ZnU1Sl9kX1VxcXR3MHZqTm5EOTlZVU1tcEQ5OGVENjdLbW1ESGRoWklucGFZV0JZR0htNGY0ZGo5VnhFYXNRTVV0dmNlZVgzVGtCZEFGb0M1U2tZU2dMYldfLXhNUUhzX2xRbm1FcE0xbXREa1Uwa3NuTXpNb3l4SGNuQ3FrMFFyYnNwdWkzQTg3aDZvVDlCZDNlTUVXV2wwaXFQZzFWelZRa2lQdlRPYWtkdXJrOTI5dDlnMlpwa05BVXVBQWppRnJUR28?oc=5\" target=\"_blank\" rel=\"noopener\">AgroLatam · 03/12/2026</a>",
-        "data_publicacao": "2026-12-03"
-      },
-      {
-        "tema": "Comércio Exterior & Geopolítica",
-        "id_noticia": "N14",
-        "titulo_noticia": "México restringe importaciones de carne y pone en riesgo exportaciones",
+        "id_noticia": "N8",
+        "titulo_noticia": "La falta de financiamiento frena la modernización del campo",
         "tendencia_noticia": "negativo",
-        "corpo_noticia": "Restrições às importações de carne geram debates e pressão sobre o mercado interno, afetando a relação comercial com parceiros como o Brasil.",
-        "relevancia": "media",
-        "horizonte": "3-6 meses",
-        "por_que_importa": "Incertezas regulatórias e comerciais afetam a confiança dos pecuaristas, retardando investimentos em infraestrutura e maquinário pecuário.",
+        "corpo_noticia": "A escassez de crédito adequado limita a modernização agrícola no México, reduzindo a competitividade do setor produtivo frente aos concorrentes globais.",
+        "relevancia": "alta",
+        "horizonte": "6-12 meses",
+        "por_que_importa": "Sem linhas de financiamento acessíveis, a aquisição de máquinas de alto valor agregado é paralisada.",
         "impacto_produtos": {
           "tratores": {
             "tendencia": "negativo",
-            "descricao": "Pecuaristas adiam compras de tratores.",
+            "descricao": "Queda na renovação de frotas de média e alta potência.",
+            "segmento_impactado": "Média Potência (80-170cv)"
+          },
+          "colheitadeiras": {
+            "tendencia": "negativo",
+            "descricao": "Adiamento de compras de grande porte.",
+            "segmento_impactado": "Grande Porte (Classes 7+)"
+          },
+          "pulverizadores": {
+            "tendencia": "negativo",
+            "descricao": "Retração na aquisição de autopropelidos.",
+            "segmento_impactado": "Autopropelido"
+          },
+          "plantadeiras": {
+            "tendencia": "negativo",
+            "descricao": "Baixa procura por plantadeiras de grande porte.",
+            "segmento_impactado": "Grande Porte (>20 linhas)"
+          }
+        },
+        "url_noticia": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWWt1NVVaUkFvLUtjNGdNNzNEYlVEXzd3V0VxNjBUVTljS2R3X2dCXzR6Rl9MeHB0dE9Ka3RrVHNlbUZDN2l1UGxCUy15M3V4WUl2alRta2hlT3gwaTFXRlktcjlhM0U5czBjMWloN3M4Rk1RdWFBLW1pZU5rajQ3Xzk1N2IwdVpGUlZxMXYwQ09WNERmUjhjNXRMenVhMnI5X3Q0Y0h5ZXVGLWMxMEdReWt5eXpCVkRGUi13OVU2ZUJXdjFUU3kyZmhNaF9vaUZibU1uVWNMQ3VZY2QxSGc?oc=5",
+        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi3gFBVV95cUxPWWt1NVVaUkFvLUtjNGdNNzNEYlVEXzd3V0VxNjBUVTljS2R3X2dCXzR6Rl9MeHB0dE9Ka3RrVHNlbUZDN2l1UGxCUy15M3V4WUl2alRta2hlT3gwaTFXRlktcjlhM0U5czBjMWloN3M4Rk1RdWFBLW1pZU5rajQ3Xzk1N2IwdVpGUlZxMXYwQ09WNERmUjhjNXRMenVhMnI5X3Q0Y0h5ZXVGLWMxMEdReWt5eXpCVkRGUi13OVU2ZUJXdjFUU3kyZmhNaF9vaUZibU1uVWNMQ3VZY2QxSGc?oc=5\" target=\"_blank\" rel=\"noopener\">Debate · 08/12/2026</a>",
+        "data_publicacao": "2026-12-08"
+      },
+      {
+        "tema": "Comércio Exterior & Geopolítica",
+        "id_noticia": "N17",
+        "titulo_noticia": "México restringe importaciones de carne y pone en riesgo exportaciones",
+        "tendencia_noticia": "negativo",
+        "corpo_noticia": "Novas restrições mexicanas à importação de carne geram atritos comerciais e ameaçam reciprocidade com parceiros globais.",
+        "relevancia": "media",
+        "horizonte": "3-6 meses",
+        "por_que_importa": "Incertezas no setor pecuário afetam o planejamento financeiro de médios e grandes produtores de grãos voltados à ração.",
+        "impacto_produtos": {
+          "tratores": {
+            "tendencia": "incerto",
+            "descricao": "Demanda cautelosa no setor pecuário.",
             "segmento_impactado": "Média Potência (80-170cv)"
           },
           "colheitadeiras": {
             "tendencia": "incerto",
-            "descricao": "Sem impacto.",
+            "descricao": "Sem impacto imediato.",
             "segmento_impactado": ""
           },
           "pulverizadores": {
             "tendencia": "incerto",
-            "descricao": "Sem impacto.",
+            "descricao": "Sem impacto direto.",
             "segmento_impactado": ""
           },
           "plantadeiras": {
             "tendencia": "incerto",
-            "descricao": "Sem impacto.",
+            "descricao": "Sem impacto direto.",
             "segmento_impactado": ""
           }
         },
@@ -2264,108 +2263,108 @@
       },
       {
         "tema": "Clima & Safra",
-        "id_noticia": "N10",
-        "titulo_noticia": "Producción de granos en México cae 16 % hacia 2026",
+        "id_noticia": "N19",
+        "titulo_noticia": "Campo chihuahuense tendrá otro ciclo agrícola limitado por agua",
         "tendencia_noticia": "negativo",
-        "corpo_noticia": "Relatório da GCMA aponta queda de 16% na produção nacional de grãos para 2026, impulsionada por fatores climáticos adversos e quebras de safra.",
+        "corpo_noticia": "Produtores em Chihuahua enfrentarão mais um ciclo agrícola restrito devido aos baixos níveis dos reservatórios de água.",
         "relevancia": "alta",
         "horizonte": "6-12 meses",
-        "por_que_importa": "A retração expressiva na colheita reduz drasticamente a renda dos produtores de grãos, levando ao adiamento generalizado na compra de novos maquinários pesados.",
+        "por_que_importa": "A redução da área plantada diminui drasticamente a necessidade de novas máquinas e implementos na região norte.",
         "impacto_produtos": {
           "tratores": {
             "tendencia": "negativo",
-            "descricao": "Retração na compra de tratores de alta potência.",
+            "descricao": "Redução na utilização e compra de tratores.",
             "segmento_impactado": "Alta Potência (>170cv)"
           },
           "colheitadeiras": {
             "tendencia": "negativo",
-            "descricao": "Forte queda na aquisição de colheitadeiras.",
+            "descricao": "Menor necessidade de colheita mecanizada em larga escala.",
             "segmento_impactado": "Grande Porte (Classes 7+)"
           },
           "pulverizadores": {
             "tendencia": "negativo",
-            "descricao": "Redução na demanda por autopropelidos.",
+            "descricao": "Redução de aplicações devido à menor área cultivada.",
             "segmento_impactado": "Autopropelido"
           },
           "plantadeiras": {
             "tendencia": "negativo",
-            "descricao": "Queda na busca por plantadeiras de grande porte.",
+            "descricao": "Queda na demanda por plantio de grande porte.",
             "segmento_impactado": "Grande Porte (>20 linhas)"
           }
         },
-        "url_noticia": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVTY3SzczTnV5d0xzQVBUN1pNalpnWTNmWVZiMnJLNjVUZEJhZVJVYXQ2RGNRdGx4ZkVxaHlBRFRfM3dScnNXV01zcEJxRjMyYjdwTkVvZVktRVZHbXpvU2hJZHJtbHB0Q2ppUEFraFBjVjYxVWVBRHpVMFRaQmpJSzh0OWFST1hISXNkdVpvMFjSAZYBQVVfeXFMUEdZNVl2LXhrbTU1N0lPbFppc3R6Y3JtMEpyMm9wQ001WGM2cmNJdWhjaDNWS012TDNuVkZ0Qm5BTWhteEFHNjlPNXhlenJHWURYQkVyTXpiTHNaOU5JZDVuV2d3Y25oSHoxQkU5bDIxV0psMzJsU3RDYUdaZkZSWThhZm9UUGF3N0M5OEdoc1JnZUZHeDBB?oc=5",
-        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMikAFBVV95cUxPVTY3SzczTnV5d0xzQVBUN1pNalpnWTNmWVZiMnJLNjVUZEJhZVJVYXQ2RGNRdGx4ZkVxaHlBRFRfM3dScnNXV01zcEJxRjMyYjdwTkVvZVktRVZHbXpvU2hJZHJtbHB0Q2ppUEFraFBjVjYxVWVBRHpVMFRaQmpJSzh0OWFST1hISXNkdVpvMFjSAZYBQVVfeXFMUEdZNVl2LXhrbTU1N0lPbFppc3R6Y3JtMEpyMm9wQ001WGM2cmNJdWhjaDNWS012TDNuVkZ0Qm5BTWhteEFHNjlPNXhlenJHWURYQkVyTXpiTHNaOU5JZDVuV2d3Y25oSHoxQkU5bDIxV0psMzJsU3RDYUdaZkZSWThhZm9UUGF3N0M5OEdoc1JnZUZHeDBB?oc=5\" target=\"_blank\" rel=\"noopener\">Imagen Radio · 03/12/2026</a>",
-        "data_publicacao": "2026-12-03"
+        "url_noticia": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM0hiZk1VMllSM2V6WXlGUkFyMWdRNnF3dzBfZGx0eG9hMTNuLXRrN0lFUzh5SExFQVpnMmZSMm5BNC0yQnRURHZQZld1RVlla0RKdGhjeVFBTThuZElQZENNMjIyTHZqbzlQOXpSR3E1dk1qWWdjWVJPWGRiX2o4eUt6LW1YWTdIRUcxcHJkZ1R3V1NMcUkwVXhVWXFtZDYxY0hPX1doTkcyMFdSRFFPZWY4Vkt3czhISUlMRTNmbEJJMldaWkdqQmp5WS10TkFiOTNMMTdndTV2R2h4dk5Z?oc=5",
+        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi3wFBVV95cUxNM0hiZk1VMllSM2V6WXlGUkFyMWdRNnF3dzBfZGx0eG9hMTNuLXRrN0lFUzh5SExFQVpnMmZSMm5BNC0yQnRURHZQZld1RVlla0RKdGhjeVFBTThuZElQZENNMjIyTHZqbzlQOXpSR3E1dk1qWWdjWVJPWGRiX2o4eUt6LW1YWTdIRUcxcHJkZ1R3V1NMcUkwVXhVWXFtZDYxY0hPX1doTkcyMFdSRFFPZWY4Vkt3czhISUlMRTNmbEJJMldaWkdqQmp5WS10TkFiOTNMMTdndTV2R2h4dk5Z?oc=5\" target=\"_blank\" rel=\"noopener\">El Sol de México · 08/12/2026</a>",
+        "data_publicacao": "2026-12-08"
       },
       {
         "tema": "Mercado & Produção",
-        "id_noticia": "N25",
-        "titulo_noticia": "Japón y Yucatán impulsan proyecto de bombeo solar",
+        "id_noticia": "N26",
+        "titulo_noticia": "México reanudará exportaciones de ganado el 10 de diciembre",
         "tendencia_noticia": "positivo",
-        "corpo_noticia": "Iniciativa conjunta entre Japão e Yucatán implementa sistema de bombeo solar para fortalecer a produção agrícola regional.",
-        "relevancia": "baixa",
-        "horizonte": "3-6 meses",
-        "por_que_importa": "Moderniza a infraestrutura agrícola local, abrindo espaço para investimentos em tecnologias associadas e pequenos equipamentos.",
-        "impacto_produtos": {
-          "tratores": {
-            "tendencia": "incerto",
-            "descricao": "Demanda estável.",
-            "segmento_impactado": ""
-          },
-          "colheitadeiras": {
-            "tendencia": "incerto",
-            "descricao": "Sem impacto.",
-            "segmento_impactado": ""
-          },
-          "pulverizadores": {
-            "tendencia": "incerto",
-            "descricao": "Sem impacto.",
-            "segmento_impactado": ""
-          },
-          "plantadeiras": {
-            "tendencia": "incerto",
-            "descricao": "Sem impacto.",
-            "segmento_impactado": ""
-          }
-        },
-        "url_noticia": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVl6QVkxd3AtSDNMWWVLandXcnBJak5sRXlNWXh1UmgyeEJxcF9aU2RuZEI3SlhYWGZ5WjhYYTREZGt6SHR2R3ViaHJnWS1VZEJ5X1p1ZzhkUU9HenkxekR5LWhvTXNwazJyelJvdzJxcUczakhBekNfM0VwTXZ1M3ZjM2llWndqT01TT1ZMZFBhMUFUMmtZN1c0dEwtcHpPRm95aFdLcm9Sdktrby1uVURoVjE1dw?oc=5",
-        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMitgFBVV95cUxNMVl6QVkxd3AtSDNMWWVLandXcnBJak5sRXlNWXh1UmgyeEJxcF9aU2RuZEI3SlhYWGZ5WjhYYTREZGt6SHR2R3ViaHJnWS1VZEJ5X1p1ZzhkUU9HenkxekR5LWhvTXNwazJyelJvdzJxcUczakhBekNfM0VwTXZ1M3ZjM2llWndqT01TT1ZMZFBhMUFUMmtZN1c0dEwtcHpPRm95aFdLcm9Sdktrby1uVURoVjE1dw?oc=5\" target=\"_blank\" rel=\"noopener\">Diario CAMBIO22 · 05/12/2026</a>",
-        "data_publicacao": "2026-12-05"
-      },
-      {
-        "tema": "Mercado & Produção",
-        "id_noticia": "N27",
-        "titulo_noticia": "México dona cuatro tractores a Unión de Reyes",
-        "tendencia_noticia": "positivo",
-        "corpo_noticia": "Governo mexicano realiza doação de quatro novos tratores para produtores em Cuba, evidenciando excedentes de fabricação ou cooperação internacional.",
-        "relevancia": "baixa",
+        "corpo_noticia": "Após alerta sanitário pontual em Sonora, o governo mexicano confirmou a retomada das exportações de gado para o dia 10 de dezembro.",
+        "relevancia": "media",
         "horizonte": "imediato",
-        "por_que_importa": "Demonstra capacidade industrial local, embora sem impacto estatístico relevante para o mercado interno de máquinas.",
+        "por_que_importa": "A rápida normalização sanitária evita danos prolongados à cadeia pecuária, preservando a liquidez dos produtores.",
         "impacto_produtos": {
           "tratores": {
-            "tendencia": "incerto",
-            "descricao": "Impacto restrito a doações internacionais.",
+            "tendencia": "positivo",
+            "descricao": "Retomada da confiança para investimentos em infraestrutura.",
             "segmento_impactado": "Média Potência (80-170cv)"
           },
           "colheitadeiras": {
             "tendencia": "incerto",
-            "descricao": "Sem impacto.",
+            "descricao": "Sem relação direta.",
             "segmento_impactado": ""
           },
           "pulverizadores": {
             "tendencia": "incerto",
-            "descricao": "Sem impacto.",
+            "descricao": "Sem relação direta.",
             "segmento_impactado": ""
           },
           "plantadeiras": {
             "tendencia": "incerto",
-            "descricao": "Sem impacto.",
+            "descricao": "Sem relação direta.",
             "segmento_impactado": ""
           }
         },
-        "url_noticia": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPRHJHSEF0ZXFqQ0NaNE1SRjZpeDV2dEVVdUZoWDBYbF9XUTRDTFVUSGoxNV9pRmJ4X2J0dkRPSTJ6SzZQdjhWeXFZZUx0Um9BSDFGM0RUbWZaUXhOVTlMYVZCSmxMUXhjUGpYRXZSMWdsaE5uNXZJR2tEMGJnZ2NrVQ?oc=5",
-        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMigAFBVV95cUxPRHJHSEF0ZXFqQ0NaNE1SRjZpeDV2dEVVdUZoWDBYbF9XUTRDTFVUSGoxNV9pRmJ4X2J0dkRPSTJ6SzZQdjhWeXFZZUx0Um9BSDFGM0RUbWZaUXhOVTlMYVZCSmxMUXhjUGpYRXZSMWdsaE5uNXZJR2tEMGJnZ2NrVQ?oc=5\" target=\"_blank\" rel=\"noopener\">Directorio Cubano · 04/12/2026</a>",
-        "data_publicacao": "2026-12-04"
+        "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1hQQlRaNU1VSjZ2STB2dmpULXR0LTdSOTZMb0d3OXBxM2NfekVKUTRHZDByV1E1eUw1cGdVbXdpUFU1dUduR3FwS0dyQVFVWG1oc19WLUlBNExTLUZkaG5OamxTV1ZqQkU3Ym5iZ3R4N3RZMk0wZy0tUlFjamJYWkNYSEpuNTZIdlVKV2pIOU8ydmJiNjBoWmhzVzZ5ZklKLXfSAZYBQVVfeXFMUC1NbUFCWURkSVJ2UnJhN0RFMWlBWXBySE0tWmtpbkQ1QjhOak9KeTI5a1daaURrWDE0X2dVTXJzRUdpWjJmWmdLU0hMUmNwLWRsVjlnY3hQM09GSUl0cWFhX1Zua3BZZE9zYkpXVFAyZV9CZHlCdVk2NHBDUHNwTGlEVF81Q0o4cUxSMDJDTXV3eGo2SnV3?oc=5",
+        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxOQ1hQQlRaNU1VSjZ2STB2dmpULXR0LTdSOTZMb0d3OXBxM2NfekVKUTRHZDByV1E1eUw1cGdVbXdpUFU1dUduR3FwS0dyQVFVWG1oc19WLUlBNExTLUZkaG5OamxTV1ZqQkU3Ym5iZ3R4N3RZMk0wZy0tUlFjamJYWkNYSEpuNTZIdlVKV2pIOU8ydmJiNjBoWmhzVzZ5ZklKLXfSAZYBQVVfeXFMUC1NbUFCWURkSVJ2UnJhN0RFMWlBWXBySE0tWmtpbkQ1QjhOak9KeTI5a1daaURrWDE0X2dVTXJzRUdpWjJmWmdLU0hMUmNwLWRsVjlnY3hQM09GSUl0cWFhX1Zua3BZZE9zYkpXVFAyZV9CZHlCdVk2NHBDUHNwTGlEVF81Q0o4cUxSMDJDTXV3eGo2SnV3?oc=5\" target=\"_blank\" rel=\"noopener\">eltiempomx.com · 08/12/2026</a>",
+        "data_publicacao": "2026-12-08"
+      },
+      {
+        "tema": "Mercado & Produção",
+        "id_noticia": "N29",
+        "titulo_noticia": "Invitan a aprovechar tractores y préstamos en Chiapas",
+        "tendencia_noticia": "positivo",
+        "corpo_noticia": "Produtores em Chiapas são convidados a aproveitar programas locais de aquisição de tratores associados a linhas de crédito facilitadas.",
+        "relevancia": "alta",
+        "horizonte": "imediato",
+        "por_que_importa": "Iniciativas regionais direcionadas estimulam diretamente as vendas de maquinário agrícola de entrada.",
+        "impacto_produtos": {
+          "tratores": {
+            "tendencia": "positivo",
+            "descricao": "Aumento na comercialização de tratores acessíveis.",
+            "segmento_impactado": "Baixa Potência (<80cv)"
+          },
+          "colheitadeiras": {
+            "tendencia": "incerto",
+            "descricao": "Foco exclusivo em mecanização básica.",
+            "segmento_impactado": ""
+          },
+          "pulverizadores": {
+            "tendencia": "positivo",
+            "descricao": "Crescimento na venda de pulverizadores de arrasto.",
+            "segmento_impactado": "De Arrasto"
+          },
+          "plantadeiras": {
+            "tendencia": "positivo",
+            "descricao": "Demanda pontual por plantadeiras de pequeno porte.",
+            "segmento_impactado": "Pequeno Porte (<20 linhas)"
+          }
+        },
+        "url_noticia": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3hJd05JcVNSU3BESnR6b29kV3VpMXI3WnQ4aUN6amlxMWtYLUI2YzJ5SVo1Qzg3YzBWTEZsN2RiZVd6bzRtSk4xT3MzTDU4cjdYS2t1ajBXSWthaktjci1odEcxbmg1Q2pubTMwV291UkVaeXAxMjVZbFZCc1E2MF9XT0gxTXJEWXh1SdIBkgFBVV95cUxOM1o3a2ZRWXdwOHVWNjEtN1FtRGZvemxyM01ISVlQUExfQUQ0dW9MZm9jN1h1c3c1YjYzU0NoM2dtS3lOU3dUR08xOHJTR2lNZlpuYktTQWk4OUxTd0Z6QjRnMHVHc2dxVVplOVZQZGEzNUQ3VVFOTGExZUlXZnVycEpiWE5CbFJRbVlRaGxOcHNrdw?oc=5",
+        "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMijAFBVV95cUxOb3hJd05JcVNSU3BESnR6b29kV3VpMXI3WnQ4aUN6amlxMWtYLUI2YzJ5SVo1Qzg3YzBWTEZsN2RiZVd6bzRtSk4xT3MzTDU4cjdYS2t1ajBXSWthaktjci1odEcxbmg1Q2pubTMwV291UkVaeXAxMjVZbFZCc1E2MF9XT0gxTXJEWXh1SdIBkgFBVV95cUxOM1o3a2ZRWXdwOHVWNjEtN1FtRGZvemxyM01ISVlQUExfQUQ0dW9MZm9jN1h1c3c1YjYzU0NoM2dtS3lOU3dUR08xOHJTR2lNZlpuYktTQWk4OUxTd0Z6QjRnMHVHc2dxVVplOVZQZGEzNUQ3VVFOTGExZUlXZnVycEpiWE5CbFJRbVlRaGxOcHNrdw?oc=5\" target=\"_blank\" rel=\"noopener\">Cuarto Poder Chiapas · 07/12/2026</a>",
+        "data_publicacao": "2026-12-07"
       }
     ]
   },
