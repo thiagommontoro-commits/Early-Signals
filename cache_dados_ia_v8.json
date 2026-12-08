@@ -2392,5 +2392,3123 @@
         }
       ]
     }
+  },
+  "au": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "Clima/Seca",
+          "icone": "🌦️",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Atrasos na colheita e produtores atolados em algumas regiões devido a chuvas recentes ante Novembro.",
+          "impactos": "Demanda por colheitadeiras e tratores tende a adiar novas aquisições temporariamente.",
+          "fonte": "The Weekly Times"
+        },
+        {
+          "titulo": "Export. Grãos (China)",
+          "icone": "🌾",
+          "tendencia": "positivo",
+          "direcao": "melhorando",
+          "descricao": "Participação da agricultura australiana no Diálogo de Alto Nível com a China fortalece laços comerciais ante Novembro.",
+          "impactos": "Mantém fluxo positivo para compra de tratores e plantadeiras de grande porte.",
+          "fonte": "National Farmers' Federation"
+        },
+        {
+          "titulo": "Pecuária/Carne",
+          "icone": "🐄",
+          "tendencia": "positivo",
+          "direcao": "melhorando",
+          "descricao": "Importações de carne ovina pelo Reino Unido em alta no Q3 sustentam o setor pecuário ante Novembro.",
+          "impactos": "Acelera investimentos em tratores de média potência e equipamentos forrageiros.",
+          "fonte": "Wisevoter"
+        },
+        {
+          "titulo": "Câmbio (AUD)",
+          "icone": "💵",
+          "tendencia": "estavel",
+          "direcao": "estavel",
+          "descricao": "Estabilidade cambial sustenta competitividade das exportações agrícolas australianas ante o mês de Novembro.",
+          "impactos": "Mantém neutra a decisão de compra de máquinas importadas.",
+          "fonte": "Wisevoter"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "misto",
+          "direcao": "estavel",
+          "descricao": "Preços firmes de frutas e grãos contrastam com custos tributários e atrasos na colheita ante Novembro.",
+          "impactos": "Produtores adotam postura cautelosa, adiando compras de novos pulverizadores.",
+          "fonte": "Mirage News"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Setor agrícola australiano enfrenta pressões tributárias e atrasos climáticos, mantendo demanda por máquinas cautelosa.",
+        "termometro": "incerto",
+        "leitura": "A união da indústria contra novos impostos e os atrasos na colheita de grãos geram cautela nos investimentos. Por outro lado, a forte demanda externa e o diálogo com a China sustentam as perspectivas de longo prazo, equilibrando o ânimo dos produtores para a aquisição de novos maquinários.",
+        "riscos": [
+          "Aumento de impostos sobre setores específicos.",
+          "Atrasos prolongados na colheita de grãos devido ao clima.",
+          "Barreiras comerciais em mercados de exportação."
+        ],
+        "oportunidades": [
+          "Fortalecimento das relações comerciais com a China.",
+          "Demanda firme por carne ovina e frutas no exterior.",
+          "Renovação de frota em setores com margens estáveis."
+        ],
+        "monitorar": [
+          "Desdobramentos do imposto contestado pela indústria.",
+          "Evolução da colheita de grãos nas regiões afetadas.",
+          "Acordos comerciais com o Reino Unido e UE."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N1",
+          "titulo_noticia": "Indústrias se unem contra imposto em um setor",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Setores industriais australianos uniram-se contra a imposição de novos tributos a um único setor, temendo precedentes para toda a economia agrícola.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Aumento da carga tributária reduz a liquidez do produtor, desacelerando investimentos em novas máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Cautela nos investimentos em tratores de alta potência.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Retração na aquisição de colheitadeiras devido à incerteza fiscal.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Demanda mantida apenas para reposição essencial.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Adiantamento de compras de plantadeiras.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNSmRFRXRFelVqWU9jaWpRVTNCYjVVYXg5VVh0ZjRDQkktNmtSc1hNSXd4R05HUnYtQWJMT3R0Sk9CblJMbkU2enR1WDlDZXB2aDA1UEtIUC1DT19DbWliRkRXei10T24xRmNISWhLUjhXVzJjMFlGWXRMdEVmRzNHV0dlLWg?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxNSmRFRXRFelVqWU9jaWpRVTNCYjVVYXg5VVh0ZjRDQkktNmtSc1hNSXd4R05HUnYtQWJMT3R0Sk9CblJMbkU2enR1WDlDZXB2aDA1UEtIUC1DT19DbWliRkRXei10T24xRmNISWhLUjhXVzJjMFlGWXRMdEVmRzNHV0dlLWg?oc=5\" target=\"_blank\" rel=\"noopener\">Mirage News · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N8",
+          "titulo_noticia": "Sindicatos devem esclarecer fatos sobre crédito de imposto de combustível",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Debates sobre créditos fiscais de combustível geram atritos políticos, impactando diretamente os custos operacionais das frotas agrícolas.",
+          "relevancia": "media",
+          "horizonte": "imediato",
+          "por_que_importa": "Alterações nos subsídios de combustível elevam o custo operacional, reduzindo o capital disponível para financiamento de máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Aumento do custo operacional impacta uso de tratores.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto direto imediato nas vendas.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Custos maiores de operação freiam uso de autopropelidos.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Demanda estável sem novos investimentos.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGFhcGtZQTdybFpFMnlNV3J5RTQ5a01KR004RXVFOEhlcjdJb2luWkN5YmxGUEtlaGQ5UUtnbWVTQk1HTzlEQW03aXBRWFNCQXlELUxjazFQOFhGMVM5dlFUcmNjQkF0UkJaY3N1V0w1LS1McU16MHdXNEtUdUJKV1Q2Um15SkU?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMihwFBVV95cUxPaGFhcGtZQTdybFpFMnlNV3J5RTQ5a01KR004RXVFOEhlcjdJb2luWkN5YmxGUEtlaGQ5UUtnbWVTQk1HTzlEQW03aXBRWFNCQXlELUxjazFQOFhGMVM5dlFUcmNjQkF0UkJaY3N1V0w1LS1McU16MHdXNEtUdUJKV1Q2Um15SkU?oc=5\" target=\"_blank\" rel=\"noopener\">Mirage News · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N4",
+          "titulo_noticia": "Agricultura australiana representada no Diálogo com a China",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Representantes do setor agrícola participaram do Diálogo de Alto Nível Austrália-China, fortalecendo canais de exportação.",
+          "relevancia": "alta",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Mantém a robustez das exportações de commodities, garantindo receita e confiança para investimentos de longo prazo.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Estímulo à compra de tratores pesados.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Perspectiva favorável para renovação de frotas de grãos.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Investimentos mantidos em pulverizadores de grande porte.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Aumento na demanda por plantadeiras tecnologicamente avançadas.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNLS1BRWVWMkp1QmFfa2pENkNLMTVTdzY0dmVJUVR2OWk1ZlJiSXpVdlJPNm9jcl8xTmpiY09wOGRxdElPWXNyUk41dklhZFh1ZDhleUZYTHdRaTRURzd4aUZnWlZDZU9FT3p1eWl5WWRZbkMwVnNGTXpvVGRQcURjSmlCSjNhbjRUMGdSNVE5SlFlUTZp?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxNLS1BRWVWMkp1QmFfa2pENkNLMTVTdzY0dmVJUVR2OWk1ZlJiSXpVdlJPNm9jcl8xTmpiY09wOGRxdElPWXNyUk41dklhZFh1ZDhleUZYTHdRaTRURzd4aUZnWlZDZU9FT3p1eWl5WWRZbkMwVnNGTXpvVGRQcURjSmlCSjNhbjRUMGdSNVE5SlFlUTZp?oc=5\" target=\"_blank\" rel=\"noopener\">Wisevoter · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N22",
+          "titulo_noticia": "Colheitadeiras atoladas e preços estagnados atrasam safra em Victoria",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Condições climáticas adversas e atrasos na colheita em Victoria deixam produtores com maquinário ocioso e margens apertadas.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Atrasos e dificuldades operacionais reduzem o fluxo de caixa imediato, adiando decisões de compra de novas colheitadeiras.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "neutro",
+              "descricao": "Demanda voltada apenas para apoio logístico.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Paralisação temporária nas negociações de novas unidades.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Operações de pulverização suspensas pelas chuvas.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto nas vendas de plantadeiras no momento.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxQY0dlMTFKODdBMVBsRGxGMFRGR2thcnR0YWxMcDl1d3VOdWN1RVZfQjAtMGNxcURpYUVMREtYanR6YkNodERFZUN6SXhnVUpmR0JfNGxZQzlmRVFjbWk0LTh0X21HUlU5UV9IeldfY2dHVE5PUllidm8wT0c4OE1lMDNYSnhUaVBleWllZEljRTVyWlQzbTE1M3htM1VYRUwxOG83LWJ1amUyN01sWnNXRlUyZXlzazVHcDF4LXFOWGp6OU9FY2RyWFFURTRlZ2NwTU5kV3ZNbk12ZE8yTmR6UUlrUk1XUUpwNHJxV2MxZVZTdXc2WElWWmVQZGRWNUVoSzJwWXZVUzg?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiiAJBVV95cUxQY0dlMTFKODdBMVBsRGxGMFRGR2thcnR0YWxMcDl1d3VOdWN1RVZfQjAtMGNxcURpYUVMREtYanR6YkNodERFZUN6SXhnVUpmR0JfNGxZQzlmRVFjbWk0LTh0X21HUlU5UV9IeldfY2dHVE5PUllidm8wT0c4OE1lMDNYSnhUaVBleWllZEljRTVyWlQzbTE1M3htM1VYRUwxOG83LWJ1amUyN01sWnNXRlUyZXlzazVHcDF4LXFOWGp6OU9FY2RyWFFURTRlZ2NwTU5kV3ZNbk12ZE8yTmR6UUlrUk1XUUpwNHJxV2MxZVZTdXc2WElWWmVQZGRWNUVoSzJwWXZVUzg?oc=5\" target=\"_blank\" rel=\"noopener\">The Weekly Times · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N20",
+          "titulo_noticia": "Safra australiana de macadâmia atinge 59.050 toneladas",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "A produção de macadâmia na Austrália alcançou 59.050 toneladas, refletindo bom desempenho na horticultura.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Bons volumes na horticultura especializada estimulam a demanda por tratores compactos e equipamentos específicos.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Aumento na busca por tratores de menor porte para pomares.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem relevância para o setor de grãos.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda por pulverizadores de arrasto para pomares.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto significativo.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWR1SXpZdFcxVjZZbnZld0dvRTlQREdnU3lZYzloU3JqLVppUWJyTGlwdDlOc1RQajBLMkUxRG1GUk1zRlN1TXd1N0s1QWRFTlAxTDYwNUFOT2pWNXN4VFhHS3FlQWFxd0ZUeERzUkZVbVpPdl84VVJFMGdRenNwYjJWZ0prLXZp?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiiAFBVV95cUxQWWR1SXpZdFcxVjZZbnZld0dvRTlQREdnU3lZYzloU3JqLVppUWJyTGlwdDlOc1RQajBLMkUxRG1GUk1zRlN1TXd1N0s1QWRFTlAxTDYwNUFOT2pWNXN4VFhHS3FlQWFxd0ZUeERzUkZVbVpPdl84VVJFMGdRenNwYjJWZ0prLXZp?oc=5\" target=\"_blank\" rel=\"noopener\">Wisevoter · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N26",
+          "titulo_noticia": "Genetics Australia expande com compra da Vytelle Bovine IVF",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "A Genetics Australia expandiu suas operações através da aquisição da Vytelle Bovine IVF, fortalecendo o setor pecuário.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Investimentos em genética bovina indicam otimização da pecuária, impulsionando a infraestrutura e o uso de tratores nas fazendas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda estável por tratores utilitários na pecuária.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto direto.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto direto.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXU0X0lXdEF3TzhvVHIyeWV0V1NJenA2QVpkLTRVVThaRTE5TVYtYUxSNHJIS2dfSHB0bUdhenVpS2hwNXhxSzhmOEEzcmx5RURsRVhjblhqX0hNenpBRlBoTmFvcGNuTEJjYnBwSFE4MTdSYnZIVE5ENEtiMzRBd2ZrNG5JeksxZXBKcndwTk9PeUZh?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMilAFBVV95cUxOVXU0X0lXdEF3TzhvVHIyeWV0V1NJenA2QVpkLTRVVThaRTE5TVYtYUxSNHJIS2dfSHB0bUdhenVpS2hwNXhxSzhmOEEzcmx5RURsRVhjblhqX0hNenpBRlBoTmFvcGNuTEJjYnBwSFE4MTdSYnZIVE5ENEtiMzRBd2ZrNG5JeksxZXBKcndwTk9PeUZh?oc=5\" target=\"_blank\" rel=\"noopener\">Dairy News Australia · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "nz": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "Lácteos (GDT)",
+          "icone": "🥛",
+          "tendencia": "alta",
+          "direcao": "melhorando",
+          "descricao": "Leve alta ante Novembro com melhora no DairyNZ EconTracker, impulsionando a confiança do produtor.",
+          "impactos": "Demanda por tratores e pulverizadores tende a acelerar gradualmente.",
+          "fonte": "Rural News Group"
+        },
+        {
+          "titulo": "Carne/Lã",
+          "icone": "🐑",
+          "tendencia": "estavel",
+          "direcao": "estavel",
+          "descricao": "Cenário estável ante Novembro, com demanda internacional variada e foco em cortes ovinos no Reino Unido.",
+          "impactos": "Compras de máquinas neutras para o setor pecuário no curto prazo.",
+          "fonte": "Wisevoter"
+        },
+        {
+          "titulo": "Reg. Ambiental",
+          "icone": "🌿",
+          "tendencia": "restritiva",
+          "direcao": "piorando",
+          "descricao": "Metas climáticas desafiadoras e alertas sobre banimento de fertilizantes nitrogenados geram cautela ante Novembro.",
+          "impactos": "Produtores adiam investimentos de médio e longo prazo em tratores e plantadeiras.",
+          "fonte": "Farmers Weekly"
+        },
+        {
+          "titulo": "Câmbio (NZD)",
+          "icone": "💵",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Flutuações moderadas ante Novembro, mantendo competitividade mista para exportações agrícolas.",
+          "impactos": "Decisões de aquisição de maquinário importado permanecem em compasso de espera.",
+          "fonte": "Mercado Global"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Lácteos em alta compensam parcialmente os riscos regulatórios e custos de insumos ante Novembro.",
+          "impactos": "Investimentos em tratores e colheitadeiras seguem seletivos e cautelosos.",
+          "fonte": "DairyNews.today"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Aumento de rebanho e alta no leite impulsionam demanda, contrabalançadas por pressões climáticas e regulatórias.",
+        "termometro": "incerto",
+        "leitura": "O avanço de novas vacas leiteiras em Canterbury e preços firmes do leite estimulam o investimento produtivo. Contudo, pressões climáticas do El Niño e rigorosas metas de emissões zero geram incerteza regulatória, exigindo cautela na aquisição de tratores e equipamentos.",
+        "riscos": [
+          "Metas climáticas severas para 2050 impactam o planejamento financeiro.",
+          "Efeitos da seca impulsionada pelo El Niño nas pastagens.",
+          "Possíveis restrições ao uso de fertilizantes nitrogenados."
+        ],
+        "oportunidades": [
+          "Expansão da pecuária leiteira em Canterbury exigindo novas máquinas.",
+          "Necessidade de eficiência com pulverizadores e plantadeiras de precisão.",
+          "Melhoria nos indicadores econômicos do setor lácteo."
+        ],
+        "monitorar": [
+          "Atualizações do clima El Niño em janeiro de 2027.",
+          "Decisões governamentais sobre metas de emissões e apoio à indústria.",
+          "Leilões globais de lácteos no início do ano."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N1",
+          "titulo_noticia": "Nova Zelândia a caminho de perder meta climática líquida zero para 2050",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Relatórios indicam que o país está atrasado no cumprimento das metas de emissões líquidas zero estipuladas para 2050, pressionando o setor agropecuário.",
+          "relevancia": "media",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Maiores exigências ambientais podem impor custos adicionais e restringir investimentos em frotas tradicionais de tratores.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Atraso nas metas gera incerteza regulatória, freando a renovação de tratores.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Impacto indireto sobre a colheita de grãos e milho.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Possíveis restrições a químicos alteram demanda por tecnologia.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto imediato na semeadura.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1c3MjlwM3l5M0k1LU5vY0JmQThyS2R1Z1FPNVBFSjVtYXoyS2FyUUNLREgzZUlWNmlFdnNTdzBxNlByMnhrVER2SVFITE56cTU3Ym14WnpLbDhreXNvWWtaS29VQzQ0NzhuSWNSNmsyVzJ4ajBORUI3cVRjQnpNOFhHZkFHOVFHLUFUTDAwalpFdVVDc1JVMUljRTl5Nklr?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNV1c3MjlwM3l5M0k1LU5vY0JmQThyS2R1Z1FPNVBFSjVtYXoyS2FyUUNLREgzZUlWNmlFdnNTdzBxNlByMnhrVER2SVFITE56cTU3Ym14WnpLbDhreXNvWWtaS29VQzQ0NzhuSWNSNmsyVzJ4ajBORUI3cVRjQnpNOFhHZkFHOVFHLUFUTDAwalpFdVVDc1JVMUljRTl5Nklr?oc=5\" target=\"_blank\" rel=\"noopener\">Farmers Weekly · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N12",
+          "titulo_noticia": "Cameron Henderson assume como presidente da DairyNZ",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Cameron Henderson assume a liderança da DairyNZ sucedendo Brown, trazendo novas diretrizes para o setor leiteiro nacional.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Novas lideranças setoriais podem influenciar políticas de apoio técnico e financeiro aos produtores de leite.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Gestão focada em eficiência pode estimular investimentos em frota.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem alteração direta para colheitadeiras.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Foco em manejo sustentável favorece novos pulverizadores.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Demanda estável para pastagens.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1YzY0dnV09UbVppZ1RXM0ZON18yeU80MFYwU3c0bVNKdXEtV1JQWTNCeE52OGxBU2ZuMzExd0k5UVB1UzVMazlVamRlTkoyZ2ZvQmpPUWV2M1JpMjUyZzV4Mk1GaGQwblFLOVpZZm1lcWJKVlVTdXJWZHNHRm85SjNoMjJlb2tEdW0xY2ZTbHVTZnlVMnFtSzZn?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxOb1YzY0dnV09UbVppZ1RXM0ZON18yeU80MFYwU3c0bVNKdXEtV1JQWTNCeE52OGxBU2ZuMzExd0k5UVB1UzVMazlVamRlTkoyZ2ZvQmpPUWV2M1JpMjUyZzV4Mk1GaGQwblFLOVpZZm1lcWJKVlVTdXJWZHNHRm85SjNoMjJlb2tEdW0xY2ZTbHVTZnlVMnFtSzZn?oc=5\" target=\"_blank\" rel=\"noopener\">Rural News Group · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N15",
+          "titulo_noticia": "China anuncia planos para cortar importações de leite até 2030",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "A China planeja reduzir suas importações de laticínios até 2030 e impulsionar as próprias exportações, desafiando fornecedores globais.",
+          "relevancia": "alta",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "A redução da demanda chinesa de longo prazo afeta a receita dos laticínios neozelandeses e o apetite por investimentos em máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Menor receita esperada reduz compras de tratores de média potência.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Pouco impacto no setor de grãos local.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Retração na margem limita investimentos em tecnologia.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Cautela na expansão de áreas de forrageiras.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKMkdrSWhwR1lpSXlSLWdwd1U2Q3c1Nmd5YnljNlUwTjhfbHJycVpaWTZpX3ljMF9iQnRnN0VnS01HSFRqa0ExMUkycmlrX2lJ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiUEFVX3lxTFBKMkdrSWhwR1lpSXlSLWdwd1U2Q3c1Nmd5YnljNlUwTjhfbHJycVpaWTZpX3ljMF9iQnRnN0VnS01HSFRqa0ExMUkycmlrX2lJ?oc=5\" target=\"_blank\" rel=\"noopener\">The Edge Malaysia · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N23",
+          "titulo_noticia": "Atualização do El Niño em Northland: Chuvas impulsionam pastagens",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Chuvas recentes em Northland ajudaram a recuperar as pastagens, embora o desenvolvimento do milho tenha apresentado lentidão.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "A recuperação das pastagens alivia o estresse hídrico e melhora a confiança imediata dos pecuaristas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Alívio climático estimula uso e manutenção de tratores forrageiros.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto relevante na colheita.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Condições climáticas favoráveis incentivam aplicações.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Retomada do plantio de milho e reforma de pastagens.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNOHhNaXRpb0ZOVi1GUlMwbDc1QTM1QkdnMGR2dXI0NW5nVDFIN0tOUlgwZ0UtSE5NcWpLa0xwOHNHTW1NbjV6NWtQU01tZ0Z0Zm02cFNSMlZFc2FEdkJOUHZHeEM3YlNkajBQX3JuOG82M0tvZFY4UlpIRXY1OWZmWjEwb0hFYjE1OWt1cUZOeU1HTDBZVXlDb3JGTTZDUTBNczVPODhnRm1UUEFHb2c?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNOHhNaXRpb0ZOVi1GUlMwbDc1QTM1QkdnMGR2dXI0NW5nVDFIN0tOUlgwZ0UtSE5NcWpLa0xwOHNHTW1NbjV6NWtQU01tZ0Z0Zm02cFNSMlZFc2FEdkJOUHZHeEM3YlNkajBQX3JuOG82M0tvZFY4UlpIRXY1OWZmWjEwb0hFYjE1OWt1cUZOeU1HTDBZVXlDb3JGTTZDUTBNczVPODhnRm1UUEFHb2c?oc=5\" target=\"_blank\" rel=\"noopener\">Rural News Group · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N26",
+          "titulo_noticia": "Nova Zelândia aprova mais de 108 mil vacas leiteiras adicionais em Canterbury",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Autoridades aprovaram a introdução de mais de 108 mil vacas leiteiras em Canterbury, expandindo a capacidade produtiva regional.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A expansão do rebanho leiteiro exige maior infraestrutura, aumentando a demanda por tratores e equipamentos agrícolas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Maior rebanho exige suporte intensivo de tratores e carretas.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Foco voltado estritamente à pecuária leiteira.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda por manejo de pastagens e culturas de apoio.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Necessidade de plantio de forragens para alimentar o novo rebanho.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOV1RRYjA5cGplYkcxaUdWbnJHeXl1V2MwQ3NaQ1ZLZDNjb3Q4RFRoaTJFdTN0YzBNZWJoVHZxQTRVRDJadUZ4MmtDYUsyR09HdVhRa1hNdWNrQURnZWtqRzNFUjBpcEZUckJCX2V3Y2dSMEtvSjJjeVZyNXZzaFMybmlWTE1Scl9EaWhDYVhiakIya3E1ZVVRV05ienpjUTlfOTEtdG93VmFUZ1B6NlprbzB1dGgwSDBua2M3LQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMivAFBVV95cUxOV1RRYjA5cGplYkcxaUdWbnJHeXl1V2MwQ3NaQ1ZLZDNjb3Q4RFRoaTJFdTN0YzBNZWJoVHZxQTRVRDJadUZ4MmtDYUsyR09HdVhRa1hNdWNrQURnZWtqRzNFUjBpcEZUckJCX2V3Y2dSMEtvSjJjeVZyNXZzaFMybmlWTE1Scl9EaWhDYVhiakIya3E1ZVVRV05ienpjUTlfOTEtdG93VmFUZ1B6NlprbzB1dGgwSDBua2M3LQ?oc=5\" target=\"_blank\" rel=\"noopener\">DairyNews.today · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N29",
+          "titulo_noticia": "DairyNZ EconTracker aponta alta de 2,9% no leite e cenários do El Niño",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O índice EconTracker da DairyNZ registrou alta de 2,9% nos preços do leite, avaliando também os impactos operacionais do El Niño.",
+          "relevancia": "media",
+          "horizonte": "imediato",
+          "por_que_importa": "O incremento nos preços do leite melhora o fluxo de caixa dos produtores para investimentos de curto prazo.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Receita adicional encoraja a aquisição de tratores utilitários.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto direto no segmento de grãos.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Maior disponibilidade de caixa fomenta o manejo preventivo.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Investimentos focados em pecuária e não em agricultura de grãos.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOR0lNVG1vdzlhTzBmRHRaTjFnbnBTX0Z4LUVQbnZlNnB0MElVVGZMXy1FLTI0T1ZfR3BtWDBzbENraURvaHg5ZHNKOXA4dmRoaVQtVlM5c05VdUtxMmI1RmZfSDFpWnB5TTdfR2VXNXVqWEhuZFNSWFVSN0tLNTRuVlRHNHowTnN1N19Fc0pGUFRzUUFGY2xkbFhKRlVrcE4yZ0xlRnotR1F4VUhOSHlRc1N0TlUxdU0?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxOR0lNVG1vdzlhTzBmRHRaTjFnbnBTX0Z4LUVQbnZlNnB0MElVVGZMXy1FLTI0T1ZfR3BtWDBzbENraURvaHg5ZHNKOXA4dmRoaVQtVlM5c05VdUtxMmI1RmZfSDFpWnB5TTdfR2VXNXVqWEhuZFNSWFVSN0tLNTRuVlRHNHowTnN1N19Fc0pGUFRzUUFGY2xkbFhKRlVrcE4yZ0xlRnotR1F4VUhOSHlRc1N0TlUxdU0?oc=5\" target=\"_blank\" rel=\"noopener\">Rural News Group · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "jp": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "Arroz (Preço/Política)",
+          "icone": "🍚",
+          "tendencia": "alta",
+          "direcao": "piorando",
+          "descricao": "Preços do arroz eもち米 continuam altos em patamares recordes ante Novembro, gerando protestos e pressão sobre produtores.",
+          "impactos": "Produtores adiam investimentos em tratores e colheitadeiras devido ao custo elevado de insumos e margens apertadas.",
+          "fonte": "日テレNEWS NNN"
+        },
+        {
+          "titulo": "Envelhec. Produtor",
+          "icone": "👴",
+          "tendencia": "negativo",
+          "direcao": "estavel",
+          "descricao": "Escassez de sucessores na pecuária e agricultura intensifica-se ante Novembro, limitando a adoção de novas tecnologias.",
+          "impactos": "Demanda por tratores de baixa potência e automação tende a estagnar com o encolhimento da base de produtores ativos.",
+          "fonte": "CAMPFIRE"
+        },
+        {
+          "titulo": "Subsídios Agrícolas",
+          "icone": "🏛️",
+          "tendencia": "expansiva",
+          "direcao": "melhorando",
+          "descricao": "Governo sinaliza pacotes de apoio e bônus de vendas ante Novembro para mitigar o impacto da inflação.",
+          "impactos": "Incentivos fiscais ajudam a sustentar a compra de pulverizadores e implementos menores, mantendo o mercado neutro a positivo.",
+          "fonte": "日本経済新聞"
+        },
+        {
+          "titulo": "Iene/Importados",
+          "icone": "💴",
+          "tendencia": "restritiva",
+          "direcao": "piorando",
+          "descricao": "Flutuações cambiais encarecem insumos importados e peças para máquinas agrícolas ante o mês de Novembro.",
+          "impactos": "Fabricantes locais e importadores relatam cautela na aquisição de colheitadeiras e tratores de alta potência.",
+          "fonte": "Nikkei"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "incerto",
+          "direcao": "piorando",
+          "descricao": "Setor leiteiro sofre com restrições de produção e custos altos, piorando as margens em relação a Novembro.",
+          "impactos": "Investimentos em renovação de frota e ordenhadeiras/tratores foram adiados pelo setor pecuário.",
+          "fonte": "HTB 北海道テレビ"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Custos elevados, restrição na produção de leite e protestos arrozeiros travam investimentos em máquinas no Japão.",
+        "termometro": "incerto",
+        "leitura": "O mercado japonês de máquinas agrícolas enfrenta cautela em Dezembro. A restrição histórica na produção de leite e os altos preços do arroz pressionam as margens. Subsídios governamentais anunciados tentam aliviar o caixa, mas o envelhecimento rural e a cautela com o câmbio mantêm a demanda contida, favorecendo apenas a reposição pontual.",
+        "riscos": [
+          "Queda na renda dos produtores de leite devido à restrição de produção.",
+          "Aumento contínuo nos custos de insumos importados.",
+          "Falta de sucessores gerando abandono de terras."
+        ],
+        "oportunidades": [
+          "Subsídios governamentais para apoio à renda e consumo.",
+          "Demanda por tecnologias que reduzam custos operacionais e mão de obra.",
+          "Renovação de frota em cooperativas agrícolas."
+        ],
+        "monitorار": [
+          "Efeitos das medidas de subsídio ao consumo anunciadas pelo governo.",
+          "Desdobramentos da produção de leite em Hokkaido no início do ano.",
+          "Variações nos preços do arroz e impacto na renda."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N3",
+          "titulo_noticia": "Governo apoia agricultura orgânica mas JAS exige burocracia",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Discussões sobre os rígidos requisitos da certificação JAS para agricultura orgânica apontam alta carga burocrática para os produtores locais.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Exigências normativas complexas desviam recursos de capital que poderiam ser investidos em mecanização leve.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Demanda por tratores compactos estabilizada.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto direto no segmento.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Busca por pulverizadores específicos para manejo orgânico.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem alteração relevante.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kUDM2RmFfQ21nYWJCbVA5ekVlVzA2UFB4dk90bW1sWm55TlpabzQzaUxQMDN5TFR1dmVUY2s3UXNJb1FFUWxDcHZ5SHdvaDZzUmtXWUI3QkZrcE0?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiW0FVX3lxTE9kUDM2RmFfQ21nYWJCbVA5ekVlVzA2UFB4dk90bW1sWm55TlpabzQzaUxQMDN5TFR1dmVUY2s3UXNJb1FFUWxDcHZ5SHdvaDZzUmtXWUI3QkZrcE0?oc=5\" target=\"_blank\" rel=\"noopener\">日本農業新聞 · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N8",
+          "titulo_noticia": "Governo apoia vales-desconto e repassa 5,4% da receita a agricultores",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O primeiro-ministro anunciou um programa de auxílio que repassa 5,4% da receita aos agricultores através de incentivos ao consumo.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "O alívio financeiro direto melhora o fluxo de caixa dos produtores, encorajando pequenos investimentos e manutenção de maquinário.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Acelera pequenas aquisições de reposição.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Ainda insuficiente para grandes trocas de frota.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Incentivo à compra de equipamentos auxiliares.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Demanda estável.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBFYTR6XzRHb0NLeFFZMG9VWE9TTEZHb2RoWmZMY3pmQ3BBWXNCVXNYektYV0dyNEhLcmJOUTZvMVl6RmlyZ0pmZ2JOMkpPLWRFVVdhbG9MTFlvMlRyNFhNcDNNQWRLNGU3VTlGeQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTFBFYTR6XzRHb0NLeFFZMG9VWE9TTEZHb2RoWmZMY3pmQ3BBWXNCVXNYektYV0dyNEhLcmJOUTZvMVl6RmlyZ0pmZ2JOMkpPLWRFVVdhbG9MTFlvMlRyNFhNcDNNQWRLNGU3VTlGeQ?oc=5\" target=\"_blank\" rel=\"noopener\">日本経済新聞 · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N14",
+          "titulo_noticia": "Restrições de importação da UE geram debate global",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Novas barreiras e regulamentações de importação impostas pela União Europeia geram atritos com parceiros comerciais e criam dilemas protecionistas.",
+          "relevancia": "baixa",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Indiretamente afeta a competitividade das exportações agrícolas e o planejamento de longo prazo dos produtores voltados ao mercado externo.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto imediato.",
+              "segmento_impactado": ""
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Sem alteração.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem alteração.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFBhZGNQTkJTYW9QallwOGlWWnF4ZXRsYXRZdDN4bV9VQlZjdmZwWl8wQlVnaU1BRWJxS3ZZeWt3bXpXeTVoS0NDRkdiTV9ZdEJVZURxZFA0eXBmc3NZNkZwMndDY2RNeWFoVThvUkRJTTRhS1Q0SjR0dkZmT2pxdUlzUlNYYU5URUlFTmNJektjajFfX3IzYnQxeVXSAZwBQVVfeXFMTTRQYWRjUE5CU2FvUGpZcDhpVlpxeGV0bGF0WXQzeG1fVUJWY3ZmcFpfMEJVZ2lNQUVicUt2WXlrd216V3k1aEtDQ0ZHYk1fWXRCVWVEcWRQNHlwZnNzWTZGcDJ3Q2NkTXlhaFU4b1JESU00YUtUNEo0dHZGZk9qcXVJc1JTWGFOVEVJRU5jSXpLY2oxX19yM2J0MXlV?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMinAFBVV95cUxNNFBhZGNQTkJTYW9QallwOGlWWnF4ZXRsYXRZdDN4bV9VQlZjdmZwWl8wQlVnaU1BRWJxS3ZZeWt3bXpXeTVoS0NDRkdiTV9ZdEJVZURxZFA0eXBmc3NZNkZwMndDY2RNeWFoVThvUkRJTTRhS1Q0SjR0dkZmT2pxdUlzUlNYYU5URUlFTmNJektjajFfX3IzYnQxeVXSAZwBQVVfeXFMTTRQYWRjUE5CU2FvUGpZcDhpVlpxeGV0bGF0WXQzeG1fVUJWY3ZmcFpfMEJVZ2lNQUVicUt2WXlrd216V3k1aEtDQ0ZHYk1fWXRCVWVEcWRQNHlwZnNzWTZGcDJ3Q2NkTXlhaFU4b1JESU00YUtUNEo0dHZGZk9qcXVJc1JTWGFOVEVJRU5jSXpLY2oxX19yM2J0MXlV?oc=5\" target=\"_blank\" rel=\"noopener\">Chosunbiz · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N20",
+          "titulo_noticia": "OIT emite alerta sobre impactos do El Niño no emprego agrícola",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Organização Internacional do Trabalho alerta para os riscos econômicos e na força de trabalho causados pelos eventos climáticos extremos do El Niño.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A incerteza climática reduz a previsibilidade das safras, tornando produtores mais cautelosos na contratação de financiamentos de longo prazo.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Cautela na compra de novos tratores.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Adiantamento ou cancelamento de aquisições de grande porte.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Demanda contratual básica mantida.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Decisões de plantio adiadas.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMihAFBVV95cUxONWhybl8tWm0wcXdlc1k0cHMwTkRvQlc4ZU1xVmxLaGxtSHZ0RGJDXzhBUWp5VW9YSFVSTGNVRlg2QjNYTkk1S3JlRjA5RVpVclJqc2lQZ0lQdEhyeHM1U1dHcjd5VXllb3FJSFZVQ21KS290ajNmaGFpa3AtVGplc2ZyNVI?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMihAFBVV95cUxONWhybl8tWm0wcXdlc1k0cHMwTkRvQlc4ZU1xVmxLaGxtSHZ0RGJDXzhBUWp5VW9YSFVSTGNVRlg2QjNYTkk1S3JlRjA5RVpVclJqc2lQZ0lQdEhyeHM1U1dHcjd5VXllb3FJSFZVQ21KS290ajNmaGFpa3AtVGplc2ZyNVI?oc=5\" target=\"_blank\" rel=\"noopener\">Vietnam.vn · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N25",
+          "titulo_noticia": "Preço doもち米 sobe 1.8x e efeito da escassez continua",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Um ano após a crise do arroz, os preços doもち米 permanecem elevados em 1,8 vez, mantendo margens altas para produtores especializados, apesar do estresse de custos.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Maior receita com o arroz encoraja investimentos pontuais em maquinário específico para a cultura e colheita.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda aquecida por tratores voltados a arrozeiras.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Demanda por colheitadeiras de pequeno/médio porte para arroz.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Uso tradicional mantido.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Renovação de semeadoras de arroz.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMif0FVX3lxTE5oMDQ3c2liUjFEcDZUbEJyNTRQOGtpOHVEcDB6MkdZSUhuZWFjU09rMWpCTkU4LUg3UzZOR3Z5LTVDS0t3cGJvR2RoUE1kbThpQ0ZyQmttYVE2amtBU3hhVmpJUnVCbGhyWFR0RFJrNTZHaDJScU5LYmpSX1RSMWc?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMif0FVX3lxTE5oMDQ3c2liUjFEcDZUbEJyNTRQOGtpOHVEcDB6MkdZSUhuZWFjU09rMWpCTkU4LUg3UzZOR3Z5LTVDS0t3cGJvR2RoUE1kbThpQ0ZyQmttYVE2amtBU3hhVmpJUnVCbGhyWFR0RFJrNTZHaDJScU5LYmpSX1RSMWc?oc=5\" target=\"_blank\" rel=\"noopener\">Yahoo!ニュース · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N30",
+          "titulo_noticia": "Produtores de leite apreensivos com 1ª supressão de produção em 4 anos",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "A primeira supressão de produção de leite em quatro anos pega pecuaristas de surpresa, gerando preocupações sobre a manutenção de equipamentos e ordenhadeiras.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A limitação na produção leiteira reduz drasticamente o fluxo de caixa dos pecuaristas, travando investimentos em tratores e infraestrutura.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Queda na demanda por tratores em regiões leiteiras.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto direto no setor de grãos.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Redução de investimentos em manejo de pastagens.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Retração na compra de plantadeiras de forrageiras.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE84RHpjbndoazhfMmt5eWlweVdiWnNyeVlRdXR5U24yY2llQkxiNGpiclQ5aW54VGc4bnZGRER6bGlGcnRiRER2ZUt6LUhWR20wRENveHh6MFptUQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiWkFVX3lxTE84RHpjbndoazhfMmt5eWlweVdiWnNyeVlRdXR5U24yY2llQkxiNGpiclQ5aW54VGc4bnZGRER6bGlGcnRiRER2ZUt6LUhWR20wRENveHh6MFptUQ?oc=5\" target=\"_blank\" rel=\"noopener\">HTB 北海道テレビ · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "cn": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "Segurança Alimentar",
+          "icone": "🛡️",
+          "tendencia": "expansiva",
+          "direcao": "melhorando",
+          "descricao": "Iniciativas de seguro agrícola e subsídios em Hunan e Shenzhen fortalecem a proteção da renda rural ante Novembro.",
+          "impactos": "Aumenta a confiança para aquisição de tratores e pulverizadores, gerando cenário neutro a acelerado para investimentos.",
+          "fonte": "新华网客户端"
+        },
+        {
+          "titulo": "Subsídio Mecanização",
+          "icone": "🚜",
+          "tendencia": "positivo",
+          "direcao": "melhorando",
+          "descricao": "Abertura de centro de serviços agrícolas em Xinjiang impulsiona a eficiência técnica e o suporte à frota ante Novembro.",
+          "impactos": "Estimula a demanda por tratores de média potência e plantadeiras de grande porte, acelerando as negociações locais.",
+          "fonte": "中国新闻网"
+        },
+        {
+          "titulo": "Comércio EUA/Brasil",
+          "icone": "🌐",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Importações chinesas de soja caem ao menor nível em oito anos para o período, mantendo cautela ante Novembro.",
+          "impactos": "Gera cautela na compra de colheitadeiras e tratores de alta potência, adiando decisões de investimento dos produtores.",
+          "fonte": "早晨报"
+        },
+        {
+          "titulo": "Prod. Soja/Milho",
+          "icone": "🌽",
+          "tendencia": "alerta",
+          "direcao": "piorando",
+          "descricao": "Previsões de inverno quente pelo El Niño trazem riscos de pragas e seca para o trigo, ante Novembro.",
+          "impactos": "Pressiona a demanda por pulverizadores autopropelidos e tratores, tornando a aquisição de novos maquinários incerta.",
+          "fonte": "中华网娱乐"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "positivo",
+          "direcao": "melhorando",
+          "descricao": "Setor de suinocultura apresenta alta em índices de investimento e ETFs, melhorando as margens pecuárias ante Novembro.",
+          "impactos": "Favorece a compra de tratores e equipamentos para pecuária, acelerando a renovação de frotas no setor.",
+          "fonte": "证券之星"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Foco em subsídios e digitalização agrícola contrabalança queda nas importações de soja na China.",
+        "termometro": "incerto",
+        "leitura": "O mercado chinês de máquinas agrícolas navega por um cenário misto em dezembro de 2026. Enquanto o fortalecimento de subsídios locais, seguros e a expansão da pecuária sustentam o ânimo para o investimento em mecanização, a queda acentuada nas importações de soja e os alertas climáticos do El Niño exigem cautela dos fabricantes de tratores e colheitadeiras.",
+        "riscos": [
+          "Queda nas importações de grãos reduz a liquidez do produtor.",
+          "Efeitos do El Niño podem prejudicar safras de inverno.",
+          "Volatilidade no comércio exterior afeta a confiança geral."
+        ],
+        "oportunidades": [
+          "Expansão de centros de serviços agrícolas e mecanização.",
+          "Crescimento do setor de suinocultura impulsiona equipamentos.",
+          "Incentivos governamentais para agricultura digital."
+        ],
+        "monitorar": [
+          "Dados alfandegários de importação de grãos em janeiro.",
+          "Evolução das lavouras de trigo sob o El Niño.",
+          "Novos anúncios de subsídios para máquinas agrícolas."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N1",
+          "titulo_noticia": "Seguro agrícola e financiamento para estabilizar a renda rural em Hunan",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "A filial de Hunan da中华财险 implementa seguros agrícolas especializados para apoiar a revitalização rural e garantir a renda dos agricultores.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A maior segurança financeira reduz o risco percebido pelo agricultor, encorajando novos investimentos em maquinário pesado.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Maior segurança financeira encoraja a aquisição de unidades de média potência.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Demanda mantida sem grandes picos de aceleração.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Proteção de safra impulsiona o uso de pulverizadores.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Sem impacto direto imediato.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDZseEY4eTEtQV9wODFRRTZ1LWFuQmRIT2FTV2JETlIzYTdSVjFkVlFUWk1faGJJbkZ2ZDc3NEMwMzFZMkhrXzRZMEhlTklHcGFvZV96aFVHTkIxcUhSdjd1T2lmblpxMUlQRy1UVVFkWHpZZDlMajFFLXRHaGdfTzNjbXQ3LVpuZGZyb3hzeUNYdld6SlRwZGln?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxQdDZseEY4eTEtQV9wODFRRTZ1LWFuQmRIT2FTV2JETlIzYTdSVjFkVlFUWk1faGJJbkZ2ZDc3NEMwMzFZMkhrXzRZMEhlTklHcGFvZV96aFVHTkIxcUhSdjd1T2lmblpxMUlQRy1UVVFkWHpZZDlMajFFLXRHaGdfTzNjbXQ3LVpuZGZyb3hzeUNYdld6SlRwZGln?oc=5\" target=\"_blank\" rel=\"noopener\">新华网客户端 · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N7",
+          "titulo_noticia": "Inauguração de centro de serviços agrícolas em Xinjiang para apoiar produtores",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Abertura oficial do centro de serviços agrícolas na vila de Baoerbuhu visa otimizar o atendimento e os insumos para os agricultores locais.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Facilita o acesso a serviços de manutenção e operação de máquinas, agilizando a adoção de novas tecnologias no campo.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Apoio logístico local facilita a compra e manutenção de tratores.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Suporte técnico melhora a eficiência da colheita.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "estavel",
+              "descricao": "Demanda estável por suporte.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Uso intensivo de plantadeiras em novas áreas.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNURSdzFyX25uZHVOT1dJUjdreVJSWDB6VVpVMExIbVBtcG5jVTVqUHM2ZU5aSW95ZDFEU2tIeFlzUzQxZXNNMjYwRDQ3N2FSRWlJU2w4LWdNWjQtV0NYbEowcUV0VlRxQ2dJc1dlUjFYSkxVTzVEd0NQTzhLU1h4LVRPSQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMigwFBVV95cUxPNURSdzFyX25uZHVOT1dJUjdreVJSWDB6VVpVMExIbVBtcG5jVTVqUHM2ZU5aSW95ZDFEU2tIeFlzUzQxZXNNMjYwRDQ3N2FSRWlJU2w4LWdNWjQtV0NYbEowcUV0VlRxQ2dJc1dlUjFYSkxVTzVEd0NQTzhLU1h4LVRPSQ?oc=5\" target=\"_blank\" rel=\"noopener\">中国新闻网 · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N13",
+          "titulo_noticia": "Importações chinesas de soja caem ao menor nível em oito anos",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Os dados de novembro mostram que o volume de importação de soja pela China recuou para a mínima dos últimos oito anos para o período.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Menor fluxo de importação reflete margens apertadas e cautela na cadeia de grãos, desestimulando investimentos pesados em colheitadeiras.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Retração na renda da soja freia novos pedidos.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Produtores adiam a substituição de frotas de grande porte.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Uso mantido apenas para tratamentos essenciais.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Redução de investimentos em novas áreas de grãos.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5faVNIc25iYm5RbzNLdmlRdmpNRVA0S0ZYOTYwQ2NVVGdWMm5FT3dTLUU1b1Q5NC1lTTZlNm1lcGQ3ZUZxN2RQY285NVpEQTlldEpRUUVpMUxaSEJKWmI0QmpoeFFWNFZo?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiaEFVX3lxTE5faVNIc25iYm5RbzNLdmlRdmpNRVA0S0ZYOTYwQ2NVVGdWMm5FT3dTLUU1b1Q5NC1lTTZlNm1lcGQ3ZUZxN2RQY285NVpEQTlldEpRUUVpMUxaSEJKWmI0QmpoeFFWNFZo?oc=5\" target=\"_blank\" rel=\"noopener\">早晨报 · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N19",
+          "titulo_noticia": "Alertas para o trigo de inverno diante das previsões de inverno quente do El Niño",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Especialistas alertam que o fenômeno El Niño trará um inverno mais quente, exigindo atenção redobrada contra pragas, doenças e seca nas lavouras de trigo.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "O risco climático exige intervenções rápidas com defensivos, elevando a necessidade de pulverização imediata nas lavouras de inverno.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "estavel",
+              "descricao": "Uso rotineiro sem grandes aquisições novas.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Impacto focado na fase de desenvolvimento da safra.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Aumento urgente na aplicação de defensivos contra pragas.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Sem impacto na semeadura atual.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMidEFVX3lxTE0wbzVfcV9VbWtDYUowblJGTmFScTdrcUhhdFExYk5fek11emw0b3hlMzIwakVQN3VFZWI4b0p4U1JmZllmS2Rvd0tjVkNPUWxsNTBRWHpJc2V2ZkFMbHdyam5EbzV6dWcwOGI3TndRRTdqMjhp?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE0wbzVfcV9VbWtDYUowblJGTmFScTdrcUhhdFExYk5fek11emw0b3hlMzIwakVQN3VFZWI4b0p4U1JmZllmS2Rvd0tjVkNPUWxsNTBRWHpJc2V2ZkFMbHdyam5EbzV6dWcwOGI3TndRRTdqMjhp?oc=5\" target=\"_blank\" rel=\"noopener\">中华网娱乐 · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N27",
+          "titulo_noticia": "Fundos e ETFs do setor de suinocultura disparam com otimismo do mercado",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O índice de investimentos em suinocultura e pecuária registra fortes altas consecutivas, impulsionando a confiança dos produtores pecuários.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Melhores expectativas financeiras na pecuária estimulam a modernização de granjas e a compra de equipamentos de apoio agrícola e suporte animal.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda aquecida para serviços em áreas de pecuária.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Sem correlação direta com o setor suinícola.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "estavel",
+              "descricao": "Mercado estável.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Foco voltado para pastagens e grãos para ração.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tdXpfZ3lzY3pWM0plN2s1dXhJMWFHVml3RmsyVFVHN0IybGJqMUZpMzdpRnpvX3p6c1F3UmtTY3gxdUttQzUxU041Ujl1SlJPN3EyenBhdmE?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiWEFVX3lxTE9tdXpfZ3lzY3pWM0plN2s1dXhJMWFHVml3RmsyVFVHN0IybGJqMUZpMzdpRnpvX3p6c1F3UmtTY3gxdUttQzUxU041Ujl1SlJPN3EyenBhdmE?oc=5\" target=\"_blank\" rel=\"noopener\">Jiemian.com · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N30",
+          "titulo_noticia": "Especialistas destacam a revolução digital para tornar máquinas autônomas",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Durante conferência de equipamentos, especialistas pontuaram a urgência de aproveitar a era digital para capacitar o maquinário agrícola a operar de forma autônoma.",
+          "relevancia": "media",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "A aceleração tecnológica eleva o valor agregado dos tratores e implementos inteligentes, atraindo produtores focados em agricultura de precisão.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Valorização de modelos com tecnologias de autonomia.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Adocão de sistemas inteligentes de mapeamento de colheita.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Implementação de corte automático e sensores de precisão.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Sistemas de taxa variável para otimizar o plantio.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Tm5oeDVKVk1GbDZEOXB1UjhGMl9PRDA3MFI3cWt3alhjVnNJM29NRzFwTHlYWkZMb000eUo0aXBOQjJpb2Z6RmJEWEk4ZGZndVNvRzd2cU5kbk5keXI1TXBfZk93bHVaRHpyd1hnZnBPa2EyaTRuckJTbEI1QQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMifkFVX3lxTFA5Tm5oeDVKVk1GbDZEOXB1UjhGMl9PRDA3MFI3cWt3alhjVnNJM29NRzFwTHlYWkZMb000eUo0aXBOQjJpb2Z6RmJEWEk4ZGZndVNvRzd2cU5kbk5keXI1TXBfZk93bHVaRHpyd1hnZnBPa2EyaTRuckJTbEI1QQ?oc=5\" target=\"_blank\" rel=\"noopener\">新华网 · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "in": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "Monção",
+          "icone": "🌧️",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "Déficit na monção afeta safra de verão e reduz receita ante Novembro.",
+          "impactos": "Demanda por tratores e colheitadeiras tende a adiar compras devido à quebra de safra.",
+          "fonte": "Investing.com India"
+        },
+        {
+          "titulo": "Preço Mínimo (MSP)",
+          "icone": "⚖️",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Foco em garantir MSP apenas para agricultores genuínos, cortando intermediários ante Novembro.",
+          "impactos": "Manutenção cautelosa na aquisição de plantadeiras e pulverizadores pelos produtores.",
+          "fonte": "India Today"
+        },
+        {
+          "titulo": "Créd./Subs. Tratores",
+          "icone": "💳",
+          "tendencia": "expansiva",
+          "direcao": "melhorando",
+          "descricao": "Lançamento de programas de empreendedorismo em saúde do solo expande crédito ante Novembro.",
+          "impactos": "Acelera a demanda por tratores de média potência e equipamentos de preparo.",
+          "fonte": "The Tribune"
+        },
+        {
+          "titulo": "Prod. Grãos",
+          "icone": "🌾",
+          "tendencia": "baixa",
+          "direcao": "piorando",
+          "descricao": "Secas reduzem a produção de algodão e grãos de verão ante Novembro.",
+          "impactos": "Reduz o investimento em colheitadeiras e plantadeiras de grande porte.",
+          "fonte": "Urban Acres"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "Queda de receita em insumos (Bayer) e custos de laticínios pioram margens ante Novembro.",
+          "impactos": "Produtores adotam postura neutra ou adiam a compra de novos tratores.",
+          "fonte": "Multibagg AI"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Queda drástica nas vendas de tratores em novembro e déficit de monção freiam o mercado indiano.",
+        "termometro": "incerto",
+        "leitura": "O mercado de máquinas na Índia enfrenta forte retração (queda de quase 40% nas vendas de tratores em novembro), impulsionada por déficits na monção e impacto nas safras de verão. Apesar de programas federais de crédito e saúde do solo, a quebra de safra e a cautela com margens geram um cenário de adiamento de investimentos.",
+        "riscos": [
+          "Déficit prolongado de monção reduzindo renda rural.",
+          "Queda acentuada nas vendas de tratores no varejo.",
+          "Pressão inflacionária e custos de insumos agrícolas."
+        ],
+        "oportunidades": [
+          "Programas governamentais de empreendedorismo agrícola e digitalização.",
+          "Diversificação para oleaginosas e culturas de inverno.",
+          "Demanda por mecanização voltada à eficiência de insumos."
+        ],
+        "monitorar": [
+          "Dados de vendas de tratores FADA em janeiro de 2027.",
+          "Evolução do plantio de inverno em dezembro.",
+          "Implementação do programa de saúde do solo."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N1",
+          "titulo_noticia": "Apenas agricultores genuínos receberão MSP de arroz, com eliminação de intermediários",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Lideranças políticas reforçam rigor na distribuição do preço mínimo (MSP) para garantir que o subsídio chegue diretamente ao produtor real.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Ajusta o fluxo de caixa dos produtores de arroz, impactando indiretamente a decisão de investimento em máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Demanda estável sem grandes impulsos.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Efeito neutro na aquisição.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Sem alteração imediata.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Investimentos mantidos em compasso de espera.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXp0WUtmTEk3YUJweE8tWmtpdndIQzgxVGxDYzlQVmNUU0Z3VEtNYllGNGRqelBDSEVMNE9BOWctU00zRXV6UGdldHB1NzdEWjhNdWpHMEVPb0VCclFOZ2s4U3g4T0dtdFdZLUQ1b1JwNU96dXJGSlAyTU43Q2czbjZSdkxIekNRSmhYNjBicFBlbjRUQ0JyVHJDZGhEaUpSQVQ5MGFQaXk3UkN6aEQ0bDVqZWR3LTk0RkVtMVUzVW5fT3FxblBlYWZOeGV2aDEyaGQ1Vm1tWUNiS0xuS2FHQmRB0gHnAUFVX3lxTE0wWkIwaEcycElwcE4wOHlZbFhRaERLeng3ampQeFBJOWxwRkluTU9nT1RyQjJ0Qk9YOFV5X3ZhMVYyejE3ckFpZi1pcDRvN3FHRHdkS3lfX2tza0FZNG4ySHVfWFM1MGQwRmFBY2t6UEs3MDdrdmRUOFlYZzJDTmRPZDFjUE54blBoalB4V2dRemtMbGhCOVAzZW5MOWd5eDNHcmFRd1luOXUwal9ZMHhKVVFvVXhVbWVRdm9GeDFQOWJFQnZIbzhMd24tTkVWanNNRFhiR01sTEpaMndOOHZqYVVYOXdaYw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi4gFBVV95cUxOWXp0WUtmTEk3YUJweE8tWmtpdndIQzgxVGxDYzlQVmNUU0Z3VEtNYllGNGRqelBDSEVMNE9BOWctU00zRXV6UGdldHB1NzdEWjhNdWpHMEVPb0VCclFOZ2s4U3g4T0dtdFdZLUQ1b1JwNU96dXJGSlAyTU43Q2czbjZSdkxIekNRSmhYNjBicFBlbjRUQ0JyVHJDZGhEaUpSQVQ5MGFQaXk3UkN6aEQ0bDVqZWR3LTk0RkVtMVUzVW5fT3FxblBlYWZOeGV2aDEyaGQ1Vm1tWUNiS0xuS2FHQmRB0gHnAUFVX3lxTE0wWkIwaEcycElwcE4wOHlZbFhRaERLeng3ampQeFBJOWxwRkluTU9nT1RyQjJ0Qk9YOFV5X3ZhMVYyejE3ckFpZi1pcDRvN3FHRHdkS3lfX2tza0FZNG4ySHVfWFM1MGQwRmFBY2t6UEs3MDdrdmRUOFlYZzJDTmRPZDFjUE54blBoalB4V2dRemtMbGhCOVAzZW5MOWd5eDNHcmFRd1luOXUwal9ZMHhKVVFvVXhVbWVRdm9GeDFQOWJFQnZIbzhMd24tTkVWanNNRFhiR01sTEpaMndOOHZqYVVYOXdaYw?oc=5\" target=\"_blank\" rel=\"noopener\">India Today · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N4",
+          "titulo_noticia": "Ministro da Agricultura lança Programa de Empreendedorismo em Saúde do Solo",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Nova iniciativa federal visa fomentar o empreendedorismo rural ligado à análise de solo, facilitando o acesso a tecnologias e crédito.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Incentiva a modernização e o uso de crédito subsidiado, estimulando a aquisição de equipamentos de pequeno e médio porte.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Estímulo à renovação de frotas menores.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Impacto indireto limitado.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Maior busca por aplicação precisa.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Demanda estável.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPdndwUHdDX01RTU9meHdxTng1NXpLbXZ5aUpqdzZIMHdrNEd1VE1UMmtnaFVheTU5aVA3ZC1lRzdlSjF2VFVvbmJlQ0xWaHh1WlBRM0pMNHJFOG1PaENIYmlQX2VuN2FsTXJHVnVGVmw4YnRhbHJ3VUp5R3JZQnhVZGRhX09zMS1hQVJHUmQ0U2tia3N0b2xnRHhnQzR4TFlIeEFCaHFsekF4dFpjcGdDb0hnTXpVaWFhWHF0VG5tU3N2dDdmNVd2aVVDVVE2UUhETUFFMFBDbHZCNE9lSlU0MjZTWHBRdDhGY3o3LWQ3bFJVWFk5ZUtsYXNzTUw5UVkzOXFSNUl0cUVLZ9IBigJBVV95cUxPdndwUHdDX01RTU9meHdxTng1NXpLbXZ5aUpqdzZIMHdrNEd1VE1UMmtnaFVheTU5aVA3ZC1lRzdlSjF2VFVvbmJlQ0xWaHh1WlBRM0pMNHJFOG1PaENIYmlQX2VuN2FsTXJHVnVGVmw4YnRhbHJ3VUp5R3JZQnhVZGRhX09zMS1hQVJHUmQ0U2tia3N0b2xnRHhnQzR4TFlIeEFCaHFsekF4dFpjcGdDb0hnTXpVaWFhWHF0VG5tU3N2dDdmNVd2aVVDVVE2UUhETUFFMFBDbHZCNE9lSlU0MjZTWHBRdDhGY3o3LWQ3bFJVWFk5ZUtsYXNzTUw5UVkzOXFSNUl0cUVLZw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiigJBVV95cUxPdndwUHdDX01RTU9meHdxTng1NXpLbXZ5aUpqdzZIMHdrNEd1VE1UMmtnaFVheTU5aVA3ZC1lRzdlSjF2VFVvbmJlQ0xWaHh1WlBRM0pMNHJFOG1PaENIYmlQX2VuN2FsTXJHVnVGVmw4YnRhbHJ3VUp5R3JZQnhVZGRhX09zMS1hQVJHUmQ0U2tia3N0b2xnRHhnQzR4TFlIeEFCaHFsekF4dFpjcGdDb0hnTXpVaWFhWHF0VG5tU3N2dDdmNVd2aVVDVVE2UUhETUFFMFBDbHZCNE9lSlU0MjZTWHBRdDhGY3o3LWQ3bFJVWFk5ZUtsYXNzTUw5UVkzOXFSNUl0cUVLZ9IBigJBVV95cUxPdndwUHdDX01RTU9meHdxTng1NXpLbXZ5aUpqdzZIMHdrNEd1VE1UMmtnaFVheTU5aVA3ZC1lRzdlSjF2VFVvbmJlQ0xWaHh1WlBRM0pMNHJFOG1PaENIYmlQX2VuN2FsTXJHVnVGVmw4YnRhbHJ3VUp5R3JZQnhVZGRhX09zMS1hQVJHUmQ0U2tia3N0b2xnRHhnQzR4TFlIeEFCaHFsekF4dFpjcGdDb0hnTXpVaWFhWHF0VG5tU3N2dDdmNVd2aVVDVVE2UUhETUFFMFBDbHZCNE9lSlU0MjZTWHBRdDhGY3o3LWQ3bFJVWFk5ZUtsYXNzTUw5UVkzOXFSNUl0cUVLZw?oc=5\" target=\"_blank\" rel=\"noopener\">The Tribune · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N14",
+          "titulo_noticia": "Giro de Modi por quatro países busca acordos comerciais com EUA, UE e Canadá",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O governo indiano avança em negociações estratégicas de comércio exterior para expandir exportações e diversificar parcerias globais.",
+          "relevancia": "media",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Acordos comerciais podem dinamizar o agronegócio exportador de médio prazo, gerando confiança para investimentos industriais.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Efeito de longo prazo.",
+              "segmento_impactado": ""
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto imediato.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Neutro.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Neutro.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZThYXzdfejRKYmU3Mm10YXlRMDVtOWpndzdackVQRVJGa0xHTU5xOEtTcjcwSFRBMlZPY1Bwek5wcktCYUNJVm5aWU0zZmUxelJHMWYtQVV2Yk9uME5xN3VIalVmRVNMSXRlNkxIRTNHOVhiNnRHQ0F1TVRrLXB5WHA1V0E1Q2xBWkxtTE15S0xDaF9NYWpaY3RkSVI2MlY5NDB3dE9iZUVVdnI1Z0NQc2hKdy1JOVJ2Sm44THY5NkhNMW1xUFN4djdIVjltWGdlWFhRcVNJZHBUQXdSUVRVbw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPZThYXzdfejRKYmU3Mm10YXlRMDVtOWpndzdackVQRVJGa0xHTU5xOEtTcjcwSFRBMlZPY1Bwek5wcktCYUNJVm5aWU0zZmUxelJHMWYtQVV2Yk9uME5xN3VIalVmRVNMSXRlNkxIRTNHOVhiNnRHQ0F1TVRrLXB5WHA1V0E1Q2xBWkxtTE15S0xDaF9NYWpaY3RkSVI2MlY5NDB3dE9iZUVVdnI1Z0NQc2hKdy1JOVJ2Sm44THY5NkhNMW1xUFN4djdIVjltWGdlWFhRcVNJZHBUQXdSUVRVbw?oc=5\" target=\"_blank\" rel=\"noopener\">RuralVoice · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N22",
+          "titulo_noticia": "Déficit na monção indiana ameaça principais culturas de verão",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Análises apontam que a escassez de chuvas compromete o rendimento das lavouras de verão, reduzindo a liquidez dos produtores rurais.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "A quebra de safra reduz diretamente a renda agrícola, provocando o adiamento imediato na compra de novas máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Retração nas vendas de todas as potências.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Adiamento de compras de grande porte.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Redução no uso de defensivos e novos equipamentos.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Queda na demanda por renovação.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVNCYnJuU2JnY18tNWd0dkVvbUROVHA5U3U5QWI3YXZiMXJhTThwME9zT3VQcWEtV0JQeVh2QWdvb3pnTW15LVM5TjNIQWhLWU9Da2ZDTXR1b2M0MEd0d25lbnNVQXVxWFpZVFdqSC1vS0FIS0EySFMyTkpwVmV6Ymg0Vnktd0lkeXBBem02YkZlSDgtODFESWxETEVXQVZvSkpRWWY1dHBndHc?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxONVNCYnJuU2JnY18tNWd0dkVvbUROVHA5U3U5QWI3YXZiMXJhTThwME9zT3VQcWEtV0JQeVh2QWdvb3pnTW15LVM5TjNIQWhLWU9Da2ZDTXR1b2M0MEd0d25lbnNVQXVxWFpZVFdqSC1vS0FIS0EySFMyTkpwVmV6Ymg0Vnktd0lkeXBBem02YkZlSDgtODFESWxETEVXQVZvSkpRWWY1dHBndHc?oc=5\" target=\"_blank\" rel=\"noopener\">Investing.com India · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N30",
+          "titulo_noticia": "Vendas de tratores na Índia caem 39,68% em novembro, aponta FADA",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Os dados oficiais da Federação das Associações de Concessionários de Automóveis mostram forte retração no varejo de tratores.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Confirma a desaceleração severa do mercado interno de máquinas agrícolas, exigindo ajuste de produção das montadoras.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Queda drástica no volume comercializado.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Acompanha a retração geral do mercado.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Demanda reprimida.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Baixo interesse em novos investimentos.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNEdxOHUyc211dFpGRFNaTjRxOVNwX1RJV2NIR2NNVnlHOXB4bDVITlpYMGJESFlESlE4djNtUTdDWS1tQ0xYeDdoTV84V1g4NXY4b05RS2FHNFp3WG9JN3N1bjM2eG94cndBaTQyMmtqVkRLMnVEUW8zT2c4ME9LWC1Dc0k0YXpCU1pjNDlxNTV3YThMWThTRGZkMmJZVk5JMDNWUnEtUC1sRmNDeFo2NmRNQnlsMGpaSUlVUXk5dFR0bkZwS1BoNlZyUHM1SURuNzdzOGEyOEHSAeABQVVfeXFMTTlhVnpOeHhkamFtWmthTkZub2JrMHphSjBQb1VrV1JBdVlPUTkwVmZyVHdIM3p6Z29SLUdYaDlQUzdiWWhTR2Z3ZF9XWGkzeWtaRDZvWjFIRldhdDhfOHJvcFNrZmI5RUlDMV93M3djYjdPNExCWi13SnJud0xOb1NNVW9XT19WY3otU1RWR3NVNEhzb29COEZweE9zd1p1UWFSeC11VWN6MVVKeG9NWTdjUjBhRE5JOUFkYkRQU2NiMmRwZVdIMWhTRjBjWkFoWERicFlKc2xGZnFYMFp0c0g?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi2AFBVV95cUxNNEdxOHUyc211dFpGRFNaTjRxOVNwX1RJV2NIR2NNVnlHOXB4bDVITlpYMGJESFlESlE4djNtUTdDWS1tQ0xYeDdoTV84V1g4NXY4b05RS2FHNFp3WG9JN3N1bjM2eG94cndBaTQyMmtqVkRLMnVEUW8zT2c4ME9LWC1Dc0k0YXpCU1pjNDlxNTV3YThMWThTRGZkMmJZVk5JMDNWUnEtUC1sRmNDeFo2NmRNQnlsMGpaSUlVUXk5dFR0bkZwS1BoNlZyUHM1SURuNzdzOGEyOEHSAeABQVVfeXFMTTlhVnpOeHhkamFtWmthTkZub2JrMHphSjBQb1VrV1JBdVlPUTkwVmZyVHdIM3p6Z29SLUdYaDlQUzdiWWhTR2Z3ZF9XWGkzeWtaRDZvWjFIRldhdDhfOHJvcFNrZmI5RUlDMV93M3djYjdPNExCWi13SnJud0xOb1NNVW9XT19WY3otU1RWR3NVNEhzb29COEZweE9zd1p1UWFSeC11VWN6MVVKeG9NWTdjUjBhRE5JOUFkYkRQU2NiMmRwZVdIMWhTRjBjWkFoWERicFlKc2xGZnFYMFp0c0g?oc=5\" target=\"_blank\" rel=\"noopener\">Autocar Professional · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N25",
+          "titulo_noticia": "Ciclo de tratores: mais máquinas ou mais mecanização?",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Especialistas discutem a transição do mercado indiano para uma agricultura mais tecnificada em vez do mero aumento de frotas.",
+          "relevancia": "media",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Sinaliza mudança estrutural na demanda, priorizando tratores mais potentes e implementos tecnológicos.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Busca por maior eficiência e potência.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Foco em produtividade.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Adoção de agricultura de precisão.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Demanda por maior tecnologia de plantio.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1Yxb1NnZUswVVFmRG5oMDY0QzRGS2JWN1BEcVZLNGVEeE1fY1AzN0xUUTNKRUJQVnBxWnBIOUNYMHNqVGJHRnh0OEpObERRTURRRmk4YkFCd2VnSlBCeDN0OGFYdUhTdF9lOUdfcXlfR1JSSFBmQlFQc0dEMnNxcktrWHJTWThleWhPdWtnU1BmeEVFbkdKdTdxZVQ5X2R4T2d1NQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMipAFBVV95cUxQQ1Yxb1NnZUswVVFmRG5oMDY0QzRGS2JWN1BEcVZLNGVEeE1fY1AzN0xUUTNKRUJQVnBxWnBIOUNYMHNqVGJHRnh0OEpObERRTURRRmk4YkFCd2VnSlBCeDN0OGFYdUhTdF9lOUdfcXlfR1JSSFBmQlFQc0dEMnNxcktrWHJTWThleWhPdWtnU1BmeEVFbkdKdTdxZVQ5X2R4T2d1NQ?oc=5\" target=\"_blank\" rel=\"noopener\">AgroSpectrum India · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    }
+  },
+  "de": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "PAC/Subsídios",
+          "icone": "🇪🇺",
+          "tendencia": "restritiva",
+          "direcao": "piorando",
+          "descricao": "Pressão sobre subsídios da PAC e reformas fiscais aumentam custos ante Novembro.",
+          "impactos": "Produtores devem adiar compras de tratores e colheitadeiras.",
+          "fonte": "Bauernzeitung, STERN.de"
+        },
+        {
+          "titulo": "Custo Energia/Insumos",
+          "icone": "⚡",
+          "tendencia": "alta",
+          "direcao": "piorando",
+          "descricao": "Inflação e custos operacionais elevados pressionam as margens comparado a Novembro.",
+          "impactos": "Demanda por pulverizadores e plantadeiras tende a desacelerar.",
+          "fonte": "top agrar"
+        },
+        {
+          "titulo": "Reg. Ambiental",
+          "icone": "🌿",
+          "tendencia": "restritiva",
+          "direcao": "estavel",
+          "descricao": "Exigências de biodiversidade mantêm-se restritivas ante Novembro.",
+          "impactos": "Investimentos em novas máquinas focam em eficiência, mantendo compras neutras.",
+          "fonte": "Gabot.de"
+        },
+        {
+          "titulo": "Prod. Grãos",
+          "icone": "🌾",
+          "tendencia": "estavel",
+          "direcao": "estavel",
+          "descricao": "Volume de colheita estável, mas com desafios climáticos no horizonte ante Novembro.",
+          "impactos": "Demanda por colheitadeiras e tratores permanece cautelosa.",
+          "fonte": "taz.de"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "Grãos estáveis e custos altos reduzem margens; suinocultores sofrem mais ante Novembro.",
+          "impactos": "Adiantamento de frotas adiado para tratores de média e alta potência.",
+          "fonte": "top agrar"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Pressão de custos e incerteza política na Alemanha reduzem apetite por novas máquinas.",
+        "termometro": "negativo",
+        "leitura": "A incerteza política e o debate sobre cortes de subsídios e taxas geram cautela no campo. Custos elevados e margens apertadas fazem com que os agricultores alemães adiem investimentos de longo prazo em tratores e colheitadeiras, focando apenas na reposição essencial.",
+        "riscos": [
+          "Cortes adicionais nos subsídios agrícolas da UE.",
+          "Aumento nos custos de insumos e energia.",
+          "Instabilidade política regional."
+        ],
+        "oportunidades": [
+          "Financiamento para tecnologias de precisão.",
+          "Demanda por eficiência energética em tratores."
+        ],
+        "monitorar": [
+          "Decisões sobre a reforma da taxa de veículos.",
+          "Negociações do acordo Mercosul-UE."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N3",
+          "titulo_noticia": "Reform der Kfz-Steuer: Was Klingbeils Pläne für Sie bedeuten",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Planos de reforma da taxa de veículos geram debates intensos sobre o impacto financeiro para os agricultores alemães.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Aumento de impostos reduz a renda disponível do produtor, desestimulando a aquisição de novos tratores.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Adiamento na substituição de frotas.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Demanda restrita à reposição crítica.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto direto imediato.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Redução de investimentos em novos implementos.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiswFBVV95cUxON1YxVERNSm94SnBxdl9FT1NmNzJjcDdrUFpmN0FnSFgxcWpxZFpESnlDMHVPOWQ2MFpKRUlvTVB2NEktejh2OV9PWGVBQXZaMXl0bUNUUnh6ZWJNMG9uSWFXemNBMjBIM1dCcTRuNnE1WXhNQk45M3BObkNnRzZhRHBnY2x0Nl9Hb1lRNFdZb2Vzbk0yTnVLaHFfLXRnazVDVlFMRmc1anJ2LWlVV2R3OVVSZw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiswFBVV95cUxON1YxVERNSm94SnBxdl9FT1NmNzJjcDdrUFpmN0FnSFgxcWpxZFpESnlDMHVPOWQ2MFpKRUlvTVB2NEktejh2OV9PWGVBQXZaMXl0bUNUUnh6ZWJNMG9uSWFXemNBMjBIM1dCcTRuNnE1WXhNQk45M3BObkNnRzZhRHBnY2x0Nl9Hb1lRNFdZb2Vzbk0yTnVLaHFfLXRnazVDVlFMRmc1anJ2LWlVV2R3OVVSZw?oc=5\" target=\"_blank\" rel=\"noopener\">STERN.de · 04/12/2026</a>",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N12",
+          "titulo_noticia": "GAP-Reform könnte 460 Millionen Euro mehr pro Jahr kosten",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "A reforma da Política Agrícola Común pode aumentar custos e pressionar as plantações e pagamentos diretos.",
+          "relevancia": "alta",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Menor suporte financeiro direto limita a capacidade de investimento dos agricultores em maquinário pesado.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Queda na procura por alta potência.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Retração em compras de grande porte.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Foco apenas em modelos essenciais.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Retração na renovação de plantadeiras.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxObU0yek9kcTh5NWJISTJDamdsa1R1d0NMSm1ncHpUUGRsRE94N1U1WDd5bXZxSDRfSl9NZFczbTFMNnVCX2R2NHpHUUVUc29XWTVZbWs2R3ZHMjZmWXBkOWkyUTlMOUk4aW1waXVQV0ZSYWU2bXZwdzJ3ZkFRRUpXUk9sMWNyZjZhYTE2cVRBLVVQanpmQUduTXhBd2VYU3g1VUI2ZnhiaWk4ZW9FVWhkUFAybGdyYWlHd2p4ZUFqaG53TU1hREM2WlFoY1F2UU1p?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi0AFBVV95cUxObU0yek9kcTh5NWJISTJDamdsa1R1d0NMSm1ncHpUUGRsRE94N1U1WDd5bXZxSDRfSl9NZFczbTFMNnVCX2R2NHpHUUVUc29XWTVZbWs2R3ZHMjZmWXBkOWkyUTlMOUk4aW1waXVQV0ZSYWU2bXZwdzJ3ZkFRRUpXUk9sMWNyZjZhYTE2cVRBLVVQanpmQUduTXhBd2VYU3g1VUI2ZnhiaWk4ZW9FVWhkUFAybGdyYWlHd2p4ZUFqaG53TU1hREM2WlFoY1F2UU1p?oc=5\" target=\"_blank\" rel=\"noopener\">Bauernzeitung · 03/12/2026</a>",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N17",
+          "titulo_noticia": "Mercosur-Handelsabkommen: Brasilien baut Agrargeschäft aus",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "O avanço do acordo Mercosul-UE preocupa produtores locais com a competitividade das importações agrícolas sul-americanas.",
+          "relevancia": "media",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Pressão competitiva externa pode deprimir preços internos de commodities, afetando o caixa dos agricultores.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Cautela generalizada nos investimentos.",
+              "segmento_impactado": ""
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Decisões de compra adiadas.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Estável.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Cautela na aquisição.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEFkRHEtcmdDbHFST19IVnpoZFJaYWRWMDVpOWRRTzVBSVRqVEZzQmkzTG43NlNaRHdyaTh6YVlNaEN1a0JXMFo2SFdpWHFiOTF2TTdxajZaSEpKWm54RkFBZTBHdzhFR0pDVUUxWVBHRHBxTTJvR0o4NmhCTktVU3JoRmR4RDVuaHNJdzdTSVR1X2ZpckpfanUzTF9fWEJzZmxMbVFxdEtncW1JenB1LWJkbTdIUDQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMitwFBVV95cUxQcEFkRHEtcmdDbHFST19IVnpoZFJaYWRWMDVpOWRRTzVBSVRqVEZzQmkzTG43NlNaRHdyaTh6YVlNaEN1a0JXMFo2SFdpWHFiOTF2TTdxajZaSEpKWm54RkFBZTBHdzhFR0pDVUUxWVBHRHBxTTJvR0o4NmhCTktVU3JoRmR4RDVuaHNJdzdTSVR1X2ZpckpfanUzTF9fWEJzZmxMbVFxdEtncW1JenB1LWJkbTdIUDQ?oc=5\" target=\"_blank\" rel=\"noopener\">www.agrarzeitung.de · 10/11/2026</a>",
+          "data_publicacao": "2026-11-10"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N18",
+          "titulo_noticia": "El Niño: Was das Rekord-Wetterphänomen für die Agrarmärkte bedeutet",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Fenômenos climáticos extremos geram volatilidade nos mercados agrícolas globais e incerteza produtiva local.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Riscos climáticos aumentam a cautela do produtor na alocação de capital para novos equipamentos.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "neutro",
+              "descricao": "Sem alteração imediata na demanda.",
+              "segmento_impactado": ""
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Dependência do resultado final da safra.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Manutenção do uso atual.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Estável.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHN4VmZ5SlBhS0pmS2g0emkyWHZsb3lHbER3VjktV3g0ak5RQW1IeFlWN040b1BGdkNDdndVMFNVdlg1U2hLV1IwVlZhN1lzOG9tVGtKbWNFdWN4R2cyZzZfZFJJaHNUQ2VxNTZMTTZrcngzbUJWRUwyZ0dnU2ttZ1FLNTJDTnp6RXFiR3JiNjR1OG9GQ25obGpUVmZVZG5ockhEZkl5M01TR0d5NHROTmZLYU8?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMitAFBVV95cUxPSHN4VmZ5SlBhS0pmS2g0emkyWHZsb3lHbER3VjktV3g0ak5RQW1IeFlWN040b1BGdkNDdndVMFNVdlg1U2hLV1IwVlZhN1lzOG9tVGtKbWNFdWN4R2cyZzZfZFJJaHNUQ2VxNTZMTTZrcngzbUJWRUwyZ0dnU2ttZ1FLNTJDTnp6RXFiR3JiNjR1OG9GQ25obGpUVmZVZG5ockhEZkl5M01TR0d5NHROTmZLYU8?oc=5\" target=\"_blank\" rel=\"noopener\">Table.Briefings · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N20",
+          "titulo_noticia": "Größter Traktoren-Hersteller der Welt steht vor Absatzkrise im Heimatmarkt",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "O maior fabricante de tratores do mundo enfrenta uma crise de vendas em seu mercado doméstico.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Reflete a retração profunda na demanda do setor de máquinas agrícolas e excesso de estoque.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Queda acentuada nas vendas locais.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Desaceleração nas entregas.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Redução de novos pedidos.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Baixa movimentação no mercado.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEVOUmdQNmhEM3lkd1dYdjRRSUxrOE4zb0EzMW9OcEdGN0tjWld6OUJkcWN1UTdmUXNmbVZnTzJ4dlpRSjF0MzQ4SU9lNzlWZEFOSVBLRmIzQTJra2RVRzlHcnpBOW9saTk2OGlBX0tISVByRkJSeFR3Wm9aMmpyZDVxVWZ4MDNnUkwwZDNMWm5JOTMxMkZTblJvdWJNLUlvWXN2c25tZHlxZ1NJNndCdzFXU0RPd1Y1?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiuAFBVV95cUxONEVOUmdQNmhEM3lkd1dYdjRRSUxrOE4zb0EzMW9OcEdGN0tjWld6OUJkcWN1UTdmUXNmbVZnTzJ4dlpRSjF0MzQ4SU9lNzlWZEFOSVBLRmIzQTJra2RVRzlHcnpBOW9saTk2OGlBX0tISVByRkJSeFR3Wm9aMmpyZDVxVWZ4MDNnUkwwZDNMWm5JOTMxMkZTblJvdWJNLUlvWXN2c25tZHlxZ1NJNndCdzFXU0RPd1Y1?oc=5\" target=\"_blank\" rel=\"noopener\">agrarheute.com · 05/12/2026</a>",
+          "data_publicacao": "2026-12-05"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N27",
+          "titulo_noticia": "Ritchie Bros.: Rekordauktion von Landtechnik in Meppen",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Leilão recorde de maquinário usado em Meppen mostra alta oferta de equipamentos de segunda mão.",
+          "relevancia": "media",
+          "horizonte": "imediato",
+          "por_que_importa": "A alta oferta de máquinas usadas pode canibalizar as vendas de equipamentos novos.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Migração da demanda para o mercado de usados.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Preferência por máquinas usadas revisadas.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Impacto moderado.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Estável.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXN0aUN3d0RYX3NqUExlMFdzQUtXblJBWmhBbmYyQ0Q4TEw3dXJ3bFlxVFFuWHBnWGFBeGJ2WkVLb1RwQW4tbC1LX2xJOUNhTHk0YXdONXhwYnpzUG9YNU9mM1pDVld2MkdNSWFuMlN3eE1YWThfREl5ajFZLTdMUmstYjBxQzJfLWg3d3RrXy1KcWk5TTZpZTdsc1ZPbkhmX2M0UEQ1dHM3Zw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiqgFBVV95cUxPWXN0aUN3d0RYX3NqUExlMFdzQUtXblJBWmhBbmYyQ0Q4TEw3dXJ3bFlxVFFuWHBnWGFBeGJ2WkVLb1RwQW4tbC1LX2xJOUNhTHk0YXdONXhwYnpzUG9YNU9mM1pDVld2MkdNSWFuMlN3eE1YWThfREl5ajFZLTdMUmstYjBxQzJfLWg3d3RrXy1KcWk5TTZpZTdsc1ZPbkhmX2M0UEQ1dHM3Zw?oc=5\" target=\"_blank\" rel=\"noopener\">top agrar · 05/12/2026</a>",
+          "data_publicacao": "2026-12-05"
+        }
+      ]
+    }
+  },
+  "fr": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "PAC",
+          "icone": "🇪🇺",
+          "tendencia": "incerto",
+          "direcao": "piorando",
+          "descricao": "Debates orçamentários geram incertezas sobre o repasse de auxílios ante Novembro.",
+          "impactos": "Produtores adiam investimentos em tratores e colheitadeiras devido ao risco de corte de subsídios.",
+          "fonte": "La France Agricole"
+        },
+        {
+          "titulo": "Clima & Safra",
+          "icone": "🌦️",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "Secas e quebras severas em frutas e forragens reduzem a liquidez ante Novembro.",
+          "impactos": "Queda drástica na compra de pulverizadores e tratores de baixa potência para áreas afetadas.",
+          "fonte": "Ouest-France"
+        },
+        {
+          "titulo": "Mercosul-UE/Protestos",
+          "icone": "🌐",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Pressões protecionistas continuam em pauta em Bruxelas sem avanços decisivos ante Novembro.",
+          "impactos": "Demanda por colheitadeiras e plantadeiras permanece neutra com cautela nos financiamentos.",
+          "fonte": "Paysans de la Loire"
+        },
+        {
+          "titulo": "Custo de Insumos",
+          "icone": "📦",
+          "tendencia": "alta",
+          "direcao": "piorando",
+          "descricao": "Preços de forragens e insumos disparam devido a quebras de safra ante Novembro.",
+          "impactos": "Aumento de custos comprime margens, induzindo produtores a adiar a renovação de frotas.",
+          "fonte": "La Montagne"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "Leite melhora levemente, mas setores de frutas e pecuária sofrem com quebras ante Novembro.",
+          "impactos": "Demanda por tratores e pulverizadores desacelera generalizadamente, exceto no setor leiteiro.",
+          "fonte": "Ouest-France"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Orçamento incerto e quebras climáticas severas travam investimentos em máquinas agrícolas na França.",
+        "termometro": "incerto",
+        "leitura": "Os debates orçamentários no Senado francês e os alertas sobre o corte de auxílios agrícolas aumentam a aversão ao risco. Paralelamente, quebras de safra por secas e geadas pressionam as margens dos produtores. Com menor liquidez e incerteza regulamentar, a tendência é de adiamento na aquisição de tratores e colheitadeiras.",
+        "riscos": [
+          "Corte efetivo de subsídios agrícolas no orçamento.",
+          "Agravamento da escassez de forragem para pecuaristas.",
+          "Pressão inflacionária sobre insumos essenciais."
+        ],
+        "oportunidades": [
+          "Linhas de financiamento para eletrificação e energia.",
+          "Demanda pontual em setores resilientes como o leiteiro."
+        ],
+        "monitorar": [
+          "Votação final do orçamento de 2027 no Parlamento.",
+          "Evolução das negociações da PAC em Bruxelas."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N1",
+          "titulo_noticia": "Orçamento: o que lembrar dos debates no Senado para a agricultura",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "O Senado francês debateu intensamente o orçamento agrícola, confrontando propostas governamentais e gerando forte expectativa sobre o futuro dos subsídios e auxílios ao setor.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A indefinição orçamentária afeta diretamente a confiança do agricultor para assumir financiamentos de longo prazo para máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Cautela na compra de novos tratores.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Adiamento de investimentos de alto valor.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Retração na modernização de frotas.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Demanda estagnada por novas tecnologias.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHFkSThhdXZWN1lEdDRKTzRwLTJURVQxZnJOLUFiRlhJMzhwRHpkRWUwRXhEcHAwSWlpR0FRSUFmaW1rUURpdDMtTjYwVWxlaGlibHFrN0NSRmtHNlJpODNWb0hvZmp4OVZPaDRScGJsaHVCbGlIWmNDbm1rakY1dllLXzhUWlRzVGgxT04tZGtPdllCcFZTSFdLdmZvcTdSZ3FCZjhCQW9ZZnczdk9kNWxMX0JPV29mNERKaUo4Mm0wazF3UmxNUVRn0gHPAUFVX3lxTE91OGJvUEkyelpGYXVqOWFmX0tsR0M1am5aaWxLVTEzNm5SdDNqUGRIRnU2b3ZhcDhIR1J3bjdMM2ZKc2taRjlIbkpNWVRybURJdEpXaWgtVnZwWmhTY3FBQ2haLUo0cjhsX0VjWi1oQ3RLZm5PS3R2ZzlRZnB3Z2RUaVVoMnR6ZXFnZS1qZzRFbmVZNGNEZkNwX0ZXanJ4SUVwZ3RuUmxTMVU4cjhiMlpXcHVmQkVmdXVGUFVfYVh1bjZ3Q0xLNVpfdWc0OFRtOA?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxOUHFkSThhdXZWN1lEdDRKTzRwLTJURVQxZnJOLUFiRlhJMzhwRHpkRWUwRXhEcHAwSWlpR0FRSUFmaW1rUURpdDMtTjYwVWxlaGlibHFrN0NSRmtHNlJpODNWb0hvZmp4OVZPaDRScGJsaHVCbGlIWmNDbm1rakY1dllLXzhUWlRzVGgxT04tZGtPdllCcFZTSFdLdmZvcTdSZ3FCZjhCQW9ZZnczdk9kNWxMX0JPV29mNERKaUo4Mm0wazF3UmxNUVRn0gHPAUFVX3lxTE91OGJvUEkyelpGYXVqOWFmX0tsR0M1am5aaWxLVTEzNm5SdDNqUGRIRnU2b3ZhcDhIR1J3bjdMM2ZKc2taRjlIbkpNWVRybURJdEpXaWgtVnZwWmhTY3FBQ2haLUo0cjhsX0VjWi1oQ3RLZm5PS3R2ZzlRZnB3Z2RUaVVoMnR6ZXFnZS1qZzRFbmVZNGNEZkNwX0ZXanJ4SUVwZ3RuUmxTMVU4cjhiMlpXcHVmQkVmdXVGUFVfYVh1bjZ3Q0xLNVpfdWc0OFRtOA?oc=5\" target=\"_blank\" rel=\"noopener\">La France Agricole · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N11",
+          "titulo_noticia": "Orçamento 2027: Lecornu alerta agricultores sobre auxílios",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "O governo alertou os agricultores franceses sobre o risco real de congelamento ou perda de auxílios financeiros cruciais caso ocorra um bloqueio institucional no orçamento.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "O risco de perda de subsídios corrói a capacidade de investimento e restringe o acesso ao crédito bancário rural.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Redução na aquisição de unidades de média potência.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Queda drástica nas vendas de novas colheitadeiras.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Investimentos adiados para o próximo semestre.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Baixa procura por renovação de maquinário.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPWmMyQTFVWFRlYzhYSzhmRnRrUlZsZW53dDNIc3JycWNYZHg1b0FleUhyVjYzM0t0N1lPVXEtV2VHMWxCanJteWsxTWMwSmdwc3N6dnl3d3MtRXVNR0ZKNVVCd1hkSmpjcjZCQjJCSUYxcllwbGgtdTFqeXBzQmFXTlRVSkRRbC11a0NlWWx0TGJNQlZxZ0JoNEpVdk1aWC0xOGJkUTFNU19rUFAwOFF4eXBOQnlQMDBMOVJURkRzVVRfVTBh?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMixAFBVV95cUxPWmMyQTFVWFRlYzhYSzhmRnRrUlZsZW53dDNIc3JycWNYZHg1b0FleUhyVjYzM0t0N1lPVXEtV2VHMWxCanJteWsxTWMwSmdwc3N6dnl3d3MtRXVNR0ZKNVVCd1hkSmpjcjZCQjJCSUYxcllwbGgtdTFqeXBzQmFXTlRVSkRRbC11a0NlWWx0TGJNQlZxZ0JoNEpVdk1aWC0xOGJkUTFNU19rUFAwOFF4eXBOQnlQMDBMOVJURkRzVVRfVTBh?oc=5\" target=\"_blank\" rel=\"noopener\">Anadolu Ajansı · 03/12/2026</a>",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N18",
+          "titulo_noticia": "A queda do euro favorece as exportações europeias de cereais",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "A desvalorização recente da moeda europeia tornou os cereais do continente mais competitivos no mercado internacional, impulsionando o fluxo de exportações.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Maior competitividade externa gera caixa adicional para os produtores de cereais, estimulando futuras aquisições de maquinário pesado.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Estímulo à reposição de tratores de alta potência.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Aumento na demanda por colheitadeiras de grande porte.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Busca por pulverizadores de maior rendimento operacional.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Investimento em plantadeiras de alta precisão.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWN3dm0zZEJpQ0Frck0zZ0xnUFI3VWF1M29LYWItd3REcUg0WExWM2NGaFltZ0N1a0FWODNzcVJCVzJiQTdVRnp2bVpERXMxS3FSQnpDdWI3dEloaWY5XzRna2tQUjh4Yl82dG9wS0VmTUdrZ2RlT09sa3piUGdlck1aMks0VUluaGNoTGJLT1Z1cHl2cXFuV2xSSlVIWS1nZXI2cDRkbXZIVUtrTWktbjlOTzViQVc1VlNyY25tdnlFU2JUSGFobjh2UHhoMFg4UV9J0gHYAUFVX3lxTE5LQU1fTU5TTzU2UmJHemlJWXhWNVpqbUVpSmFNOUNTa2RPd3ZZTUNjeHZBVzlWX0pPQkFwNTV1bUJER0VCM1dLQTFyM090b3NXLUN1bWotZ1hfQzNhNU8zNFlOaXkzTG00RUVoVW10UHRKUE9BZzc1ZXluc0ZuU0NsTjlZQl82WVBMbndXRV9YczNpdjFIa0NoUzlsaUY1YVhka20xT2xsSXpPQnJQdVVrVmY0bjgzeUJfbTlQQmNVTjhHX2piOFVaOF9wUXpKQnpJam93djByOA?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi0wFBVV95cUxOYWN3dm0zZEJpQ0Frck0zZ0xnUFI3VWF1M29LYWItd3REcUg0WExWM2NGaFltZ0N1a0FWODNzcVJCVzJiQTdVRnp2bVpERXMxS3FSQnpDdWI3dEloaWY5XzRna2tQUjh4Yl82dG9wS0VmTUdrZ2RlT09sa3piUGdlck1aMks0VUluaGNoTGJLT1Z1cHl2cXFuV2xSSlVIWS1nZXI2cDRkbXZIVUtrTWktbjlOTzViQVc1VlNyY25tdnlFU2JUSGFobjh2UHhoMFg4UV9J0gHYAUFVX3lxTE5LQU1fTU5TTzU2UmJHemlJWXhWNVpqbUVpSmFNOUNTa2RPd3ZZTUNjeHZBVzlWX0pPQkFwNTV1bUJER0VCM1dLQTFyM090b3NXLUN1bWotZ1hfQzNhNU8zNFlOaXkzTG00RUVoVW10UHRKUE9BZzc1ZXluc0ZuU0NsTjlZQl82WVBMbndXRV9YczNpdjFIa0NoUzlsaUY1YVhka20xT2xsSXpPQnJQdVVrVmY0bjgzeUJfbTlQQmNVTjhHX2piOFVaOF9wUXpKQnpJam93djByOA?oc=5\" target=\"_blank\" rel=\"noopener\">La France Agricole · 04/12/2026</a>",
+          "data_publicacao": "2026-12-04"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N21",
+          "titulo_noticia": "Criadores de Allier sem saída diante da escassez de forragem",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Pecuaristas enfrentam uma severa escassez de forragem e disparada de preços decorrentes de problemas climáticos recentes, comprometendo a sustentabilidade financeira.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Com margens esmagadas pelos custos de alimentação animal, os pecuaristas cortam gastos discricionários, paralisando a compra de máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Forte retração na compra de tratores pecuários.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": " neutro",
+              "descricao": "Sem impacto direto no setor de grãos.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Redução de investimentos em defensivos forrageiros.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Queda na demanda por plantio de pastagens.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRllNZ3dmdzlPVG4wMHRxSlp0NFhHOEFaNWk3RHBUSTZIS0hOS3hvWmNKbmxqbUl6bGNUOUVLWFVsRmFKeHRxVzlPQk9sbXZnQWRfUkhiUF9tbnNwejlHZ3BKdnFIZGlMWGRCQnhWVlpVUnpvQmc5bFB4UTJUcFc5bFZfYTVtcVFHMzU5MVl0VThRMENhdkQyNWtBMElDYXN0UEh2emZrQkdIT29PRlQtZ3J4Mm1xOUlHUWV5bVdKazFDOXA5M2FZTExFT3loVXVCaVhjQ1dfcmQ2bW5sWnNXMUJpZW0?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxQRllNZ3dmdzlPVG4wMHRxSlp0NFhHOEFaNWk3RHBUSTZIS0hOS3hvWmNKbmxqbUl6bGNUOUVLWFVsRmFKeHRxVzlPQk9sbXZnQWRfUkhiUF9tbnNwejlHZ3BKdnFIZGlMWGRCQnhWVlpVUnpvQmc5bFB4UTJUcFc5bFZfYTVtcVFHMzU5MVl0VThRMENhdkQyNWtBMElDYXN0UEh2emZrQkdIT29PRlQtZ3J4Mm1xOUlHUWV5bVdKazFDOXA5M2FZTExFT3loVXVCaVhjQ1dfcmQ2bW5sWnNXMUJpZW0?oc=5\" target=\"_blank\" rel=\"noopener\">La Montagne · 06/12/2026</a>",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N29",
+          "titulo_noticia": "Lactalis anuncia alta no preço do leite e apoio aos produtores",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O gigante laticinista Lactalis anunciou um reajuste positivo no preço de compra do leite para 2027, prometendo apoiar os produtores afetados pelas secas.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A melhora na receita previsível para o setor leiteiro garante fluxo de caixa estável, favorecendo o investimento em equipamentos.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Renovação de frotas de pequeno e médio porte.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto expressivo no setor leiteiro.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda estável por pulverizadores para pastagens.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Investimentos pontuais em forrageiras.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMixgJBVV95cUxPZENCRXRnQktmaWZ4WkRzN25EQ0U4Yl94Rll1Ty05eWl3Z3J0SVdUWGV3RF9fMVQ2SF9OWGtYRWtKclBfaHRZSnJfVHFQRTBBaEFiSlptWXc2Y1ZfeDltaE42Y2lnRm9ZbzNkOTdMNldZczdCbGt2WHIxNkZ4bHRvQ0ZMd1FCcFlPcUNVN3hBWDV6cklTRC1MWGdQZ1FMSmVoM3BIZ05yNGhmYVlvQ2t6ZWZWSV9KeUZpZlNfYURGNE5CS3c3cWdzWk9TWGw4VmFtQzlZUW9MRHdGbU04QjF2dFJTSkhZT19pQ3Z4ZHNYVDlNZDJsRU1SLWdIZ0NEdlVyYnZfWlQwTjRPUW82TGRtVTNnM09XbHpqYU5BTXpuSXdrOUpHSkh5a3duaUxicHZjT05rNUNhWXIxMU1DdlBxeHZ0U1B1Zw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMixgJBVV95cUxPZENCRXRnQktmaWZ4WkRzN25EQ0U4Yl94Rll1Ty05eWl3Z3J0SVdUWGV3RF9fMVQ2SF9OWGtYRWtKclBfaHRZSnJfVHFQRTBBaEFiSlptWXc2Y1ZfeDltaE42Y2lnRm9ZbzNkOTdMNldZczdCbGt2WHIxNkZ4bHRvQ0ZMd1FCcFlPcUNVN3hBWDV6cklTRC1MWGdQZ1FMSmVoM3BIZ05yNGhmYVlvQ2t6ZWZWSV9KeUZpZlNfYURGNE5CS3c3cWdzWk9TWGw4VmFtQzlZUW9MRHdGbU04QjF2dFJTSkhZT19pQ3Z4ZHNYVDlNZDJsRU1SLWdIZ0NEdlVyYnZfWlQwTjRPUW82TGRtVTNnM09XbHpqYU5BTXpuSXdrOUpHSkh5a3duaUxicHZjT05rNUNhWXIxMU1DdlBxeHZ0U1B1Zw?oc=5\" target=\"_blank\" rel=\"noopener\">Ouest-France · 05/12/2026</a>",
+          "data_publicacao": "2026-12-05"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N30",
+          "titulo_noticia": "Primeiro caminhão de coleta de leite 100% elétrico na França",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Yssingeaux recebe a estreia do primeiro caminhão de coleta de leite 100% elétrico do país, marcando um avanço na logística sustentável do setor agropecuário.",
+          "relevancia": "baixa",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Sinaliza a transição tecnológica e abre espaço para a aceitação de máquinas agrícolas eletrificadas e de baixo impacto ambiental.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Estímulo à inovação e tecnologias verdes.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto imediato.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Sem alteração relevante.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem alteração relevante.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHBpLXFjanprTW1sXzVGY21UWlYwVmptM19laDJMeXpTRTQ1ZDFZTzYtOWltaFo3czJ6ejNVUVVKTlpPYVd0MGlnWnJldnI0THo2S29vSVdqbGhlMjF1UDVrUjdQZ2dVYTVVZEY1SUZZb1J4NV9VQUFmcHJRZWdtVERTWnM1WDQxbFdPdmJKVGV4cTBCRnlZMkVEdnkyUmMwZTk5M0FPeGs1TG1jSW5mRy0yNVZ0QzdnWTNfN05pMmJtNDZQR0phb1dOcnNJZnVvMGc?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi0gFBVV95cUxNcHBpLXFjanprTW1sXzVGY21UWlYwVmptM19laDJMeXpTRTQ1ZDFZTzYtOWltaFo3czJ6ejNVUVVKTlpPYVd0MGlnWnJldnI0THo2S29vSVdqbGhlMjF1UDVrUjdQZ2dVYTVVZEY1SUZZb1J4NV9VQUFmcHJRZWdtVERTWnM1WDQxbFdPdmJKVGV4cTBCRnlZMkVEdnkyUmMwZTk5M0FPeGs1TG1jSW5mRy0yNVZ0QzdnWTNfN05pMmJtNDZQR0phb1dOcnNJZnVvMGc?oc=5\" target=\"_blank\" rel=\"noopener\">La Commère 43 · 05/12/2026</a>",
+          "data_publicacao": "2026-12-05"
+        }
+      ]
+    }
+  },
+  "it": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "PAC",
+          "icone": "🇪🇺",
+          "tendencia": "restritiva",
+          "direcao": "piorando",
+          "descricao": "Negociações tensas sobre o orçamento da UE e a PAC 2028-2034 geram incertezas para os agricultores italianos ante Novembro.",
+          "impactos": "A incerteza com subsídios faz produtores adiar investimentos em tratores e colheitadeiras, mantendo a demanda em patamar neutro a negativo.",
+          "fonte": "OmniTrattore.it"
+        },
+        {
+          "titulo": "Seca/Clima",
+          "icone": "🏜️",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "O contraste entre seca e frio extremo no início de dezembro afeta negativamente as lavouras ante o mês anterior.",
+          "impactos": "Prejuízos em hortifrúti e vinhedos reduzem o fluxo de caixa, levando ao adiamento na compra de pulverizadores e tratores.",
+          "fonte": "OmniTrattore.it / La Nazione"
+        },
+        {
+          "titulo": "Export. Vinho/Azeite",
+          "icone": "🍷",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Crise de excesso de produção de vinho e pressão nos preços do azeite persistem, mantendo o cenário instável ante novembro.",
+          "impactos": "Margens apertadas no azeite e vinho contêm a aquisição de colheitadeiras e tratores especializados, gerando postura de adiamento.",
+          "fonte": "Il Sole 24 ORE / TeatroNaturale.it"
+        },
+        {
+          "titulo": "Custo de Insumos",
+          "icone": "📦",
+          "tendencia": "alta",
+          "direcao": "piorando",
+          "descricao": "Custos de fertilizantes sobem com a cláusula Cbam, encarecendo a produção agrícola ante o mês de novembro.",
+          "impactos": "A alta de custos comprime o orçamento do produtor, desestimulando a compra imediata de novos tratores e plantadeiras.",
+          "fonte": "Agricultura.it"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "baixa",
+          "direcao": "piorando",
+          "descricao": "Queda de preços em uvas e pressão sobre o azeite reduzem as margens dos produtores ante novembro.",
+          "impactos": "Com menor rentabilidade, agricultores adotam postura de cautela extrema, adiando substituição de frotas de tratores e pulverizadores.",
+          "fonte": "Gambero Rosso"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Crise de margens, custos em alta e incertezas na PAC freiam investimentos em máquinas na Itália.",
+        "termometro": "negativo",
+        "leitura": "A combinação de margens apertadas no setor vitivinícola e olivícola, somada ao aumento nos custos de fertilizantes e às incertezas sobre os fundos da PAC e do Pnrr, gera um ambiente de forte cautela. Produtores tendem a adiar a renovação de frotas, impactando negativamente a demanda por tratores e implementos no curto prazo.",
+        "riscos": [
+          "Queda acentuada nos preços de uvas e azeite",
+          "Aumento de custos com fertilizantes via CBAM",
+          "Cortes ou atrasos nos repasses de fundos da PAC"
+        ],
+        "oportunidades": [
+          "Demanda por irrigação hi-tech devido à seca",
+          "Linhas de crédito regional para transição agrícola",
+          "Apoio a produtos locais e exportações de DOP/IGP"
+        ],
+        "monitorar": [
+          "Reunião de agricultores europeus em Bruxelas em 17 de dezembro",
+          "Acordos sobre o orçamento da UE e PAC 2028-2034"
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N6",
+          "titulo_noticia": "Mense pubbliche guidate dal ministero dell’Agricoltura",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O Ministério da Agricultura passa a orientar as compras para refeitórios públicos, fortalecendo produtos locais e atendendo a demandas de produtores.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "O incentivo ao consumo interno via compras públicas pode estabilizar a renda de pequenos e médios produtores locais.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Estabilidade na renda pode favorecer a demanda por tratores menores.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto direto imediato no segmento.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto direto no curto prazo.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto direto no curto prazo.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNaHh0Wmc4Y2JlU2dUYmxnaVd2WEJuN2pGcnBFVFllZXpBb0pPYjl3TFNQdHp0ang1U0czRmpEYUY2cWFrNU5JdHp1WkI2UVVnRktXd0F1TWE5dEFka1RGOXp5ckh5ZFJYVDBybUYzM2tfeUZ6b19Ec3JzNEpSVU1NRlFiVXhmTmNjNEdaQUFWalZWN3ZJb09uLS1PUGZ2QTZYV0hpV1dVcnBYc2VjS29CZTJLMWpvT2tXSGl5SmpEWWpGd01VQlBEdi1R?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiygFBVV95cUxNaHh0Wmc4Y2JlU2dUYmxnaVd2WEJuN2pGcnBFVFllZXpBb0pPYjl3TFNQdHp0ang1U0czRmpEYUY2cWFrNU5JdHp1WkI2UVVnRktXd0F1TWE5dEFka1RGOXp5ckh5ZFJYVDBybUYzM2tfeUZ6b19Ec3JzNEpSVU1NRlFiVXhmTmNjNEdaQUFWalZWN3ZJb09uLS1PUGZ2QTZYV0hpV1dVcnBYc2VjS29CZTJLMWpvT2tXSGl5SmpEWWpGd01VQlBEdi1R?oc=5\" target=\"_blank\" rel=\"noopener\">Domani · 02/12/2026</a>",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N7",
+          "titulo_noticia": "Meloni-von der Leyen a Roma, bilancio Ue e PAC 2028-2034",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Governo italiano negocia em Roma a manutenção dos fundos agrícolas e o desenho da PAC 2028-2034 para proteger o setor.",
+          "relevancia": "alta",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "A garantia de subsídios futuros sustenta a confiança de longo prazo para investimentos em maquinário pesado.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Incerteza sobre subsídios retarda decisões de compra.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Investimentos de alto valor adiados até definições orçamentárias.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Demanda travada pela cautela com crédito e subsídios.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem novos impulsos de investimento até clareza nos fundos.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9tUDBiQWhjMGx1T0JSdlJ3LTFJbDdhOTdkSTR4ZXVBZmVEOWFRbUo4eHdnNHQwaXdnVUJDbTZXYXNoU1ZEdUtiRFgwdWVvWVNYRjlhdEk5OThHb3NuRXVMUkV2Z29WeERLWmdvZ1dfZnRmb1o3?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMidEFVX3lxTE9tUDBiQWhjMGx1T0JSdlJ3LTFJbDdhOTdkSTR4ZXVBZmVEOWFRbUo4eHdnNHQwaXdnVUJDbTZXYXNoU1ZEdUtiRFgwdWVvWVNYRjlhdEk5OThHb3NuRXVMUkV2Z29WeERLWmdvZ1dfZnRmb1o3?oc=5\" target=\"_blank\" rel=\"noopener\">OmniTrattore.it · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N14",
+          "titulo_noticia": "Puglia a New York, 12 consorzi DOP e IGP per conquistare Usa",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Consórcios da Apúlia levam produtos DOP e IGP a Nova York para expandir exportações ao mercado norte-americano.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "O sucesso no mercado externo melhora o fluxo de caixa dos produtores exportadores, estimulando investimentos em eficiência.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Produtores voltados à exportação mantêm planos de renovação.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Foco em culturas específicas de exportação.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Necessidade de rigor fitossanitário para exportação impulsiona pulverizadores.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem alteração significativa na demanda.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1c1T3Zwd0Z6SlRRS3U0ZzhKOUlWWUlrSlVXcGROQjZvc0hmLU92N1JzSFpTcDVtRXNNM0lYSGRQdU5OM2xPSFY4NkRucnRKOXdSUEQ1YXMzNUItaFpkT1ctTTNQZGxPckFfcnJIeFBEaE93alMzSXpaUzh4NEpFRjNFeC1ZN2ZPNms2UWZVNXB3a1B6RDRnX3lBLUQ0bXZCREhlQkYweko5NW54cTZhMVU0al9qM1BoZFE?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiugFBVV95cUxPU1c1T3Zwd0Z6SlRRS3U0ZzhKOUlWWUlrSlVXcGROQjZvc0hmLU92N1JzSFpTcDVtRXNNM0lYSGRQdU5OM2xPSFY4NkRucnRKOXdSUEQ1YXMzNUItaFpkT1ctTTNQZGxPckFfcnJIeFBEaE93alMzSXpaUzh4NEpFRjNFeC1ZN2ZPNms2UWZVNXB3a1B6RDRnX3lBLUQ0bXZCREhlQkYweko5NW54cTZhMVU0al9qM1BoZFE?oc=5\" target=\"_blank\" rel=\"noopener\">Corriere dell'Economia · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N23",
+          "titulo_noticia": "Caldo e siccità: frutta, ortaggi e olio rischiano il crollo",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Condições climáticas adversas com calor e seca ameaçam a produção de frutas, hortaliças e azeite na Itália.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Perdas de safra reduzem a liquidez imediata dos agricultores, paralisando a aquisição de novas máquinas e equipamentos.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Queda na renda agrícola paralisa compra de tratores utilitários.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Quebra de safra reduz necessidade de novas colheitadeiras.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Redução de investimentos em tratamentos fitossanitários.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Apetite por novas plantadeiras atinge nível mínimo.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMid0FVX3lxTFBKcHNXT3dTNGdsU0pRdFo4R1lNUnBGTm5Ib3dYd3dFcmZjZTZSN19EU2NzX2NqNG4yLUw4QTd5TmtNUUVXdHdESjBQS0RpQ2NScGZXNGxRRkxGclM0RFlZMC1TNVNQRUNEWXN1alVPYUk3UHc4aHhN?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMid0FVX3lxTFBKcHNXT3dTNGdsU0pRdFo4R1lNUnBGTm5Ib3dYd3dFcmZjZTZSN19EU2NzX2NqNG4yLUw4QTd5TmtNUUVXdHdESjBQS0RpQ2NScGZXNGxRRkxGclM0RFlZMC1TNVNQRUNEWXN1alVPYUk3UHc4aHhN?oc=5\" target=\"_blank\" rel=\"noopener\">OmniTrattore.it · 06/12/2026</a>",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N2",
+          "titulo_noticia": "Col crollo dei prezzi si rischia l'abbandono dei vigneti",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "A Cia alerta para o risco de abandono de vinhedos e aumento de uvas não colhidas devido ao forte colapso nos preços.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "A crise estrutural no setor vitivinícola destrói a capacidade de investimento dos produtores em mecanização especializada.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Retração drástica na compra de tratores para vinhedos.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Demanda por colheitadeiras de uva totalmente estagnada.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Abandono de áreas reduz o uso de pulverizadores.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto direto no setor de vinhedos.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPZU80Yjl0RGtvVE8tMEduZ0lYZUVkOEItMERBUlBfVFBlWFBqcDQxTHM0c0hpdGZJX2oxNXdUbUc4Ymdxam5pMTlma0dRZk81VzlTUGQxSktacGdfYjQwSjZDODRJRHFWSVVtS21GSXg4ZGpKSXZkaHdkcTZjWFdVYkVFTmpqcjJ3eVlRSERsTFhtM3BCMDBmeDdB?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMimgFBVV95cUxPZU80Yjl0RGtvVE8tMEduZ0lYZUVkOEItMERBUlBfVFBlWFBqcDQxTHM0c0hpdGZJX2oxNXdUbUc4Ymdxam5pMTlma0dRZk81VzlTUGQxSktacGdfYjQwSjZDODRJRHFWSVVtS21GSXg4ZGpKSXZkaHdkcTZjWFdVYkVFTmpqcjJ3eVlRSERsTFhtM3BCMDBmeDdB?oc=5\" target=\"_blank\" rel=\"noopener\">Gambero Rosso · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N28",
+          "titulo_noticia": "Olio Evo, le misure per uscire dalla crisi",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Setor de azeite extravirgem busca medidas urgentes para superar a crise de preços e pressões de mercado.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Margens deprimidas no azeite impedem a modernização do parque de máquinas voltado à olivicultura.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Investimentos em olivicultura adiados devido à crise.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Colheita de azeitonas depende de equipamentos específicos pouco afetados.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Redução de gastos com defensivos nos olivais.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto no plantio de oliveiras.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU0RGblYwT0hjMWFnQ0RIS0M0cy1HbGNGYXV3dEJrUm9OUWZCOTNDZEtEaG5TbnlKLXFWYW5ib0VrUDVBSlJIWHpkYnA0OS02WlVCdFN0MmZOdWUxM202WTRsS3YxY0dQMEV2ZUZGNWFBOXBmUEtrMVQySjJZQ3p0SG1XRk12NzZ4aHV4ZmVjb21LXzR0SGNhc3RsR2FUSDNQS1hTN09YaWh5Zkprb3pLbndzUEFydXdWWDhUTmNXVEM3eUNFMk9EdFlGamZwbFZnWDd5SXRYeFRuTWYyd2JXODZTUlhwbWtRNW01a0lLWUNiQWJNSWdUOWlLQQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi-wFBVV95cUxQU0RGblYwT0hjMWFnQ0RIS0M0cy1HbGNGYXV3dEJrUm9OUWZCOTNDZEtEaG5TbnlKLXFWYW5ib0VrUDVBSlJIWHpkYnA0OS02WlVCdFN0MmZOdWUxM202WTRsS3YxY0dQMEV2ZUZGNWFBOXBmUEtrMVQySjJZQ3p0SG1XRk12NzZ4aHV4ZmVjb21LXzR0SGNhc3RsR2FUSDNQS1hTN09YaWh5Zkprb3pLbndzUEFydXdWWDhUTmNXVEM3eUNFMk9EdFlGamZwbFZnWDd5SXRYeFRuTWYyd2JXODZTUlhwbWtRNW01a0lLWUNiQWJNSWdUOWlLQQ?oc=5\" target=\"_blank\" rel=\"noopener\">AgroNotizie · 04/12/2026</a>",
+          "data_publicacao": "2026-12-04"
+        }
+      ]
+    }
+  },
+  "es": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "Seca/Água",
+          "icone": "💧",
+          "tendencia": "baixa",
+          "direcao": "piorando",
+          "descricao": "A severa seca afeta a colheita de setas e gera perdas agrícolas ante Novembro.",
+          "impactos": "A redução da renda afeta a compra de tratores e pulverizadores, levando produtores a adiar novos investimentos.",
+          "fonte": "Zamora News"
+        },
+        {
+          "titulo": "Export. Hortifruti",
+          "icone": "🍊",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "Quedas nas exportações agroalimentares e restrições sanitárias reduzem o faturamento ante Novembro.",
+          "impactos": "Produtores reduzem aquisições de tratores e pulverizadores, optando por uma postura neutra na renovação de frotas.",
+          "fonte": "Diario de León"
+        },
+        {
+          "titulo": "PAC",
+          "icone": "🇪🇺",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Cobranças do campo ao novo governo por salvaguardas na PAC mantêm incertezas ante Novembro.",
+          "impactos": "A indefinição sobre subsídios faz agricultores adiarem a compra de colheitadeiras e tratores.",
+          "fonte": "Infobae"
+        },
+        {
+          "titulo": "Custo de Insumos",
+          "icone": "📦",
+          "tendencia": "alta",
+          "direcao": "melhorando",
+          "descricao": "Novos repasses de auxílios estatais para compra de fertilizantes aliviam custos ante Novembro.",
+          "impactos": "O alívio parcial nos custos incentiva a manutenção de tratores e pulverizadores, mantendo a demanda estável.",
+          "fonte": "El Periódico de Aragón"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "Queda de preços do azeite de oliva e margens apertadas na pecuária ante Novembro.",
+          "impactos": "A pressão nas margens restringe o orçamento para compra de colheitadeiras e plantadeiras, gerando adiamento de pedidos.",
+          "fonte": "OlivoNews"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Ajuda para fertilizantes e incertezas climáticas moldam a cautela do agro espanhol.",
+        "termometro": "incerto",
+        "leitura": "A seca persistente e a queda nos preços do azeite pressionam as margens dos agricultores. Embora o governo libere auxílios para fertilizantes, a transição política e as exigências sobre a PAC geram um ambiente de cautela. Com isso, a demanda por novas máquinas agrícolas tende a desacelerar no curto prazo.",
+        "riscos": [
+          "Agravamento da seca em regiões produtoras chave.",
+          "Queda acentuada nos preços do azeite de oliva.",
+          "Atrasos na liberação de fundos de reconstrução."
+        ],
+        "oportunidades": [
+          "Subsídios estatais para insumos liberando caixa.",
+          "Demanda por reposição de peças e manutenção.",
+          "Investimentos em eficiência hídrica e irrigação."
+        ],
+        "monitorar": [
+          "Pagamentos de auxílios para fertilizantes em dezembro.",
+          "Evolução das negociações da PAC com o novo governo.",
+          "Índices de precipitação nas principais bacias agrícolas."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N4",
+          "titulo_noticia": "El campo pone deberes al nuevo Gobierno de PP y Vox",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "O setor agrícola espanhol exige que o novo governo priorize a defesa da PAC, garanta recursos hídricos e contenha a alta dos custos de produção.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A clareza nas políticas públicas e na PAC define a confiança do produtor para investir em maquinário pesado.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Cautela na aquisição de tratores de média potência.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Adiantamento de compras de grande porte.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Demanda estável para manutenção.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Investimentos suspensos até definições.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYkJQUVJLWFl1M2lfQUZ3RW9tcTdyNVA0WDVteXlCVzZTRmtsZWV5N1poVmJrdGZJMUVnNDJETWhjdjFnTW9MQ2ZiajdRSC1sSlo4M0NFMHR6U2k1Wmk5LXpsLWpBdmoyQ0NnQ0VTa2NPb0tzdUZaZmszMlluWmFBbjRaX2NTdTJOZ0pCSTYteWVUUjVNS2JkUk9QTHJGQXRiTERfWXdXQ1lTeGxteWZTNXBpZ1l4VTRIaUZ6eHRQTUh0aXQ4RDhKeHdCU2NIa2dUQzNkTG1RdXZOQ2MwYzh2VtIB-wFBVV95cUxQTm5VWU9WR01ZZWh0RDBSVnh6UGFuTEQ5dFl5TnJ3bWtySmctWTdTaW1oN3l3Tk1jelJpSlJ5dWxTczNoc0NFdEw2ZFR0X3cwY3NoT1ZYVzhUVFZmOTNJdUdEblkxc2Ixcy03Y2dGaXJpZDdtdWtNZzJUaU5IZERFVFJJODJqRkNsUFB0VnhLLWtQeldva2N6WHVhQlZpeDVaYXQydGtwSG1PNTlpZVBLZXd3MnEzOGVuUTgwOXhqekFjbU14SEZuWkRtX0l2Z1AzM1BkanlneFEwRGZLZ0g5S3pCZW9faDlBLUUyZEJxckdONVZPay1ZbEw2TQ?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi4AFBVV95cUxPYkJQUVJLWFl1M2lfQUZ3RW9tcTdyNVA0WDVteXlCVzZTRmtsZWV5N1poVmJrdGZJMUVnNDJETWhjdjFnTW9MQ2ZiajdRSC1sSlo4M0NFMHR6U2k1Wmk5LXpsLWpBdmoyQ0NnQ0VTa2NPb0tzdUZaZmszMlluWmFBbjRaX2NTdTJOZ0pCSTYteWVUUjVNS2JkUk9QTHJGQXRiTERfWXdXQ1lTeGxteWZTNXBpZ1l4VTRIaUZ6eHRQTUh0aXQ4RDhKeHdCU2NIa2dUQzNkTG1RdXZOQ2MwYzh2VtIB-wFBVV95cUxQTm5VWU9WR01ZZWh0RDBSVnh6UGFuTEQ5dFl5TnJ3bWtySmctWTdTaW1oN3l3Tk1jelJpSlJ5dWxTczNoc0NFdEw2ZFR0X3cwY3NoT1ZYVzhUVFZmOTNJdUdEblkxc2Ixcy03Y2dGaXJpZDdtdWtNZzJUaU5IZERFVFJJODJqRkNsUFB0VnhLLWtQeldva2N6WHVhQlZpeDVaYXQydGtwSG1PNTlpZVBLZXd3MnEzOGVuUTgwOXhqekFjbU14SEZuWkRtX0l2Z1AzM1BkanlneFEwRGZLZ0g5S3pCZW9faDlBLUUyZEJxckdONVZPay1ZbEw2TQ?oc=5\" target=\"_blank\" rel=\"noopener\">Infobae · 30/11/2026</a>",
+          "data_publicacao": "2026-11-30"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N1",
+          "titulo_noticia": "El Ministerio de Agricultura abona 57 millones de euros",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O Ministério da Agricultura liberou 57 milhões de euros para 18.000 agricultores auxiliarem na compra de fertilizantes, aliviando o fluxo de caixa.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Injeção direta de liquidez melhora o capital de giro, permitindo honrar financiamentos de máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Alívio de caixa favorece frotas menores.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto direto imediato.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Recursos direcionados auxiliam operações.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Foco restrito a insumos básicos.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFlkOVNFanVSSmN5RUdrZmFvc05GN2tRVTNXZDI5UVhMZkVUQzJOdk1vRjRfWDNvVThsRXg1UTA2TzNPdmNnc2F1czYydm96dEZEVzRnamJnVVJ5Q3hiWHBwVXR3YXlXZUlJOUpVVi00RzJqcHVZUnFkMW5Mdk1xN1kzSTNCaVlQX19vODQxdnRpcE0zNll5T29FQWFWX0hxbmtYWEtzcTFEUmFibEHSAbMBQVVfeXFMUERya2dWQXQwbkxHLW9MZVlqSEJtR0YwbnVqWEVpb2ZXbXdyeW9SY1A4bEtwNUxHWmliLUNjNWgwNDcxNHFmOHhnazlFNDZaM3RSa05FdUNkNkx2MlMycUNTNm4yT0RkNS1BMjFYTGFhM2VRc2hOXzR5d0hzS05USjh3SFlwQkRtT2pyMmJycTdhN2hWQm83ZXJIUGYtaGpqY2I5a2M3MUlDR0NoanlpOUlHNnM?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMirgFBVV95cUxNTFlkOVNFanVSSmN5RUdrZmFvc05GN2tRVTNXZDI5UVhMZkVUQzJOdk1vRjRfWDNvVThsRXg1UTA2TzNPdmNnc2F1czYydm96dEZEVzRnamJnVVJ5Q3hiWHBwVXR3YXlXZUlJOUpVVi00RzJqcHVZUnFkMW5Mdk1xN1kzSTNCaVlQX19vODQxdnRpcE0zNll5T29FQWFWX0hxbmtYWEtzcTFEUmFibEHSAbMBQVVfeXFMUERya2dWQXQwbkxHLW9MZVlqSEJtR0YwbnVqWEVpb2ZXbXdyeW9SY1A4bEtwNUxHWmliLUNjNWgwNDcxNHFmOHhnazlFNDZaM3RSa05FdUNkNkx2MlMycUNTNm4yT0RkNS1BMjFYTGFhM2VRc2hOXzR5d0hzS05USjh3SFlwQkRtT2pyMmJycTdhN2hWQm83ZXJIUGYtaGpqY2I5a2M3MUlDR0NoanlpOUlHNnM?oc=5\" target=\"_blank\" rel=\"noopener\">El Periódico de Aragón · 03/12/2026</a>",
+          "data_publicacao": "2026-12-03"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N18",
+          "titulo_noticia": "Las exportaciones agroalimentarias de León caen un 11,2%",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "As exportações agroalimentares de León recuaram 11,2% devido a restrições sanitárias derivadas da peste porcina africana e barreiras comerciais.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A redução nas receitas externas diminui o apetite de investimento dos produtores locais em novas tecnologias.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Retração na renovação de frotas.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Demanda estagnada.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Menor uso restringe investimentos.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem novas aquisições previstas.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUGV4dGpraGxYMkcwN2NWUXV2dWRpelVCWXBZQm05dnlPd0ltMTNoeVRMX1o3Z3A1Q2d3cGtCVHZRVjlROFJQVjNQdUMzZGF0MjlKaUgyN0xkay1oVUpSZi1nZVJlWUs5T3MxWmRJMjJELXhMZlJtRVJXb2tMbDRSSnNKaFFTdVhIVkgwN1pjZmJ0MGVkTFJVVEZraGpIUUExUVI3WkdTNS1vZkQweVR1U2xwUFpQcWdTZWZ2RWJBOWpLNk5rLW85cFNnd2YxWmpwYzYzMnk0R0p6SjRYYjhaLUNiVk9rcjloeFkwRUNmNHo5RmM?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi8wFBVV95cUxNUGV4dGpraGxYMkcwN2NWUXV2dWRpelVCWXBZQm05dnlPd0ltMTNoeVRMX1o3Z3A1Q2d3cGtCVHZRVjlROFJQVjNQdUMzZGF0MjlKaUgyN0xkay1oVUpSZi1nZVJlWUs5T3MxWmRJMjJELXhMZlJtRVJXb2tMbDRSSnNKaFFTdVhIVkgwN1pjZmJ0MGVkTFJVVEZraGpIUUExUVI3WkdTNS1vZkQweVR1U2xwUFpQcWdTZWZ2RWJBOWpLNk5rLW85cFNnd2YxWmpwYzYzMnk0R0p6SjRYYjhaLUNiVk9rcjloeFkwRUNmNHo5RmM?oc=5\" target=\"_blank\" rel=\"noopener\">La Voz de Medina · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N24",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "A seca prolongada e o calor extremo deixaram a produção de diversas culturas abaixo da média nas principais regiões da Espanha.",
+          "relevancia": "alta",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Quebras de safra reduzem drasticamente a renda do agricultor e comprometem a capacidade de endividamento.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Adiantamento de compras por falta de caixa.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Demanda por novas colheitadeiras despenca.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Redução de aplicações devido à quebra.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Baixo interesse em plantio de expansão.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1JxR0hWQUp1SVlEU0h5ZWZhakNaenZzamhlRUhLd0UyMW9XQ1BfR2VoLWF3Y25OV096eVFSTVpYTzlaMUVRR0RmOTd3cVJJN2gwUEZINVlpWmV0ZG9DUldVWG1pa1lzVEJicm9IU21EeDA2Y1poUUJDMGpwVHI5clZweFN5UHZzTklaUERrNjVIMkpEZnZJak9nV0dPT1Z3cXdEQndaazA5bDBwS1dpWWJRbGZFdTNIWjFObDJ1ZktpRnVTT002eU5MRTlHbGFySFAta1pJTkU3MzZncGxPRWh3RE9QZmhUTHJwM3ZEUnUtc2cyX0hMd0JMMmhUeFJY0gGUAkFVX3lxTE5HTTRXc1haU0xzeVVqaE8xbzZ0QVFtaEVsVXZLX2ctazdBN0ZwdVM4aW11UGFIMzdtVHhaSU5Ib3lVZVk3NWJSLUNCeWVQOUpDQVlxdjhYbnBVXzBhMTBPYl9VRUpXbTZRNGxocjNmNE1WS19ueTdFOGhORzRCNTQ5NUlMUDlkdTAyQWZ3YjF4bkpFQTlxNGVUZFJmRmZKbkZoZ1BJalE1YjVxWHVKVjVkYVIyRmpuakpLdkp2Ti1faVY2LUczTmMxcTZobzNjRHR3dW1nNnpiTVZzbXVEbnc2aGJaWU8xd2FoU1FVR3NzcnVTMkNOSG9jbjJ0UThFemdKMnJkSnZpQWZzVWpTcmtHaFY1aw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMigAJBVV95cUxNQ1JxR0hWQUp1SVlEU0h5ZWZhakNaenZzamhlRUhLd0UyMW9XQ1BfR2VoLWF3Y25OV096eVFSTVpYTzlaMUVRR0RmOTd3cVJJN2gwUEZINVlpWmV0ZG9DUldVWG1pa1lzVEJicm9IU21EeDA2Y1poUUJDMGpwVHI5clZweFN5UHZzTklaUERrNjVIMkpEZnZJak9nV0dPT1Z3cXdEQndaazA5bDBwS1dpWWJRbGZFdTNIWjFObDJ1ZktpRnVTT002eU5MRTlHbGFySFAta1pJTkU3MzZncGxPRWh3RE9QZmhUTHJwM3ZEUnUtc2cyX0hMd0JMMmhUeFJY0gGUAkFVX3lxTE5HTTRXc1haU0xzeVVqaE8xbzZ0QVFtaEVsVXZLX2ctazdBN0ZwdVM4aW11UGFIMzdtVHhaSU5Ib3lVZVk3NWJSLUNCeWVQOUpDQVlxdjhYbnBVXzBhMTBPYl9VRUpXbTZRNGxocjNmNE1WS19ueTdFOGhORzRCNTQ5NUlMUDlkdTAyQWZ3YjF4bkpFQTlxNGVUZFJmRmZKbkZoZ1BJalE1YjVxWHVKVjVkYVIyRmpuakpLdkp2Ti1faVY2LUczTmMxcTZobzNjRHR3dW1nNnpiTVZzbXVEbnc2aGJaWU8xd2FoU1FVR3NzcnVTMkNOSG9jbjJ0UThFemdKMnJkSnZpQWZzVWpTcmtHaFY1aw?oc=5\" target=\"_blank\" rel=\"noopener\">La Razón · 03/12/2026</a>",
+          "data_publicacao": "2026-12-03",
+          "titulo_noticia": "La sequía y el calor dejan la producción de setas por debajo de la media en ocho de las diez grandes regiones productoras de España"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N30",
+          "titulo_noticia": "Colapso de los precios del aceite de oliva",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "O mercado enfrenta uma forte queda nos preços do azeite de oliva, gerando crescente preocupação entre os produtores olivícolas.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A desvalorização do principal produto agrícola espanhol comprime margens e paralisa investimentos no setor.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Queda na compra de tratores especializados.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto no segmento.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "negativo",
+              "descricao": "Retração em investimentos de poda e trato.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem impacto direto.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPamg5dzhPc2FkMzVSNVRoUmpyR3hsWkhEQ3BBRWttQWFDNGpnYTZDTS1lU1dtUV9qRjNyT2VwQm9uTUZGTGlNS1M4T19ZQUhoOVR2Mzl6dkJDTmpoWF80Z0ZkeDQ1UlpQbkFJZHZwWVVDY2RSYm0wdUNoczBpUkVoSG82d1doVlFrSUJQU0hZVG5veU9XNXZUWWRYeU0tdklF?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxPamg5dzhPc2FkMzVSNVRoUmpyR3hsWkhEQ3BBRWttQWFDNGpnYTZDTS1lU1dtUV9qRjNyT2VwQm9uTUZGTGlNS1M4T19ZQUhoOVR2Mzl6dkJDTmpoWF80Z0ZkeDQ1UlpQbkFJZHZwWVVDY2RSYm0wdUNoczBpUkVoSG82d1doVlFrSUJQU0hZVG5veU9XNXZUWWRYeU0tdklF?oc=5\" target=\"_blank\" rel=\"noopener\">OlivoNews · 06/12/2026</a>",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N27",
+          "titulo_noticia": "Los ganaderos lácteos gallegos siguen como los peor pagados",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "Apesar de um leve aumento em outubro, os produtores de leite da Galiza continuam entre os com menores remunerações da Espanha.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A baixa rentabilidade na pecuária leiteira limita a modernização de instalações e a compra de equipamentos.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "neutro",
+              "descricao": "Demanda restrita a reposição essencial.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "neutro",
+              "descricao": "Sem relevância para o setor leiteiro.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "neutro",
+              "descricao": "Uso voltado apenas para forrageiras.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Investimentos limitados em silagem.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOUUdMZHFxcHp5V0RwU1ZONEhpNmM0N1BWWHp2eHRvMm9RWVo3VVBZQlJRaGJpRHNmV0VFNkFxTmV4bFE5enhKcnJ2WmJyWVVmVHNUbXN2bUgtRlVXNWtiOGg2OVE3N003VjRoSDJ5X3prTXRjc0Z1M3VFWXN2ZWF2bmFKU0JqWG5xSVVhYXNnWXgtOGhEQ2c3WkxmN1prV0tBZWV2bTJqUVNNR0JuZVNWUlcyMDM2UHYtR0FnT1BUX3dfWVN0UUFRVG11X2pwdDRTWU1NekFyUjh3bXpSbDdUc19hZWVlYVFtcXZ0Mnh4SHNjVWhBbV94dm5yN3ZTY3JhRy1EMzJB0gGLAkFVX3lxTE5qdWZ0VDd3UkdvUkdXcnI4cW9hcmF6WmpRODBacUtqZVZQOVFPenFGVjRLWmlIS0lVV2J1ZE53YVNQcXl2OEplM2pCSU1GYkVfU3JWWXk4OUVCSE5QOTZXWWZlNkZxREU2MDBlejd5dWp5aHZLVXNlMXJDRGdrMnN5TkZFQWVtVHA2NXhVeE9rWmhGc1FxSnVySFpKT3pVbElLTHRjc25mYU9pancxMmx5MjduTnEzenk4ZURDWXFUdmkycm5XZ29ENW9aVmJXTjg1dkZKNU1vS0lKbmdTbnNoV2VsSzZEbXdsY2wtTzZlVGZLODA3SUREcWpXWWV5ZmFENW9oQkotNms0bw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMihgJBVV95cUxOUUdMZHFxcHp5V0RwU1ZONEhpNmM0N1BWWHp2eHRvMm9RWVo3VVBZQlJRaGJpRHNmV0VFNkFxTmV4bFE5enhKcnJ2WmJyWVVmVHNUbXN2bUgtRlVXNWtiOGg2OVE3N003VjRoSDJ5X3prTXRjc0Z1M3VFWXN2ZWF2bmFKU0JqWG5xSVVhYXNnWXgtOGhEQ2c3WkxmN1prV0tBZWV2bTJqUVNNR0JuZVNWUlcyMDM2UHYtR0FnT1BUX3dfWVN0UUFRVG11X2pwdDRTWU1NekFyUjh3bXpSbDdUc19hZWVlYVFtcXZ0Mnh4SHNjVWhBbV94dm5yN3ZTY3JhRy1EMzJB0gGLAkFVX3lxTE5qdWZ0VDd3UkdvUkdXcnI4cW9hcmF6WmpRODBacUtqZVZQOVFPenFGVjRLWmlIS0lVV2J1ZE53YVNQcXl2OEplM2pCSU1GYkVfU3JWWXk4OUVCSE5QOTZXWWZlNkZxREU2MDBlejd5dWp5aHZLVXNlMXJDRGdrMnN5TkZFQWVtVHA2NXhVeE9rWmhGc1FxSnVySFpKT3pVbElLTHRjc25mYU9pancxMmx5MjduTnEzenk4ZURDWXFUdmkycm5XZ29ENW9aVmJXTjg1dkZKNU1vS0lKbmdTbnNoV2VsSzZEbXdsY2wtTzZlVGZLODA3SUREcWpXWWV5ZmFENW9oQkotNms0bw?oc=5\" target=\"_blank\" rel=\"noopener\">Bolsamania · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        }
+      ]
+    }
+  },
+  "pt": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "Seca/Irrigação",
+          "icone": "💧",
+          "tendencia": "negativo",
+          "direcao": "piorando",
+          "descricao": "Calor e seca afetam colheitas na Europa ante Novembro, pressionando sistemas de irrigação.",
+          "impactos": "Demanda por pulverizadores e tratores tende a desacelerar devido à cautela dos produtores afetados.",
+          "fonte": "CMB News"
+        },
+        {
+          "titulo": "Vinho/Azeite",
+          "icone": "🫒",
+          "tendencia": "positivo",
+          "direcao": "melhorando",
+          "descricao": "Exportações de vinhos do Alentejo crescem 3% ante Novembro, impulsionando a olivicultura e viticultura.",
+          "impactos": "Compra de tratores especializados tende a acelerar com a melhora na receita dos produtores.",
+          "fonte": "Vida Rural"
+        },
+        {
+          "titulo": "PAC (PEPAC)",
+          "icone": "🇪🇺",
+          "tendencia": "expansiva",
+          "direcao": "melhorando",
+          "descricao": "Governo reabre apoio de 35 milhões para jovens agricultores ante Novembro, com regras simplificadas.",
+          "impactos": "Acelera a aquisição de tratores de baixa potência e implementos por novos produtores.",
+          "fonte": "ECO"
+        },
+        {
+          "titulo": "Custo de Insumos",
+          "icone": "📦",
+          "tendencia": "estavel",
+          "direcao": "estavel",
+          "descricao": "Cadeias globais apresentam reconfigurações pontuais, mantendo custos estáveis ante Novembro para o produtor.",
+          "impactos": "Decisões de compra de máquinas mantêm-se neutras, sem pressão adicional de custos.",
+          "fonte": "CMB News"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "positivo",
+          "direcao": "melhorando",
+          "descricao": "Setor agroalimentar supera 16 mil milhões e exportações de azeite e vinho melhoram ante Novembro.",
+          "impactos": "Margens melhores incentivam produtores a acelerar investimentos em tratores e pulverizadores.",
+          "fonte": "Expresso"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Novos apoios a jovens agricultores e exportações em alta impulsionam demanda por máquinas em Portugal.",
+        "termometro": "positivo",
+        "leitura": "A reabertura de apoios financeiros para jovens agricultores, somada ao bom desempenho das exportações agroalimentares e do setor vitivinícola, cria um ambiente favorável para a renovação da frota. Apesar de desafios climáticos na Europa, o crédito facilitado e o foco governamental na desburocratização estimulam a aquisição de tratores e equipamentos especializados.",
+        "riscos": [
+          "Eventuais impactos climáticos nas culturas de inverno.",
+          "Flutuações nas tarifas de exportação para mercados externos.",
+          "Retenção de investimentos caso a burocracia persista."
+        ],
+        "oportunidades": [
+          "Programas de apoio financeiro direcionados a novos agricultores.",
+          "Crescimento das exportações de vinho e azeite.",
+          "Modernização de cooperativas agrícolas via novos programas de crédito."
+        ],
+        "monitorar": [
+          "Evolução dos concursos para jovens agricultores.",
+          "Impacto do acordo UE-Mercosul.",
+          "Condições climáticas na Península Ibérica."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N2",
+          "titulo_noticia": "Governo reabre apoio à instalação de jovens agricultores com 35 milhões de euros",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O Governo português reabriu o concurso de apoio à instalação de jovens agricultores com uma dotação de 35 milhões de euros e regras simplificadas.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Facilita o acesso de novos entrantes ao mercado, estimulando a primeira aquisição de tratores e implementos.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Aumento na demanda por modelos de menor porte.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Demanda estável sem impacto direto imediato.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Necessidade de equipamentos básicos de proteção.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Demanda moderada por plantadeiras menores.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFBzT1RBUFZXMDZzSXN0bzVXS1VodTRiOTlZNTNPaEJtREFxVjZBdWJIbnhFbmRiakJTcEdPY3lNM21vUzhsR3BfcExENFFDaG9kaXRmekw3RkVydnZUT01Pd05Ic01oRlo5OE45VHlnSVZlMlllV0h0SGZHRGpuRkZNdElRMG5ZNlRqdWwxLW9RT2p4ZzdXcGpDMmVXLTQ5OF9sdy03UGxRaFI5WHNkd0RB?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMisgFBVV95cUxPOFBzT1RBUFZXMDZzSXN0bzVXS1VodTRiOTlZNTNPaEJtREFxVjZBdWJIbnhFbmRiakJTcEdPY3lNM21vUzhsR3BfcExENFFDaG9kaXRmekw3RkVydnZUT01Pd05Ic01oRlo5OE45VHlnSVZlMlllV0h0SGZHRGpuRkZNdElRMG5ZNlRqdWwxLW9RT2p4ZzdXcGpDMmVXLTQ5OF9sdy03UGxRaFI5WHNkd0RB?oc=5\" target=\"_blank\" rel=\"noopener\">ECO · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N11",
+          "titulo_noticia": "Crédito Agrícola, CONFAGRI e Nova SBE lançam programa para cooperativas",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Parceria estratégica visa preparar o futuro das cooperativas agrícolas com foco em gestão, inovação e acesso facilitado a crédito.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Fortalece a capacidade de investimento coletivo das cooperativas na compra de maquinário pesado.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Renovação de frotas cooperativas.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Aquisição compartilhada via cooperativas.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Modernização de pulverizadores.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Investimento em plantio cooperativo.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd0NROVluUW1OU1g4RjJhc3lSWlVHeDhBQWtqdnJrNmRvMXZwOE5HMF8zRlB4aXBnTGk5ZFdjNkJOeXl6OHFIeUMycDRSQmE2N2w0RmJXalVlbEhNTXllWjBwcEFsYjZ2NVRxR2ZEWGp6blh1dzR2b3dQc1VScENJSjhfOE1lamJuT1dKcGJ3LUl3WFFBbHdWUnB0a1R5dXUzV0d4cUFyMWs3VlNmYm9yay10Rmh5MkRNVTk4dEZsM1N1TFktaUl0MA?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd0NROVluUW1OU1g4RjJhc3lSWlVHeDhBQWtqdnJrNmRvMXZwOE5HMF8zRlB4aXBnTGk5ZFdjNkJOeXl6OHFIeUMycDRSQmE2N2w0RmJXalVlbEhNTXllWjBwcEFsYjZ2NVRxR2ZEWGp6blh1dzR2b3dQc1VScENJSjhfOE1lamJuT1dKcGJ3LUl3WFFBbHdWUnB0a1R5dXUzV0d4cUFyMWs3VlNmYm9yay10Rmh5MkRNVTk4dEZsM1N1TFktaUl0MA?oc=5\" target=\"_blank\" rel=\"noopener\">Agroportal · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N16",
+          "titulo_noticia": "Acordo UE-Mercosul pode aproximar Portugal e Brasil e abrir oportunidades",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O acordo entre a União Europeia e o Mercosul promete estreitar laços comerciais e gerar novas oportunidades para o setor agroalimentar.",
+          "relevancia": "media",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "Expande horizontes de mercado para produtores exportadores, aumentando a confiança para investimentos de longo prazo.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda por alta potência para grandes áreas.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Busca por maior eficiência na colheita.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Investimento em tecnologia de precisão.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Atualização tecnológica para exportação.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSHA4ZjJsZ0tpbVBySW5EbndFYTRIb0hjd0ZNcXVDUTc4bERhN2NQQXZlamJMTUNnTjZZMmxvNUNtQWc3LUd0ZkRaTG9SdTY2TW9mYVVGUjFmb3E4aDBtdzBCZW0zT01TSmlDR0xUX2oxb3RFdHpnV0dmRU9TNG1xMkVfQVJCT251VkJobHQwbHAzdVJsX2NXQVVoSk9saTA5dEJaazlxRVFOcVoyZVA4RXBhOGFDY3VndTU5cWpaWDI1WTNXU2ZQMHNhRUFDdWVOeU9OaklBdHhPbTBfWWZPMGRnNA?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSHA4ZjJsZ0tpbVBySW5EbndFYTRIb0hjd0ZNcXVDUTc4bERhN2NQQXZlamJMTUNnTjZZMmxvNUNtQWc3LUd0ZkRaTG9SdTY2TW9mYVVGUjFmb3E4aDBtdzBCZW0zT01TSmlDR0xUX2oxb3RFdHpnV0dmRU9TNG1xMkVfQVJCT251VkJobHQwbHAzdVJsX2NXQVVoSk9saTA5dEJaazlxRVFOcVoyZVA4RXBhOGFDY3VndTU5cWpaWDI1WTNXU2ZQMHNhRUFDdWVOeU9OaklBdHhPbTBfWWZPMGRnNA?oc=5\" target=\"_blank\" rel=\"noopener\">SAPO · 02/12/2026</a>",
+          "data_publicacao": "2026-12-02"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N22",
+          "titulo_noticia": "Calor e seca provocam forte corte na colheita europeia de batata",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Condições climáticas adversas na Europa reduziram a safra de batata, alterando a dinâmica de preços e cadeias de suprimento.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Afeta a liquidez de produtores específicos de hortícolas, tornando-os mais cautelosos com novos investimentos em maquinário.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Retração na compra de tratores especializados.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto direto no segmento.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "estavel",
+              "descricao": "Manutenção dos tratamentos culturais.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Adiamento de renovação de plantadeiras.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVWRrakEzOFhldllSdnhpMVVYal9uVURXZkw3V2lzMk9CcFo3MUwwbWVLMG8tZVhVSWdtY3lydWwwaE5NY0NrNWVVSFB4dHJDaXF6V2dncFdnQWdqYklQY183dWFnWm53Nzg1djhzZWFqbEUweFFNcnVVS2hMc05HX29Da1ItMGc5UTVqY0swc0VaQXNvQW9Hb2JQSV9PV0lVQ2lNSVVJNy01X2paMURPcFZLRkptQk9QVDROaDhLRlRsTXJ0cW04Wkh3RjhYeXBBbEJCdW01cmJ6Q3U2eHNYR2dhTlA?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi5AFBVV95cUxPVWRrakEzOFhldllSdnhpMVVYal9uVURXZkw3V2lzMk9CcFo3MUwwbWVLMG8tZVhVSWdtY3lydWwwaE5NY0NrNWVVSFB4dHJDaXF6V2dncFdnQWdqYklQY183dWFnWm53Nzg1djhzZWFqbEUweFFNcnVVS2hMc05HX29Da1ItMGc5UTVqY0swc0VaQXNvQW9Hb2JQSV9PV0lVQ2lNSVVJNy01X2paMURPcFZLRkptQk9QVDROaDhLRlRsTXJ0cW04Wkh3RjhYeXBBbEJCdW01cmJ6Q3U2eHNYR2dhTlA?oc=5\" target=\"_blank\" rel=\"noopener\">CMB News · 01/12/2026</a>",
+          "data_publicacao": "2026-12-01"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N13",
+          "titulo_noticia": "Vinhos do Alentejo crescem 3% nas exportações após três anos de quebra",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "As exportações de vinhos alentejanos registaram um crescimento de 3%, revertendo um ciclo de quedas e fortalecendo o setor vitivinícola.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "A recuperação da receita no setor vitivinícola liberta capital para a aquisição de tratores e equipamentos específicos para vinhas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Aumento na busca por tratores estreitos para vinhas.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Uso de colhedoras específicas de uva.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda por pulverizadores para viticultura.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Sem impacto relevante.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9oME9MdzlYMjZ6aHR5NzlidUQ1TE1PSWVEMGwxVV9kWjVFQW50cUtSdDZwRjdEa2pFU0hVRGFLc0VnNklqRzFCM204T2hkZmpuVm9zNzNlWEo4a1d5VnFsOXlfUFdUaTJQbWpfcw?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMibEFVX3lxTE9oME9MdzlYMjZ6aHR5NzlidUQ1TE1PSWVEMGwxVV9kWjVFQW50cUtSdDZwRjdEa2pFU0hVRGFLc0VnNklqRzFCM204T2hkZmpuVm9zNzNlWEo4a1d5VnFsOXlfUFdUaTJQbWpfcw?oc=5\" target=\"_blank\" rel=\"noopener\">Vida Rural · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N29",
+          "titulo_noticia": "Beja abre inscrições para o 16º Concurso Internacional de Azeite Virgem Extra",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Estão abertas as inscrições para o prestigiado concurso internacional de azeite em Beja, destacando a qualidade da olivicultura nacional.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "Valoriza o azeite português e estimula investimentos em olivais intensivos e superintensivos, impulsionando a mecanização.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda por tratores para olivais modernos.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Uso de vibradores e colhedoras específicas.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Necessidade de tratamentos fitossanitários no olival.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "incerto",
+              "descricao": "Baixo impacto na plantação de oliveiras.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNOWw3emVJb2Vpbjh4QUc1SXBZTV85NlZmalZXV2FKNkRWY0gyWDEyUGVab3pqS3dRUThKVFdUSEFlejc5THRsZUZhWGVEeUluUjhvZHpzRUxyUnNNMnR3WWN2WjNvSlhUOHFfS0xTam9haVp4N0hiWV8xdHpWSTVzZ25CaTJ6NjdSbVBLdjZYWmNFczNEWk91V1hSLVV4UUZ4clJ2c3JaakFtX0w0VGh3b3JSWE11bXBZcDhBbGtaR09RdV9LWUR3?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMixwFBVV95cUxNOWw3emVJb2Vpbjh4QUc1SXBZTV85NlZmalZXV2FKNkRWY0gyWDEyUGVab3pqS3dRUThKVFdUSEFlejc5THRsZUZhWGVEeUluUjhvZHpzRUxyUnNNMnR3WWN2WjNvSlhUOHFfS0xTam9haVp4N0hiWV8xdHpWSTVzZ25CaTJ6NjdSbVBLdjZYWmNFczNEWk91V1hSLVV4UUZ4clJ2c3JaakFtX0w0VGh3b3JSWE11bXBZcDhBbGtaR09RdV9LWUR3?oc=5\" target=\"_blank\" rel=\"noopener\">O Atual · 06/12/2026</a>",
+          "data_publicacao": "2026-12-06"
+        }
+      ]
+    }
+  },
+  "gb": {
+    "gerado_em": "2026-12-08T13:55:14",
+    "dados": {
+      "fatores_economicos": [
+        {
+          "titulo": "Subsídios Pós-Brexit",
+          "icone": "🏛️",
+          "tendencia": "incerto",
+          "direcao": "piorando",
+          "descricao": "Mudanças nos financiamentos para proteção da natureza geram temor de revolta rural ante Novembro.",
+          "impactos": "Corte de subsídios pode adiar investimentos em tratores e pulverizadores devido à incerteza na renda.",
+          "fonte": "The Guardian"
+        },
+        {
+          "titulo": "Imposto Herança Agr.",
+          "icone": "📜",
+          "tendencia": "restritiva",
+          "direcao": "piorando",
+          "descricao": "Alterações nas regras de isenção fiscal estimulam agricultores a venderem terras ante Novembro.",
+          "impactos": "Incerteza sucessória tende a retrair a compra de colheitadeiras e tratores de grande porte.",
+          "fonte": "Banbury Guardian"
+        },
+        {
+          "titulo": "Acordos Comerciais",
+          "icone": "🌐",
+          "tendencia": "incerto",
+          "direcao": "estavel",
+          "descricao": "Acordos UK-EU trazem novas regras sanitárias e alinhamento dinâmico comparado a Novembro.",
+          "impactos": "Exigências sanitárias mais apertadas mantêm neutra a aquisição de novos maquinários agrícolas.",
+          "fonte": "Farmers Guardian"
+        },
+        {
+          "titulo": "Clima & Safra",
+          "icone": "🌦️",
+          "tendencia": "positivo",
+          "direcao": "melhorando",
+          "descricao": "Lavouras de outono mantêm-se em boas condições apesar de preocupações anteriores com seca ante Novembro.",
+          "impactos": "Boas condições das lavouras estimulam a manutenção neutra a positiva na compra de plantadeiras.",
+          "fonte": "Farmers Guardian"
+        },
+        {
+          "titulo": "Margens Produtor",
+          "icone": "📊",
+          "tendencia": "alta",
+          "direcao": "melhorando",
+          "descricao": "Mercado de máquinas mostra sinais de recuperação com alta nas vendas de tratores ante Novembro.",
+          "impactos": "Aumento nas vendas de tratores indica aceleração gradual na demanda por frota nova.",
+          "fonte": "Farmers Guide"
+        }
+      ],
+      "sintese_estrategica": {
+        "manchete": "Vendas de tratores no Reino Unido registram alta e mostram recuperação em dezembro.",
+        "termometro": "positivo",
+        "leitura": "Apesar das pressões regulatórias e fiscais, o mercado de máquinas agrícolas no Reino Unido apresenta sinais de recuperação nas vendas de tratores. A melhora nas lavouras de outono sustenta a confiança, embora incertezas sobre subsídios e impostos mantenham cautela nos investimentos de longo prazo.",
+        "riscos": [
+          "Mudanças nas regras de isenção de impostos aceleram venda de terras.",
+          "Cortes de subsídios ambientais afetam a renda dos agricultores.",
+          "Novas exigências sanitárias em acordos comerciais."
+        ],
+        "oportunidades": [
+          "Recuperação nas vendas de tratores no final do ano.",
+          "Boas condições das lavouras plantadas no outono.",
+          "Demanda por tecnologias de monitoramento de rebanhos."
+        ],
+        "monitorar": [
+          "Conferência de Agricultura de Yorkshire em janeiro de 2027.",
+          "Desdobramentos dos acordos UK-EU sobre regras sanitárias."
+        ]
+      },
+      "noticias": [
+        {
+          "tema": "Política & Eleições",
+          "id_noticia": "N4",
+          "titulo_noticia": "Temores de revolta rural com corte de subsídios para proteger a natureza",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Agricultores na Inglaterra enfrentam cortes potenciais em financiamentos voltados à proteção ambiental, gerando insatisfação no setor rural.",
+          "relevancia": "alta",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A redução de repasses governamentais diminui a liquidez do produtor, adiando decisões de compra de novos maquinários.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Retração na demanda por novos tratores devido à menor renda.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Investimentos em colheitadeiras adiados pela incerteza.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Demanda estável focada apenas em reposição essencial.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Redução na aquisição de plantadeiras de grande porte.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTRpeVgtQ1lIZVhJZVRubHBtU1NXNy1fVURha1RPMmF2cGl1aHlySmlTb2c3Q0lzUVRXNGtVcTlYNEZKamI5enZWV2ZfQnhMUnFFVUxyWUphS3ZXM2h6SlVjQTQ3T2ZxaS1DMjB6VkQ5dE1jNkVsTUZVcHpQaEw3WjM0S01ScUQ1RTNNRWtydWJYcXBsakl0RnVpX2k2ekhpbGxSLXhzTjd0STg?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiqwFBVV95cUxPYTRpeVgtQ1lIZVhJZVRubHBtU1NXNy1fVURha1RPMmF2cGl1aHlySmlTb2c3Q0lzUVRXNGtVcTlYNEZKamI5enZWV2ZfQnhMUnFFVUxyWUphS3ZXM2h6SlVjQTQ3T2ZxaS1DMjB6VkQ5dE1jNkVsTUZVcHpQaEw3WjM0S01ScUQ1RTNNRWtydWJYcXBsakl0RnVpX2k2ekhpbGxSLXhzTjd0STg?oc=5\" target=\"_blank\" rel=\"noopener\">The Guardian · 06/12/2026</a>",
+          "data_publicacao": "2026-12-06"
+        },
+        {
+          "tema": "Política Agrícola & Crédito",
+          "id_noticia": "N9",
+          "titulo_noticia": "Mudanças em alívio fiscal levam agricultores a vender propriedades",
+          "tendencia_noticia": "negativo",
+          "corpo_noticia": "Alterações nas regras de isenção fiscal para propriedades rurais aumentam a venda de terras por agricultores britânicos.",
+          "relevancia": "alta",
+          "horizonte": "6-12 meses",
+          "por_que_importa": "A reestruturação fundiária e a saída de produtores afetam a formação de capital fixo e investimentos em frotas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "negativo",
+              "descricao": "Menor propensão a investir em frotas de tratores.",
+              "segmento_impactado": "Alta Potência (>170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Queda na demanda por novas colheitadeiras.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "incerto",
+              "descricao": "Mercado cauteloso sem grandes renovações.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "negativo",
+              "descricao": "Baixa procura por plantadeiras novas.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMi3wJBVV95cUxNVjkwTnNlY1N5dFlKVU0wS1IxYTNYU0RCS284bDN6czhqVnB4ZUNPejR3LWhUQmdEXzFZR2FSRVFMcWpGQUZpcTN5cEhzV05oR1lGN1Y4MVIyQUNmeXRhNkU0ZW5PbTdkNTZHZkVvNlJVeHdNWi0zNTZnZlJUdnV4ZHJJNUpDeVE4dFhsWFBFZ0dBbGN1eERVaWZ1ajgybFlDS2lDUHMtV2N3ejF2dFlvZzkybVFwTXR4aGFtYjJaaTNNdEpCaEY2RHlBbUZNZjVrX0ZKb2hsRjZGV1RIV1BSUWxFRWVCc0RzRkVrVHI3Y1NNV0h5Z3BYRlNsSmRGQTVmcHNud1NzRHFHVHNlSjFLbEdEd0lmM2tLdGw5N1pEVDZ1UkhKR19RRTh4cGtsRFZlcDlaYXRQMjNxOG1oLWJaUUFzTGlKRFUzZHVsN2JqVzg0MFNxMnJra09KcllDY00?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMi3wJBVV95cUxNVjkwTnNlY1N5dFlKVU0wS1IxYTNYU0RCS284bDN6czhqVnB4ZUNPejR3LWhUQmdEXzFZR2FSRVFMcWpGQUZpcTN5cEhzV05oR1lGN1Y4MVIyQUNmeXRhNkU0ZW5PbTdkNTZHZkVvNlJVeHdNWi0zNTZnZlJUdnV4ZHJJNUpDeVE4dFhsWFBFZ0dBbGN1eERVaWZ1ajgybFlDS2lDUHMtV2N3ejF2dFlvZzkybVFwTXR4aGFtYjJaaTNNdEpCaEY2RHlBbUZNZjVrX0ZKb2hsRjZGV1RIV1BSUWxFRWVCc0RzRkVrVHI3Y1NNV0h5Z3BYRlNsSmRGQTVmcHNud1NzRHFHVHNlSjFLbEdEd0lmM2tLdGw5N1pEVDZ1UkhKR19RRTh4cGtsRFZlcDlaYXRQMjNxOG1oLWJaUUFzTGlKRFUzZHVsN2JqVzg0MFNxMnJra09KcllDY00?oc=5\" target=\"_blank\" rel=\"noopener\">Banbury Guardian · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Comércio Exterior & Geopolítica",
+          "id_noticia": "N15",
+          "titulo_noticia": "Importações de carne ovina pelo Reino Unido sobem 11% no Q3 de 2026",
+          "tendencia_noticia": "incerto",
+          "corpo_noticia": "O volume de importações de carne de ovelha aumentou significativamente no terceiro trimestre de 2026, pressionando o mercado interno.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A pressão da concorrencia externa afeta a margem dos pecuaristas locais, limitando investimentos em infraestrutura e tratores pecuários.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "incerto",
+              "descricao": "Demanda por tratores utilitários permanece estável.",
+              "segmento_impactado": "Baixa Potência (<80cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Sem impacto direto nas vendas.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "estavel",
+              "descricao": "Sem impacto direto nas vendas.",
+              "segmento_impactado": ""
+            },
+            "plantadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Sem impacto direto nas vendas.",
+              "segmento_impactado": ""
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOYUhLRk9iUmFjS2ZKb1hTalFveE9OT3dlNWxVWVBvWXFGUWpWSVo2VGxYRDRzY1BpSENHUFVvN2ROdTVtaXRTZ1ZwNWdFMUx2ak04WjIwVk9KYzMxcmhVMVlYdzR5ZTJwUVVySThjSlRuUkRwYVdJVWw4ZTc4ZUZQd3RB?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiggFBVV95cUxOYUhLRk9iUmFjS2ZKb1hTalFveE9OT3dlNWxVWVBvWXFGUWpWSVo2VGxYRDRzY1BpSENHUFVvN2ROdTVtaXRTZ1ZwNWdFMUx2ak04WjIwVk9KYzMxcmhVMVlYdzR5ZTJwUVVySThjSlRuUkRwYVdJVWw4ZTc4ZUZQd3RB?oc=5\" target=\"_blank\" rel=\"noopener\">Wisevoter · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Clima & Safra",
+          "id_noticia": "N19",
+          "titulo_noticia": "Lavouras plantadas no outono em boa condição apesar da seca",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "As culturas de outono no Reino Unido apresentam bom desenvolvimento vegetativo, superando preocupações iniciais com o clima seco.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "O bom estado das lavouras eleva a confiança do agricultor na geração de receita, estimulando a reposição de máquinas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Aceleração na busca por tratores de média potência.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Expectativa favorável para a colheita futura.",
+              "segmento_impactado": "Médio Porte (Classes 4-6)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda firme para tratos culturais nas lavouras.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Estímulo à aquisição de novos equipamentos.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcElSTVFuSFdKX3R2S3puQW9oUEtfMmZzNnBGbV9BNUZvNXNnejJOdFBVMXZSLW1OdXU2T25hc1NvbEdpUkhQMDJOdUluQmQ2RlctdDJVS0ZkMF9PQ2R1a0dJdFZlRTgyQzlrTVhkSUk1Ung0MnBvZVJpUlRVUjFWQjBHTmlVLXdfNTNrUm5XQjZ3Q1ZoQmdYUzl0NGZBejBYRUE?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxPcElSTVFuSFdKX3R2S3puQW9oUEtfMmZzNnBGbV9BNUZvNXNnejJOdFBVMXZSLW1OdXU2T25hc1NvbEdpUkhQMDJOdUluQmQ2RlctdDJVS0ZkMF9PQ2R1a0dJdFZlRTgyQzlrTVhkSUk1Ung0MnBvZVJpUlRVUjFWQjBHTmlVLXdfNTNrUm5XQjZ3Q1ZoQmdYUzl0NGZBejBYRUE?oc=5\" target=\"_blank\" rel=\"noopener\">Farmers Guardian · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N30",
+          "titulo_noticia": "Registros de tratores no Reino Unido atingem máxima de três anos",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "O mercado de máquinas agrícolas britânico registrou forte alta nas vendas em novembro, alcançando o maior patamar em três anos.",
+          "relevancia": "alta",
+          "horizonte": "imediato",
+          "por_que_importa": "Indica uma recuperação sólida na confiança do setor produtivo e liberação de caixa para renovação de frotas.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Crescimento expressivo nas entregas de tratores.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Aumento na comercialização de máquinas de grande porte.",
+              "segmento_impactado": "Grande Porte (Classes 7+)"
+            },
+            "pulverizadores": {
+              "tendencia": "positivo",
+              "descricao": "Aceleração nas vendas de pulverizadores autopropelidos.",
+              "segmento_impactado": "Autopropelido"
+            },
+            "plantadeiras": {
+              "tendencia": "positivo",
+              "descricao": "Demanda aquecida por plantadeiras.",
+              "segmento_impactado": "Grande Porte (>20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0tJSHVuOE1rVC1DWkl6dWRaazBZR0RBeHhRTUlGRUFGR1praHdmQVRycHg0NXBMcWw5d3hwY3RpcTdrLXhmRUZXT21jUTNITUJ5MTBlOG1NYzRfbUtjV1FDVDBfYXBsU2NaX0o5Z0xkSUREQ3hXOEtGWm1GWm5CUktrR3NENUpjTjR0RnZNb2Zhd2FGU2hORzFRUUF3RmphWFE?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMiogFBVV95cUxQQ0tJSHVuOE1rVC1DWkl6dWRaazBZR0RBeHhRTUlGRUFGR1praHdmQVRycHg0NXBMcWw5d3hwY3RpcTdrLXhmRUZXT21jUTNITUJ5MTBlOG1NYzRfbUtjV1FDVDBfYXBsU2NaX0o5Z0xkSUREQ3hXOEtGWm1GWm5CUktrR3NENUpjTjR0RnZNb2Zhd2FGU2hORzFRUUF3RmphWFE?oc=5\" target=\"_blank\" rel=\"noopener\">Farmers Guardian · 07/12/2026</a>",
+          "data_publicacao": "2026-12-07"
+        },
+        {
+          "tema": "Mercado & Produção",
+          "id_noticia": "N25",
+          "titulo_noticia": "Genus ABS faz parceria com MSD Animal Health em monitoramento",
+          "tendencia_noticia": "positivo",
+          "corpo_noticia": "Parceria estratégica visa implementar tecnologias avançadas de monitoramento de rebanhos no setor pecuário britânico.",
+          "relevancia": "media",
+          "horizonte": "3-6 meses",
+          "por_que_importa": "A adoção de tecnologia na pecuária eleva a eficiência operacional e abre espaço para investimentos em maquinário agrícola tecnológico.",
+          "impacto_produtos": {
+            "tratores": {
+              "tendencia": "positivo",
+              "descricao": "Demanda por tratores equipados com agricultura de precisão.",
+              "segmento_impactado": "Média Potência (80-170cv)"
+            },
+            "colheitadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Sem impacto direto no segmento.",
+              "segmento_impactado": ""
+            },
+            "pulverizadores": {
+              "tendencia": "estavel",
+              "descricao": "Mercado estável para pulverização.",
+              "segmento_impactado": "De Arrasto"
+            },
+            "plantadeiras": {
+              "tendencia": "estavel",
+              "descricao": "Demanda estável.",
+              "segmento_impactado": "Pequeno Porte (<20 linhas)"
+            }
+          },
+          "url_noticia": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0g3ODViRHhNNGZfMjk5VXpTeVprbkZOYVY5V3lDN2Vmdm9CZEFORmJwNHdsa3BJVkNuckRMcmIycTFVbXR5VkJqcWEtdUx5dmFNbnBycmZXc2pTdG1IT28taWxiMWtJQ1hwby1ia05peF81VzZ5WURqNzdSVWd2Q3JBMXF6MTgyeU0xNEl4MkMxRG9TOUFmNkZOYk1HUkU4?oc=5",
+          "fonte_noticia": "<a href=\"https://news.google.com/rss/articles/CBMioAFBVV95cUxNc0g3ODViRHhNNGZfMjk5VXpTeVprbkZOYVY5V3lDN2Vmdm9CZEFORmJwNHdsa3BJVkNuckRMcmIycTFVbXR5VkJqcWEtdUx5dmFNbnBycmZXc2pTdG1IT28taWxiMWtJQ1hwby1ia05peF81VzZ5WURqNzdSVWd2Q3JBMXF6MTgyeU0xNEl4MkMxRG9TOUFmNkZOYk1HUkU4?oc=5\" target=\"_blank\" rel=\"noopener\">The Scottish Farmer · 08/12/2026</a>",
+          "data_publicacao": "2026-12-08"
+        }
+      ]
+    }
   }
 }
