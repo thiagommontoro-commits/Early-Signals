@@ -2,7 +2,10 @@
 """
 gerador_dashboard_early_signals.py   <<< SUBSTITUI o arquivo que já existe
 ==========================================================================
-VERSÃO: v12
+VERSÃO: v13
+  v13 — +11 PAÍSES: Austrália, Nova Zelândia, Japão, China, Índia, França, Alemanha, Itália,
+    Espanha, Portugal e Reino Unido. Busca no Google News no idioma local de cada país;
+    a IA traduz e analisa em português. Os 8 países antigos continuam iguais (cache mantido).
   v12 — NOTÍCIAS VIA GOOGLE NEWS RSS + ANÁLISE DA IA:
   • As notícias são coletadas pelo próprio script no Google News RSS (gratuito, sem chave,
     sem cota). Link, veículo e data vêm do RSS -> 100% verificáveis.
@@ -377,10 +380,24 @@ FATORES_BASE = {
   "py": [ { "titulo": "Expansão Agro", "icone": "🌱" }, { "titulo": "Logística Fluvial", "icone": "🚢" }, { "titulo": "Prod. Carne", "icone": "🥩" }, { "titulo": "Fiscal/Câmbio", "icone": "🏛️" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
   "pe": [ { "titulo": "Agroexport (Costa)", "icone": "🥑" }, { "titulo": "Agro Andino", "icone": "🥔" }, { "titulo": "Irrigação", "icone": "🏞️" }, { "titulo": "Cenário Político", "icone": "⚖️" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
   "bo": [ { "titulo": "Soja (Oriente)", "icone": "🌱" }, { "titulo": "Escassez de Dólar", "icone": "💸" }, { "titulo": "Biocombustíveis", "icone": "⛽" }, { "titulo": "Infra. Logística", "icone": "🛣️" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
-  "mx": [ { "titulo": "Export. p/ EUA", "icone": "🥑" }, { "titulo": "Escassez Hídrica", "icone": "🏜️" }, { "titulo": "Prod. Agave", "icone": "🌵" }, { "titulo": "Remessas/Agro Fam.", "icone": "👨‍👩‍👧‍👦" }, { "titulo": "Margens Produtor", "icone": "📊" } ]
+  "mx": [ { "titulo": "Export. p/ EUA", "icone": "🥑" }, { "titulo": "Escassez Hídrica", "icone": "🏜️" }, { "titulo": "Prod. Agave", "icone": "🌵" }, { "titulo": "Remessas/Agro Fam.", "icone": "👨‍👩‍👧‍👦" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "au": [ { "titulo": "Clima/Seca", "icone": "🌦️" }, { "titulo": "Export. Grãos (China)", "icone": "🌾" }, { "titulo": "Pecuária/Carne", "icone": "🐄" }, { "titulo": "Câmbio (AUD)", "icone": "💵" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "nz": [ { "titulo": "Lácteos (GDT)", "icone": "🥛" }, { "titulo": "Carne/Lã", "icone": "🐑" }, { "titulo": "Reg. Ambiental", "icone": "🌿" }, { "titulo": "Câmbio (NZD)", "icone": "💵" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "jp": [ { "titulo": "Arroz (Preço/Política)", "icone": "🍚" }, { "titulo": "Envelhec. Produtor", "icone": "👴" }, { "titulo": "Subsídios Agrícolas", "icone": "🏛️" }, { "titulo": "Iene/Importados", "icone": "💴" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "cn": [ { "titulo": "Segurança Alimentar", "icone": "🛡️" }, { "titulo": "Subsídio Mecanização", "icone": "🚜" }, { "titulo": "Comércio EUA/Brasil", "icone": "🌐" }, { "titulo": "Prod. Soja/Milho", "icone": "🌽" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "in": [ { "titulo": "Monção", "icone": "🌧️" }, { "titulo": "Preço Mínimo (MSP)", "icone": "⚖️" }, { "titulo": "Créd./Subs. Tratores", "icone": "💳" }, { "titulo": "Prod. Grãos", "icone": "🌾" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "fr": [ { "titulo": "PAC", "icone": "🇪🇺" }, { "titulo": "Clima & Safra", "icone": "🌦️" }, { "titulo": "Mercosul-UE/Protestos", "icone": "🌐" }, { "titulo": "Custo de Insumos", "icone": "📦" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "de": [ { "titulo": "PAC/Subsídios", "icone": "🇪🇺" }, { "titulo": "Custo Energia/Insumos", "icone": "⚡" }, { "titulo": "Reg. Ambiental", "icone": "🌿" }, { "titulo": "Prod. Grãos", "icone": "🌾" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "it": [ { "titulo": "PAC", "icone": "🇪🇺" }, { "titulo": "Seca/Clima", "icone": "🏜️" }, { "titulo": "Export. Vinho/Azeite", "icone": "🍷" }, { "titulo": "Custo de Insumos", "icone": "📦" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "es": [ { "titulo": "Seca/Água", "icone": "💧" }, { "titulo": "Export. Hortifruti", "icone": "🍊" }, { "titulo": "PAC", "icone": "🇪🇺" }, { "titulo": "Custo de Insumos", "icone": "📦" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "pt": [ { "titulo": "Seca/Irrigação", "icone": "💧" }, { "titulo": "Vinho/Azeite", "icone": "🫒" }, { "titulo": "PAC (PEPAC)", "icone": "🇪🇺" }, { "titulo": "Custo de Insumos", "icone": "📦" }, { "titulo": "Margens Produtor", "icone": "📊" } ],
+  "gb": [ { "titulo": "Subsídios Pós-Brexit", "icone": "🏛️" }, { "titulo": "Imposto Herança Agr.", "icone": "📜" }, { "titulo": "Acordos Comerciais", "icone": "🌐" }, { "titulo": "Clima & Safra", "icone": "🌦️" }, { "titulo": "Margens Produtor", "icone": "📊" } ]
 }
 NOMES_PAISES = {"br": "Brasil", "ar": "Argentina", "cl": "Chile", "uy": "Uruguai",
-                "py": "Paraguai", "pe": "Peru", "bo": "Bolívia", "mx": "México"}
+                "py": "Paraguai", "pe": "Peru", "bo": "Bolívia", "mx": "México",
+                "au": "Austrália", "nz": "Nova Zelândia", "jp": "Japão", "cn": "China",
+                "in": "Índia", "fr": "França", "de": "Alemanha", "it": "Itália",
+                "es": "Espanha", "pt": "Portugal", "gb": "Reino Unido"}
 TEMAS_BR = ["Soja", "Milho", "Café", "Cana", "Algodão", "Trigo"]
 
 # Pauta ESTRATÉGICA — o que mexe com a decisão de compra de máquinas.
@@ -455,6 +472,81 @@ RSS_LOCAIS = {  # (hl, gl, ceid)
     "pe": ("es-419", "PE", "PE:es-419"),
     "bo": ("es-419", "BO", "BO:es-419"),
     "mx": ("es-419", "MX", "MX:es-419"),
+    # v13: novos países (edição local do Google News)
+    "au": ("en-AU", "AU", "AU:en"),
+    "nz": ("en-NZ", "NZ", "NZ:en"),
+    "jp": ("ja", "JP", "JP:ja"),
+    "cn": ("zh-CN", "CN", "CN:zh-Hans"),
+    "in": ("en-IN", "IN", "IN:en"),
+    "fr": ("fr", "FR", "FR:fr"),
+    "de": ("de", "DE", "DE:de"),
+    "it": ("it", "IT", "IT:it"),
+    "es": ("es", "ES", "ES:es"),
+    "pt": ("pt-PT", "PT", "PT:pt-150"),
+    "gb": ("en-GB", "GB", "GB:en"),
+}
+# v13: idioma das buscas e nome local do país
+PAISES_IDIOMA = {"au": ("en", "Australia"), "nz": ("en", "New Zealand"), "in": ("en", "India"),
+                 "gb": ("en", "UK"), "jp": ("ja", "日本"), "cn": ("zh", "中国"),
+                 "fr": ("fr", "France"), "de": ("de", "Deutschland"), "it": ("it", "Italia"),
+                 "es": ("es_es", "España"), "pt": ("pt_pt", "Portugal")}
+CONSULTAS_IDIOMA = {
+    "en": {
+        "Política & Eleições": '{n} (election OR government OR budget OR parliament) (farmers OR agriculture)',
+        "Política Agrícola & Crédito": '{n} (farmers OR agriculture) (subsidy OR loans OR credit OR "interest rates" OR policy OR tax)',
+        "Comércio Exterior & Geopolítica": '{n} agriculture exports (China OR tariffs OR "trade deal" OR "United States")',
+        "Clima & Safra": '{n} (harvest OR crop OR planting OR sowing) (drought OR rain OR weather OR monsoon)',
+        "Mercado & Produção": '{n} ("farm machinery" OR tractor OR "grain prices" OR livestock OR dairy)',
+    },
+    "fr": {
+        "Política & Eleições": '{n} (gouvernement OR élections OR budget OR Assemblée) agriculteurs',
+        "Política Agrícola & Crédito": '{n} (agriculteurs OR agriculture) (PAC OR aides OR crédit OR prêts OR dettes)',
+        "Comércio Exterior & Geopolítica": '{n} exportations agricoles (Chine OR "droits de douane" OR Mercosur OR "États-Unis")',
+        "Clima & Safra": '{n} (récolte OR moisson OR semis OR rendements) (sécheresse OR pluie OR météo)',
+        "Mercado & Produção": '{n} ("machinisme agricole" OR tracteurs OR "prix des céréales" OR élevage OR lait)',
+    },
+    "de": {
+        "Política & Eleições": '{n} (Regierung OR Wahl OR Bundestag OR Haushalt) Landwirte',
+        "Política Agrícola & Crédito": '{n} (Landwirte OR Landwirtschaft) (GAP OR Agrarförderung OR Kredit OR Agrardiesel)',
+        "Comércio Exterior & Geopolítica": '{n} Agrarexporte (China OR Zölle OR Mercosur OR USA)',
+        "Clima & Safra": '{n} (Ernte OR Aussaat OR Erträge) (Dürre OR Regen OR Wetter)',
+        "Mercado & Produção": '{n} (Landtechnik OR Traktoren OR Getreidepreise OR Milchpreis OR Tierhaltung)',
+    },
+    "it": {
+        "Política & Eleições": '{n} (governo OR elezioni OR manovra) agricoltori',
+        "Política Agrícola & Crédito": '{n} (agricoltori OR agricoltura) (PAC OR aiuti OR credito OR finanziamenti)',
+        "Comércio Exterior & Geopolítica": '{n} export agroalimentare (Cina OR dazi OR Mercosur OR "Stati Uniti")',
+        "Clima & Safra": '{n} (raccolto OR vendemmia OR semina OR rese) (siccità OR pioggia OR maltempo)',
+        "Mercado & Produção": '{n} ("macchine agricole" OR trattori OR "prezzi del grano" OR zootecnia OR olio)',
+    },
+    "es_es": {
+        "Política & Eleições": '{n} (Gobierno OR elecciones OR presupuestos) agricultores',
+        "Política Agrícola & Crédito": '{n} (agricultores OR agricultura) (PAC OR ayudas OR créditos OR financiación)',
+        "Comércio Exterior & Geopolítica": '{n} exportaciones agroalimentarias (China OR aranceles OR Mercosur OR "Estados Unidos")',
+        "Clima & Safra": '{n} (cosecha OR siembra OR campaña) (sequía OR lluvias OR embalses)',
+        "Mercado & Produção": '{n} ("maquinaria agrícola" OR tractores OR "precio del cereal" OR ganadería OR "aceite de oliva")',
+    },
+    "pt_pt": {
+        "Política & Eleições": '{n} (Governo OR eleições OR Orçamento) agricultores',
+        "Política Agrícola & Crédito": '{n} (agricultores OR agricultura) (PAC OR PEPAC OR apoios OR crédito)',
+        "Comércio Exterior & Geopolítica": '{n} exportações agroalimentares (China OR tarifas OR Mercosul OR "Estados Unidos")',
+        "Clima & Safra": '{n} (colheita OR vindima OR sementeira) (seca OR chuva OR barragens)',
+        "Mercado & Produção": '{n} ("máquinas agrícolas" OR tratores OR "preço dos cereais" OR pecuária OR azeite)',
+    },
+    "ja": {
+        "Política & Eleições": '(政府 OR 選挙 OR 予算) 農業',
+        "Política Agrícola & Crédito": '(農業 OR 農家) (補助金 OR 融資 OR 農政 OR 米価)',
+        "Comércio Exterior & Geopolítica": '(農産物 OR 食品) (輸出 OR 輸入 OR 関税) (中国 OR 米国)',
+        "Clima & Safra": '(作柄 OR 収穫 OR 稲) (猛暑 OR 天候 OR 豪雨 OR 干ばつ)',
+        "Mercado & Produção": '(農機 OR トラクター OR コメ価格 OR 畜産 OR 酪農)',
+    },
+    "zh": {
+        "Política & Eleições": '(中央一号文件 OR 国务院 OR 政策) 农业',
+        "Política Agrícola & Crédito": '(农机购置补贴 OR 农业贷款 OR 惠农 OR 种粮补贴)',
+        "Comércio Exterior & Geopolítica": '(农产品 OR 大豆 OR 粮食) (进口 OR 出口 OR 关税) (美国 OR 巴西)',
+        "Clima & Safra": '(秋粮 OR 夏粮 OR 收获 OR 播种 OR 粮食产量) (天气 OR 干旱 OR 降雨)',
+        "Mercado & Produção": '(农机 OR 拖拉机 OR 收割机 OR 粮价 OR 畜牧)',
+    },
 }
 NOMES_ES = {"ar": "Argentina", "cl": "Chile", "uy": "Uruguay", "py": "Paraguay",
             "pe": "Perú", "bo": "Bolivia", "mx": "México"}
@@ -475,6 +567,9 @@ def _consultas_rss(pais):
             "Algodão": 'algodão safra exportação preço',
             "Trigo": 'trigo safra preço produtor',
         }
+    if pais in PAISES_IDIOMA:
+        idioma, nome = PAISES_IDIOMA[pais]
+        return {tema: q.format(n=nome) for tema, q in CONSULTAS_IDIOMA[idioma].items()}
     n = NOMES_ES[pais]
     return {
         "Política & Eleições": f'{n} (elecciones OR gobierno OR congreso) (agro OR campo OR productores)',
@@ -637,7 +732,8 @@ def _prompt_pais(pais, contexto_oficial, now, candidatos):
     - Escolha SOMENTE entre as manchetes acima e informe o "id_noticia" exato (ex.: "N7").
     - Não repita id. Se nenhuma manchete servir para um tema, OMITA esse tema.
     - NÃO invente notícias, fatos ou números que não estejam no título ou nos dados oficiais.
-    - Escreva tudo em português do Brasil.
+    - Escreva tudo em português do Brasil. Se a manchete estiver em outro idioma (inglês, francês,
+      alemão, italiano, espanhol, japonês, chinês...), TRADUZA o título e o conteúdo para o português.
 
     COMPARAÇÃO MÊS A MÊS: compare {mes_nome}/{year} com {mes_ant}/{ano_ant}. Se o dado oficial
     mais recente for anterior, compare os dois últimos meses publicados e diga o mês.
@@ -1110,7 +1206,7 @@ if __name__ == "__main__":
     template_arquivo = script_dir / "dashboard_template.html"
     output_arquivo = script_dir / "index.html"
     dados_arquivo = script_dir / "dados_paises.json"
-    print("🚀 Iniciando a geração do dashboard 'Early Signals' (v12)...")
+    print("🚀 Iniciando a geração do dashboard 'Early Signals' (v13)...")
     try:
         if not template_arquivo.exists():
             raise FileNotFoundError(f"Template '{template_arquivo.name}' não encontrado em '{script_dir}'")
