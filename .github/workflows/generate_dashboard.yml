@@ -7,7 +7,7 @@ on:
     branches:
       - main
       - master
-    # Não roda de novo quando só os arquivos gerados mudaram (economiza cota do Gemini)
+    # Não roda de novo quando só o cache/dados/index mudaram (economiza cota do Gemini)
     paths-ignore:
       - 'index.html'
       - 'dados_paises.json'
@@ -78,9 +78,10 @@ jobs:
           PYTHONUNBUFFERED: "1"
         run: python modulo_custos_margens.py
 
-      # Salva MESMO se um passo anterior falhar, para não perder o que já foi gerado.
+      # Salva MESMO se o passo 4 falhar, para não perder o cache já gerado.
       # Sem conflito: guarda os arquivos gerados, pega a versão mais nova do repositório
-      # e grava por cima apenas os arquivos gerados. Tenta até 3 vezes.
+      # (preservando qualquer alteração feita por você durante a execução) e grava por cima
+      # apenas os arquivos gerados. Tenta até 3 vezes.
       - name: 5. Salvar index.html, dados e cache no repositório
         if: always()
         run: |
