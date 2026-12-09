@@ -341,7 +341,12 @@ def _cluster_pbi(url_embed):
         return "https://wabi-us-east2-redirect.analysis.windows.net"
 
 
-CATEGORIAS_CUSTOS = ["Gross revenue", "Total costs", "Revenue less total costs"]
+# Categoria original do modelo -> nome usado no Excel.
+CATEGORIAS_CUSTOS = {
+    "Gross revenue": "Gross revenue",
+    "Variable expenses": "Operating Costs",
+    "Revenue less variable expenses": "Gross Margin",
+}
 
 
 def baixar_custos(item, auth):
@@ -386,17 +391,18 @@ def baixar_custos(item, auth):
     largo.columns.name = None
     longo = longo[(longo["Item"] == "Total") & (longo["Unit_Type"] == "By area")
                   & longo["Category"].isin(CATEGORIAS_CUSTOS)].reset_index(drop=True)
+    longo["Category"] = longo["Category"].map(CATEGORIAS_CUSTOS)
     longo = pd.concat([longo, _margem(longo)], ignore_index=True)
     return largo, longo
 
 
 def _margem(longo):
-    """Margem % = Revenue less total costs / Gross revenue, por combinação de chaves."""
+    """Margem % = Gross Margin / Gross revenue, por combinação de chaves."""
     chaves = [c for c in longo.columns if c not in ("Category", "Value")]
     receita = longo[longo["Category"] == "Gross revenue"].set_index(chaves)["Value"]
-    resultado = longo[longo["Category"] == "Revenue less total costs"].set_index(chaves)["Value"]
+    resultado = longo[longo["Category"] == "Gross Margin"].set_index(chaves)["Value"]
     margem = (resultado / receita.where(receita != 0) * 100).dropna().rename("Value").reset_index()
-    margem["Category"] = "Margin % (Revenue less total costs / Gross revenue)"
+    margem["Category"] = "Margin % (Gross Margin / Gross revenue)"
     margem["Units"] = "%"
     return margem[longo.columns]
 
