@@ -83,15 +83,43 @@ def obter_dados():
     return None, None, None
 
 
+def _ano(v):
+    """Aceita 2026, '2026', 2026.0, '2026-01-01', '2026F' e datas do Power BI em milissegundos."""
+    import re
+    if v is None or (isinstance(v, float) and pd.isna(v)):
+        return None
+    if isinstance(v, (int, float)):
+        n = float(v)
+        if 1900 <= n <= 2100:
+            return int(n)
+        if n > 1e11:          # epoch em milissegundos (formato de data do Power BI)
+            return pd.Timestamp(int(n), unit="ms").year
+        if n > 1e8:           # epoch em segundos
+            return pd.Timestamp(int(n), unit="s").year
+        return None
+    s = str(v).strip()
+    if re.fullmatch(r"\d{11,}(\.0+)?", s):
+        return _ano(float(s))
+    m = re.search(r"(19|20)\d{2}", s)
+    return int(m.group(0)) if m else None
+
+
 def preparar(df):
     """Reduz para o que a aba usa e codifica em listas compactas para o HTML."""
     ano = datetime.date.today().year
     df = df.copy()
-    df["Year"] = pd.to_numeric(df["Year"], errors="coerce")
+    print(f"   🔎 Diagnóstico: {len(df)} linhas | Year ex.: {df['Year'].dropna().astype(str).unique()[:5].tolist()}")
+    print(f"   🔎 Category: {df['Category'].dropna().astype(str).unique()[:8].tolist()}")
+    df["Year"] = df["Year"].map(_ano)
+    df["Value"] = pd.to_numeric(df["Value"], errors="coerce")
     df = df.dropna(subset=["Year", "Value"])
     df["Year"] = df["Year"].astype(int)
     df = df[(df["Year"] >= ano - ANOS_ANTES) & (df["Year"] <= ano + ANOS_DEPOIS)]
-    df = df[df["Category"].isin(CATEGORIAS)]
+    # nome da categoria comparado sem diferença de maiúsculas/espaços
+    norm = {k.strip().lower(): k for k in CATEGORIAS}
+    df["Category"] = df["Category"].astype(str).str.strip().str.lower().map(norm)
+    df = df.dropna(subset=["Category"])
+    print(f"   🔎 Após filtros (anos {ano - ANOS_ANTES}-{ano + ANOS_DEPOIS} e categorias): {len(df)} linhas")
     df["Region"] = df["Region"].fillna("").replace("", "Total").astype(str)
     for c in ("Geography", "Commodity", "Units", "Currency"):
         df[c] = df[c].fillna("").astype(str)
