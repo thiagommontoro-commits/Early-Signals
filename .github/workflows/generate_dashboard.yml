@@ -7,12 +7,13 @@ on:
     branches:
       - main
       - master
-    # Não roda de novo quando só o cache/dados/index mudaram (economiza cota do Gemini)
+    # Não roda de novo quando só os arquivos gerados mudaram (economiza cota do Gemini)
     paths-ignore:
       - 'index.html'
       - 'dados_paises.json'
       - 'cache_*.json'
       - 'debug_ia/**'
+      - 'data/custos_margens_latest.csv'
   # Permite rodar manualmente pela interface do GitHub
   workflow_dispatch:
     inputs:
@@ -67,24 +68,35 @@ jobs:
           EARLY_SIGNALS_PRECO_FONTE: cepea
         run: python gerador_dashboard_early_signals.py
 
-      # Salva MESMO se o passo 4 falhar, para não perder o cache já gerado.
+      # Aba "Custos & Margens" (S&P Global). Se a S&P falhar, usa a última cópia salva
+      # e o dashboard continua sendo publicado normalmente.
+      - name: 4b. Custos & Margens (S&P Global)
+        continue-on-error: true
+        env:
+          SPG_USER: ${{ secrets.SPG_USER }}
+          SPG_PASS: ${{ secrets.SPG_PASS }}
+          PYTHONUNBUFFERED: "1"
+        run: python modulo_custos_margens.py
+
+      # Salva MESMO se um passo anterior falhar, para não perder o que já foi gerado.
       # Sem conflito: guarda os arquivos gerados, pega a versão mais nova do repositório
-      # (preservando qualquer alteração feita por você durante a execução) e grava por cima
-      # apenas os arquivos gerados. Tenta até 3 vezes.
+      # e grava por cima apenas os arquivos gerados. Tenta até 3 vezes.
       - name: 5. Salvar index.html, dados e cache no repositório
         if: always()
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          mkdir -p /tmp/gerados
-          for f in index.html dados_paises.json cache_*.json; do
-            [ -e "$f" ] && cp "$f" /tmp/gerados/
+          mkdir -p /tmp/gerados/data
+          for f in index.html dados_paises.json cache_*.json data/custos_margens_latest.csv; do
+            [ -e "$f" ] && cp "$f" "/tmp/gerados/$f"
           done
           for tentativa in 1 2 3; do
             git fetch origin "${GITHUB_REF_NAME}"
             git reset --hard "origin/${GITHUB_REF_NAME}"
-            cp /tmp/gerados/* . 2>/dev/null || true
-            for f in /tmp/gerados/*; do git add -f "$(basename "$f")"; done
+            cp -r /tmp/gerados/. .
+            for f in index.html dados_paises.json cache_*.json data/custos_margens_latest.csv; do
+              [ -e "$f" ] && git add -f "$f"
+            done
             if git diff --staged --quiet; then
               echo "Nada para salvar."
               exit 0
