@@ -342,7 +342,6 @@ def _cluster_pbi(url_embed):
 
 
 CATEGORIAS_CUSTOS = ["Gross revenue", "Total costs", "Revenue less total costs"]
-PAISES_CONSOLIDADOS = ["Brazil", "Argentina"]
 
 
 def baixar_custos(item, auth):
@@ -387,25 +386,8 @@ def baixar_custos(item, auth):
     largo.columns.name = None
     longo = longo[(longo["Item"] == "Total") & (longo["Unit_Type"] == "By area")
                   & longo["Category"].isin(CATEGORIAS_CUSTOS)].reset_index(drop=True)
-    longo = _consolidar_paises(longo)
     longo = pd.concat([longo, _margem(longo)], ignore_index=True)
     return largo, longo
-
-
-def _consolidar_paises(longo):
-    """Para PAISES_CONSOLIDADOS, soma as regiões: Gross revenue e Revenue less total costs
-    são somados e Total costs = Gross revenue - Revenue less total costs."""
-    sel = longo["Geography"].isin(PAISES_CONSOLIDADOS)
-    if not sel.any():
-        return longo
-    chaves = [c for c in longo.columns if c not in ("Region", "Category", "Value")]
-    pais = (longo[sel & (longo["Category"] != "Total costs")]
-            .pivot_table(index=chaves, columns="Category", values="Value", aggfunc="sum")
-            .dropna(subset=["Gross revenue", "Revenue less total costs"]))
-    pais["Total costs"] = pais["Gross revenue"] - pais["Revenue less total costs"]
-    pais = (pais[CATEGORIAS_CUSTOS].stack().rename("Value").reset_index()
-            .assign(Region="Total"))
-    return pd.concat([longo[~sel], pais[longo.columns]], ignore_index=True)
 
 
 def _margem(longo):
