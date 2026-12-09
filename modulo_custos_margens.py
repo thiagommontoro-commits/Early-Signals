@@ -1,0 +1,303 @@
+# -*- coding: utf-8 -*-
+"""
+modulo_custos_margens.py  —  Aba "Custos & Margens" do Early Signals (S&P Global)
+================================================================================
+O que faz:
+  1) Baixa "Costs and Margins > Production economics (USD) - Crops" do S&P Connect,
+     reaproveitando o seu sp_global_agriculture.py (mesma consulta da aba ProdEcon_USD_longo).
+  2) Salva uma cópia em data/custos_margens_latest.csv (se a S&P falhar, usa a última cópia).
+  3) Insere a aba "Custos & Margens" no index.html já gerado pelo gerador_dashboard_early_signals.py
+     (não precisa mexer no gerador nem no template).
+
+Credenciais (PAT do S&P Connect):
+  - No GitHub: secrets SPG_USER e SPG_PASS.
+  - No seu PC: arquivo .env (SPG_USER=... / SPG_PASS=...).
+
+Rodar manualmente (depois do gerador):
+    python modulo_custos_margens.py
+"""
+import os
+import sys
+import json
+import datetime
+from pathlib import Path
+
+import pandas as pd
+
+PASTA = Path(__file__).resolve().parent
+CACHE_CSV = PASTA / "data" / "custos_margens_latest.csv"
+INDEX_HTML = PASTA / "index.html"
+
+ANOS_ANTES = 6          # anos de histórico exibidos antes do ano atual
+ANOS_DEPOIS = 5         # anos de projeção exibidos depois do ano atual
+PADRAO_PAIS = "Brazil"
+PADRAO_CULTURA = "Soybeans"
+
+CATEGORIAS = {
+    "Gross revenue": "GR",
+    "Total costs": "TC",
+    "Revenue less total costs": "RL",
+    "Margin % (Revenue less total costs / Gross revenue)": "MG",
+}
+
+INICIO_MARCA = "<!--CUSTOS_MARGENS_INICIO-->"
+FIM_MARCA = "<!--CUSTOS_MARGENS_FIM-->"
+
+
+# -----------------------------------------------------------------------------
+# 1) Dados
+# -----------------------------------------------------------------------------
+def baixar_sp():
+    """Baixa da S&P usando o sp_global_agriculture.py. Retorna DataFrame longo ou None."""
+    try:
+        import sp_global_agriculture as sp
+    except Exception as e:
+        print(f"   ⚠ sp_global_agriculture.py não encontrado/importável: {e}")
+        return None
+    sp._carregar_env(os.path.join(sp.PASTA_PROJETO, ".env"))
+    usuario, senha = os.environ.get("SPG_USER"), os.environ.get("SPG_PASS")
+    if not usuario or not senha:
+        print("   ⚠ SPG_USER/SPG_PASS não definidos — usando a última cópia salva.")
+        return None
+    try:
+        _, longo = sp.baixar_custos(sp.CUSTOS[0], (usuario, senha))
+        return longo
+    except Exception as e:
+        print(f"   ⚠ Falha ao baixar da S&P ({str(e)[:200]}) — usando a última cópia salva.")
+        return None
+
+
+def obter_dados():
+    """(DataFrame, origem, data_da_base)"""
+    df = baixar_sp()
+    if df is not None and not df.empty:
+        CACHE_CSV.parent.mkdir(exist_ok=True)
+        df.to_csv(CACHE_CSV, index=False, encoding="utf-8-sig")
+        print(f"   ✅ S&P: {len(df)} linhas baixadas e salvas em {CACHE_CSV.name}")
+        return df, "S&P Global (atualizado nesta execução)", datetime.date.today()
+    if CACHE_CSV.exists():
+        df = pd.read_csv(CACHE_CSV, encoding="utf-8-sig")
+        data = datetime.date.fromtimestamp(CACHE_CSV.stat().st_mtime)
+        print(f"   ↩ Usando cópia salva: {len(df)} linhas")
+        return df, "S&P Global (última cópia salva)", data
+    return None, None, None
+
+
+def preparar(df):
+    """Reduz para o que a aba usa e codifica em listas compactas para o HTML."""
+    ano = datetime.date.today().year
+    df = df.copy()
+    df["Year"] = pd.to_numeric(df["Year"], errors="coerce")
+    df = df.dropna(subset=["Year", "Value"])
+    df["Year"] = df["Year"].astype(int)
+    df = df[(df["Year"] >= ano - ANOS_ANTES) & (df["Year"] <= ano + ANOS_DEPOIS)]
+    df = df[df["Category"].isin(CATEGORIAS)]
+    df["Region"] = df["Region"].fillna("").replace("", "Total").astype(str)
+    for c in ("Geography", "Commodity", "Units", "Currency"):
+        df[c] = df[c].fillna("").astype(str)
+
+    geos = sorted(df["Geography"].unique())
+    regs = sorted(df["Region"].unique())
+    coms = sorted(df["Commodity"].unique())
+    unis = sorted(df.loc[df["Category"] != list(CATEGORIAS)[-1], "Units"].unique())
+    gi, ri, ci = ({v: i for i, v in enumerate(x)} for x in (geos, regs, coms))
+    serie = {}
+    for r in df.itertuples(index=False):
+        chave = f"{gi[r.Geography]}|{ri[r.Region]}|{ci[r.Commodity]}"
+        s = serie.setdefault(chave, {"u": "", "d": {}})
+        if r.Category != list(CATEGORIAS)[-1] and r.Units:
+            s["u"] = r.Units
+        s["d"].setdefault(str(r.Year), {})[CATEGORIAS[r.Category]] = round(float(r.Value), 2)
+    return {"geos": geos, "regs": regs, "coms": coms, "series": serie, "ano": ano,
+            "moeda": (df["Currency"].mode().iat[0] if not df.empty else "USD"),
+            "padrao": {"geo": PADRAO_PAIS, "com": PADRAO_CULTURA}}
+
+
+# -----------------------------------------------------------------------------
+# 2) HTML da aba
+# -----------------------------------------------------------------------------
+CSS = """
+<style>
+#custos-margens .cm-filtros{display:flex;flex-wrap:wrap;gap:14px;margin-bottom:20px;align-items:flex-end}
+#custos-margens .cm-filtros label{display:flex;flex-direction:column;font-size:11px;font-weight:700;color:#555;text-transform:uppercase;gap:5px}
+#custos-margens select{padding:8px 10px;border:1px solid #ccc;border-radius:4px;font-size:13px;min-width:190px}
+#custos-margens .cm-kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:14px;margin-bottom:22px}
+#custos-margens .cm-kpi{border:1px solid #e0e0e0;border-top:4px solid #CC0000;border-radius:6px;padding:14px}
+#custos-margens .cm-kpi span{display:block;font-size:10.5px;color:#777;text-transform:uppercase;font-weight:700;letter-spacing:.4px}
+#custos-margens .cm-kpi strong{display:block;font-size:24px;color:#111;margin:6px 0 2px}
+#custos-margens .cm-kpi small{font-size:12px;font-weight:700}
+#custos-margens .cm-up{color:#2e7d32}#custos-margens .cm-down{color:#c62828}#custos-margens .cm-flat{color:#7f6000}
+#custos-margens .cm-grid{display:grid;grid-template-columns:3fr 2fr;gap:22px;margin-bottom:26px}
+@media(max-width:1000px){#custos-margens .cm-grid{grid-template-columns:1fr}}
+#custos-margens .cm-box{border:1px solid #e0e0e0;border-radius:6px;padding:16px;overflow-x:auto}
+#custos-margens .cm-box h3{margin:0 0 12px;font-size:13px;text-transform:uppercase;color:#333}
+#custos-margens table{width:100%;border-collapse:collapse;font-size:12.5px}
+#custos-margens th{background:#111;color:#fff;padding:7px 8px;text-align:right;font-size:11px;text-transform:uppercase}
+#custos-margens th:first-child,#custos-margens td:first-child{text-align:left}
+#custos-margens td{padding:6px 8px;border-bottom:1px solid #eee;text-align:right}
+#custos-margens tr.cm-atual td{background:#fff4f4;font-weight:700}
+#custos-margens .cm-proj{color:#888;font-style:italic}
+#custos-margens .cm-legenda{display:flex;gap:16px;font-size:11px;color:#555;margin-top:6px;flex-wrap:wrap}
+#custos-margens .cm-legenda i{display:inline-block;width:12px;height:12px;border-radius:2px;margin-right:5px;vertical-align:middle}
+#custos-margens .cm-fonte{font-size:11px;color:#888;font-style:italic;margin-top:10px}
+#custos-margens .cm-bar{display:inline-block;height:10px;border-radius:5px;vertical-align:middle;margin-right:6px}
+</style>
+"""
+
+JS = r"""
+<script>
+(function(){
+const D = window.CM_DADOS; if(!D) return;
+const $ = id => document.getElementById(id);
+const fmt = (v,d=0) => v==null||isNaN(v) ? "—" : v.toLocaleString("pt-BR",{minimumFractionDigits:d,maximumFractionDigits:d});
+const chaves = Object.keys(D.series).map(k => k.split("|").map(Number));
+function opcoes(sel, lista, atual){ sel.innerHTML = lista.map(([i,n]) => `<option value="${i}">${n}</option>`).join("");
+  if(atual!=null && lista.some(([i])=>i==atual)) sel.value = atual; }
+function uniq(arr){ return [...new Set(arr)]; }
+function atualizaFiltros(){
+  const g = +$("cm-geo").value, c = +$("cm-com").value;
+  const regs = uniq(chaves.filter(k=>k[0]==g && k[2]==c).map(k=>k[1]));
+  const reg0 = regs.find(r=>D.regs[r]==="Total") ?? regs[0];
+  opcoes($("cm-reg"), regs.map(r=>[r,D.regs[r]]), $("cm-reg").dataset.keep ? +$("cm-reg").value : reg0);
+  $("cm-reg").dataset.keep = "";
+  desenha();
+}
+function atualizaCulturas(){
+  const g = +$("cm-geo").value;
+  const coms = uniq(chaves.filter(k=>k[0]==g).map(k=>k[2]));
+  const atual = $("cm-com").value==null || $("cm-com").value==="" ? -1 : +$("cm-com").value;
+  const pad = D.coms.indexOf(D.padrao.com);
+  opcoes($("cm-com"), coms.map(c=>[c,D.coms[c]]), coms.includes(atual)?atual:(coms.includes(pad)?pad:coms[0]));
+  atualizaFiltros();
+}
+function serieAtual(){ return D.series[`${$("cm-geo").value}|${$("cm-reg").value}|${$("cm-com").value}`]; }
+function kpi(rot, val, delta, unid, dec, pp){
+  let cls="cm-flat", seta="▬"; if(delta!=null && !isNaN(delta)){ if(delta>0.05){cls="cm-up";seta="▲"} else if(delta<-0.05){cls="cm-down";seta="▼"} }
+  const inv = rot.startsWith("Custo"); if(inv && cls!=="cm-flat") cls = cls==="cm-up"?"cm-down":"cm-up";
+  const dtxt = delta==null||isNaN(delta) ? "sem ano anterior" : `${seta} ${delta>0?"+":""}${fmt(delta,1)}${pp?" p.p.":"%"} vs ${D.ano-1}`;
+  return `<div class="cm-kpi"><span>${rot} ${D.ano}</span><strong>${fmt(val,dec)}${unid}</strong><small class="${cls}">${dtxt}</small></div>`;
+}
+function grafico(s){
+  const anos = Object.keys(s.d).map(Number).sort((a,b)=>a-b); if(!anos.length) return "<p>Sem dados.</p>";
+  const W=640,H=280,P={l:58,r:46,t:14,b:30}, iw=W-P.l-P.r, ih=H-P.t-P.b;
+  const vals = anos.flatMap(a=>[s.d[a].GR,s.d[a].TC]).filter(v=>v!=null);
+  const vmax = Math.max(...vals,1)*1.1;
+  const mg = anos.map(a=>s.d[a].MG).filter(v=>v!=null);
+  const mmin = Math.min(0,...mg)-5, mmax = Math.max(10,...mg)+5;
+  const bw = iw/anos.length, y=v=>P.t+ih-(v/vmax)*ih, ym=v=>P.t+ih-((v-mmin)/(mmax-mmin))*ih;
+  let o = `<svg viewBox="0 0 ${W} ${H}" width="100%" role="img" aria-label="Receita, custo e margem por ano">`;
+  for(let i=0;i<=4;i++){ const v=vmax*i/4, yy=y(v); o+=`<line x1="${P.l}" x2="${W-P.r}" y1="${yy}" y2="${yy}" stroke="#eee"/><text x="${P.l-6}" y="${yy+4}" font-size="10" text-anchor="end" fill="#777">${fmt(v)}</text>`;
+    const m=mmin+(mmax-mmin)*i/4; o+=`<text x="${W-P.r+6}" y="${P.t+ih-ih*i/4+4}" font-size="10" fill="#CC0000">${fmt(m)}%</text>`; }
+  anos.forEach((a,i)=>{ const x=P.l+i*bw, d=s.d[a], w=bw*0.34, proj=a>D.ano;
+    if(d.GR!=null) o+=`<rect x="${x+bw*0.14}" y="${y(d.GR)}" width="${w}" height="${P.t+ih-y(d.GR)}" fill="#4a4a4a" opacity="${proj?.45:1}"><title>${a} Receita: ${fmt(d.GR)}</title></rect>`;
+    if(d.TC!=null) o+=`<rect x="${x+bw*0.14+w}" y="${y(d.TC)}" width="${w}" height="${P.t+ih-y(d.TC)}" fill="#f0a500" opacity="${proj?.45:1}"><title>${a} Custo: ${fmt(d.TC)}</title></rect>`;
+    o+=`<text x="${x+bw/2}" y="${H-10}" font-size="10" text-anchor="middle" fill="${a===D.ano?"#CC0000":"#555"}" font-weight="${a===D.ano?700:400}">${a}</text>`; });
+  const pts = anos.map((a,i)=>s.d[a].MG!=null?`${P.l+i*bw+bw/2},${ym(s.d[a].MG)}`:null).filter(Boolean);
+  o+=`<polyline points="${pts.join(" ")}" fill="none" stroke="#CC0000" stroke-width="2.5"/>`;
+  anos.forEach((a,i)=>{ if(s.d[a].MG!=null) o+=`<circle cx="${P.l+i*bw+bw/2}" cy="${ym(s.d[a].MG)}" r="3.5" fill="#CC0000"><title>${a} Margem: ${fmt(s.d[a].MG,1)}%</title></circle>`; });
+  return o+"</svg>";
+}
+function ranking(){
+  const c = +$("cm-com").value, linhas=[];
+  for(const [k,s] of Object.entries(D.series)){ const [g,r,cc]=k.split("|").map(Number);
+    if(cc!==c || D.regs[r]!=="Total") continue; const d=s.d[D.ano]; if(!d||d.MG==null) continue;
+    const ant=s.d[D.ano-1]; linhas.push({n:D.geos[g], m:d.MG, dl: ant&&ant.MG!=null? d.MG-ant.MG : null}); }
+  linhas.sort((a,b)=>b.m-a.m);
+  if(!linhas.length) return "<p>Sem dados consolidados (região Total) para esta cultura.</p>";
+  const max = Math.max(...linhas.map(l=>Math.abs(l.m)),1);
+  return `<table><thead><tr><th>País</th><th>Margem ${D.ano}</th><th>Δ vs ${D.ano-1}</th></tr></thead><tbody>`+
+    linhas.map(l=>`<tr><td>${l.n}</td><td><span class="cm-bar" style="width:${Math.round(Math.abs(l.m)/max*70)}px;background:${l.m>=0?"#70ad47":"#c00000"}"></span>${fmt(l.m,1)}%</td><td class="${l.dl==null?"":l.dl>=0?"cm-up":"cm-down"}">${l.dl==null?"—":(l.dl>0?"+":"")+fmt(l.dl,1)+" p.p."}</td></tr>`).join("")+"</tbody></table>";
+}
+function desenha(){
+  const s = serieAtual(); if(!s){ $("cm-kpis").innerHTML="<p>Sem dados para esta combinação.</p>"; return; }
+  const a=s.d[D.ano]||{}, b=s.d[D.ano-1]||{}, u=s.u?` <small style="font-size:11px;color:#888">${s.u}</small>`:"";
+  const pct=(x,y)=>x!=null&&y?(x/y-1)*100:null;
+  $("cm-kpis").innerHTML = kpi("Receita bruta",a.GR,pct(a.GR,b.GR),u,0) + kpi("Custo total",a.TC,pct(a.TC,b.TC),u,0)
+    + kpi("Resultado (receita − custo)",a.RL,pct(a.RL,b.RL),u,0) + kpi("Margem",a.MG,(a.MG!=null&&b.MG!=null)?a.MG-b.MG:null,"%",1,true);
+  $("cm-grafico").innerHTML = grafico(s);
+  const anos = Object.keys(s.d).map(Number).sort((x,y)=>x-y);
+  $("cm-tabela").innerHTML = `<table><thead><tr><th>Ano</th><th>Receita</th><th>Custo</th><th>Resultado</th><th>Margem</th></tr></thead><tbody>`+
+    anos.map(y=>{const d=s.d[y]; return `<tr class="${y===D.ano?"cm-atual":""}"><td>${y}${y>D.ano?' <span class="cm-proj">(proj.)</span>':""}</td><td>${fmt(d.GR)}</td><td>${fmt(d.TC)}</td><td>${fmt(d.RL)}</td><td>${fmt(d.MG,1)}%</td></tr>`}).join("")+"</tbody></table>";
+  $("cm-ranking-titulo").textContent = `Ranking de margem ${D.ano} — ${D.coms[+$("cm-com").value]} (país total)`;
+  $("cm-ranking").innerHTML = ranking();
+}
+opcoes($("cm-geo"), D.geos.map((n,i)=>[i,n]), Math.max(0,D.geos.indexOf(D.padrao.geo)));
+$("cm-geo").addEventListener("change", atualizaCulturas);
+$("cm-com").addEventListener("change", atualizaFiltros);
+$("cm-reg").addEventListener("change", desenha);
+atualizaCulturas();
+})();
+</script>
+"""
+
+
+def bloco_html(dados, origem, data_base):
+    if not dados or not dados["series"]:
+        corpo = ('<div class="stale-data-banner">Dados de Custos & Margens indisponíveis nesta execução '
+                 '(S&P não respondeu e não há cópia salva).</div>')
+        script = ""
+    else:
+        corpo = f'''
+<div class="cm-filtros">
+  <label>País<select id="cm-geo"></select></label>
+  <label>Cultura<select id="cm-com"></select></label>
+  <label>Região<select id="cm-reg"></select></label>
+</div>
+<div class="cm-kpis" id="cm-kpis" aria-live="polite"></div>
+<div class="cm-grid">
+  <div class="cm-box"><h3>Receita × Custo por hectare e margem (%)</h3><div id="cm-grafico"></div>
+    <div class="cm-legenda"><span><i style="background:#4a4a4a"></i>Receita bruta</span><span><i style="background:#f0a500"></i>Custo total</span><span><i style="background:#CC0000;height:3px"></i>Margem % (eixo direito)</span><span>Barras claras = projeção</span></div></div>
+  <div class="cm-box"><h3>Série anual</h3><div id="cm-tabela"></div></div>
+</div>
+<div class="cm-box"><h3 id="cm-ranking-titulo">Ranking de margem</h3><div id="cm-ranking"></div></div>
+<p class="cm-fonte">Fonte: {origem} — Costs and Margins › Production economics (Crops), valores em {dados["moeda"]} por área.
+Margem = (Receita − Custo total) / Receita. Base de {data_base:%d/%m/%Y}.</p>'''
+        script = ("<script>window.CM_DADOS=" + json.dumps(dados, ensure_ascii=False, separators=(",", ":"))
+                  + ";</script>" + JS)
+    secao = (f'<div id="custos-margens" class="tab-content">\n'
+             f'<h2 class="country-title" data-pt="🌐 Custos & Margens do Produtor" '
+             f'data-en="🌐 Farm Costs & Margins">🌐 Custos & Margens do Produtor</h2>\n{corpo}\n</div>')
+    return secao, CSS + script
+
+
+def injetar(html, secao, extras):
+    """Coloca o botão (no fim das abas), a seção e o CSS/JS no index.html. Pode rodar várias vezes."""
+    import re
+    html = re.sub(re.escape(INICIO_MARCA) + r".*?" + re.escape(FIM_MARCA), "", html, flags=re.S)
+    botao = (f'{INICIO_MARCA}<button class="tab-btn" onclick="switchTab(event, \'custos-margens\')" '
+             f'data-pt="🌐 Custos & Margens" data-en="🌐 Costs & Margins">🌐 Custos & Margens</button>{FIM_MARCA}')
+    botoes = list(re.finditer(r'<button class="tab-btn[^"]*"[^>]*>.*?</button>', html, flags=re.S))
+    if not botoes:
+        raise RuntimeError("Não encontrei as abas (tab-btn) no index.html.")
+    fim = botoes[-1].end()
+    html = html[:fim] + "\n" + botao + html[fim:]
+    secao = f"{INICIO_MARCA}{secao}{FIM_MARCA}\n"
+    ancora = '<div class="footer"'
+    pos = html.find(ancora)
+    if pos == -1:
+        raise RuntimeError("Não encontrei o rodapé (div.footer) no index.html.")
+    # a seção fica dentro do content-wrapper: logo antes do </div> que fecha o wrapper
+    corte = html.rfind("</div>", 0, pos)
+    html = html[:corte] + secao + html[corte:]
+    html = html.replace("</body>", f"{INICIO_MARCA}{extras}{FIM_MARCA}\n</body>", 1)
+    return html
+
+
+def main():
+    print("💹 Custos & Margens (S&P Global)...")
+    if not INDEX_HTML.exists():
+        print("   ❌ index.html não existe. Rode antes o gerador_dashboard_early_signals.py.")
+        return 1
+    df, origem, data_base = obter_dados()
+    dados = preparar(df) if df is not None else None
+    if dados:
+        print(f"   {len(dados['geos'])} países | {len(dados['coms'])} culturas | {len(dados['series'])} séries")
+    secao, extras = bloco_html(dados, origem, data_base)
+    html = injetar(INDEX_HTML.read_text(encoding="utf-8"), secao, extras)
+    INDEX_HTML.write_text(html, encoding="utf-8")
+    print(f"   ✅ Aba 'Custos & Margens' inserida no index.html ({INDEX_HTML.stat().st_size:,} bytes)")
+    return 0
+
+
+if __name__ == "__main__":
+    sys.exit(main())
