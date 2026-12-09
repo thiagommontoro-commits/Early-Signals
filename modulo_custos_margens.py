@@ -2,6 +2,13 @@
 """
 modulo_custos_margens.py  —  Aba "Custos & Margens" do Early Signals (S&P Global)
 ================================================================================
+VERSÃO 3 — virada de ano segura:
+  • O "ano de referência" (KPIs, ranking e comparação com o ano anterior) deixa de ser
+    o ano do calendário: passa a ser o ANO MAIS RECENTE COM DADOS, até o ano atual.
+    Ex.: em jan/2027, se a S&P ainda não publicou 2027, a aba mostra 2026 vs 2025
+    (em vez de ficar vazia). Quando 2027 entrar na base, passa sozinha para 2027 vs 2026.
+  • Para fixar manualmente: variável de ambiente CM_ANO_REFERENCIA=2026 (no .yml ou no .env).
+  • A janela de anos exibidos acompanha o ano de referência.
 VERSÃO 2 — adaptada ao novo sp_global_agriculture.py:
   • Métricas: Receita bruta, Custos operacionais (Variable expenses da S&P),
     Margem bruta (Revenue less variable expenses) e Margem bruta %.
@@ -39,6 +46,9 @@ ANOS_DEPOIS = 5         # anos de projeção exibidos depois do ano atual
 PADRAO_PAIS = "Brazil"
 PADRAO_CULTURA = "Soybeans"
 PADRAO_REGIAO = {"Brazil": "Mato Grosso", "Argentina": "Buenos Aires", "United States": "Iowa"}
+# v3: ano de referência = ano mais recente (até o ano atual) em que pelo menos esta fração
+# das séries tem margem calculada. Evita escolher um ano com poucos estados preenchidos.
+COBERTURA_MINIMA_ANO = 0.5
 
 # Nome da categoria no novo script -> código curto usado no HTML.
 # (aceita também o nome original da S&P, caso a base venha sem o renome)
@@ -115,9 +125,36 @@ def _ano(v):
     return int(m.group(0)) if m else None
 
 
+def _ano_referencia(df):
+    """
+    v3: ano usado nos KPIs, no ranking e na comparação "vs ano anterior".
+    1) CM_ANO_REFERENCIA (se definida) manda.
+    2) Senão: ano mais recente <= ano atual em que >= COBERTURA_MINIMA_ANO das séries
+       (país|região|cultura) têm Gross revenue.
+    3) Se nada atender, usa o ano atual (comportamento antigo).
+    """
+    hoje = datetime.date.today().year
+    fixo = str(os.environ.get("CM_ANO_REFERENCIA", "")).strip()
+    if fixo.isdigit():
+        print(f"   📌 Ano de referência fixado por CM_ANO_REFERENCIA: {fixo}")
+        return int(fixo)
+    receita = df[(df["Cod"] == "GR") & (df["Year"] <= hoje)]
+    if receita.empty:
+        return hoje
+    chaves = ["Geography", "Region", "Commodity"]
+    total = receita[chaves].drop_duplicates().shape[0]
+    por_ano = receita.groupby("Year")[chaves].apply(lambda x: x.drop_duplicates().shape[0])
+    for ano in sorted(por_ano.index, reverse=True):
+        if total and por_ano[ano] / total >= COBERTURA_MINIMA_ANO:
+            if ano != hoje:
+                print(f"   📅 {hoje} ainda sem dados suficientes na S&P — usando {ano} como ano de referência "
+                      f"({por_ano[ano]}/{total} séries).")
+            return int(ano)
+    return hoje
+
+
 def preparar(df):
     """Reduz para o que a aba usa e codifica em listas compactas para o HTML."""
-    ano = datetime.date.today().year
     df = df.copy()
     print(f"   🔎 Diagnóstico: {len(df)} linhas | Year ex.: {df['Year'].dropna().astype(str).unique()[:5].tolist()}")
     print(f"   🔎 Category: {df['Category'].dropna().astype(str).unique()[:8].tolist()}")
@@ -125,15 +162,18 @@ def preparar(df):
     df["Value"] = pd.to_numeric(df["Value"], errors="coerce")
     df = df.dropna(subset=["Year", "Value"])
     df["Year"] = df["Year"].astype(int)
-    df = df[(df["Year"] >= ano - ANOS_ANTES) & (df["Year"] <= ano + ANOS_DEPOIS)]
     norm = {k.strip().lower(): v for k, v in CATEGORIAS.items()}
     df["Cod"] = df["Category"].astype(str).str.strip().str.lower().map(norm)
     df = df.dropna(subset=["Cod"])
+    for c in ("Geography", "Commodity"):
+        df[c] = df[c].fillna("").astype(str)
+    df["Region"] = df["Region"].fillna("").astype(str).str.strip().replace("", "Total")
+    ano = _ano_referencia(df)
+    df = df[(df["Year"] >= ano - ANOS_ANTES) & (df["Year"] <= ano + ANOS_DEPOIS)]
     print(f"   🔎 Após filtros (anos {ano - ANOS_ANTES}-{ano + ANOS_DEPOIS} e categorias): {len(df)} linhas")
     if df.empty:
         return None
-    df["Region"] = df["Region"].fillna("").astype(str).str.strip().replace("", "Total")
-    for c in ("Geography", "Commodity", "Units", "Currency"):
+    for c in ("Units", "Currency"):
         df[c] = df[c].fillna("").astype(str)
 
     geos = sorted(df["Geography"].unique())
@@ -152,6 +192,7 @@ def preparar(df):
         for d in s["d"].values():
             if "MG" not in d and d.get("GM") is not None and d.get("GR"):
                 d["MG"] = round(d["GM"] / d["GR"] * 100, 2)
+    print(f"   📅 Ano de referência da aba: {ano} (comparação com {ano - 1})")
     return {"geos": geos, "regs": regs, "coms": coms, "series": serie, "ano": ano,
             "moeda": (df["Currency"].mode().iat[0] if df["Currency"].str.len().gt(0).any() else "USD"),
             "padrao": {"geo": PADRAO_PAIS, "com": PADRAO_CULTURA, "reg": PADRAO_REGIAO}}
@@ -332,7 +373,7 @@ def injetar(html, secao, extras):
 
 
 def main():
-    print("💹 Custos & Margens (S&P Global) — v2 (margem bruta, estados abertos)...")
+    print("💹 Custos & Margens (S&P Global) — v3 (margem bruta, estados abertos, ano de referência automático)...")
     if not INDEX_HTML.exists():
         print("   ❌ index.html não existe. Rode antes o gerador_dashboard_early_signals.py.")
         return 1
