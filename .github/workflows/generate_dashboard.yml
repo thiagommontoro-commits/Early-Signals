@@ -7,13 +7,14 @@ on:
     branches:
       - main
       - master
-    # Não roda de novo quando só o cache/dados/index mudaram (economiza cota do Gemini)
+    # Não roda de novo quando só os arquivos gerados mudaram (economiza cota do Gemini)
     paths-ignore:
       - 'index.html'
       - 'dados_paises.json'
       - 'cache_*.json'
       - 'debug_ia/**'
       - 'data/custos_margens_latest.csv'
+      - 'dados_precos/**'
   # Permite rodar manualmente pela interface do GitHub
   workflow_dispatch:
     inputs:
@@ -106,6 +107,37 @@ jobs:
       - name: 3b. Instalar navegador do Playwright (para dados de safra da CONAB)
         run: python -m playwright install --with-deps chromium
 
+      # Preços agro (Chicago/ICE + CEPEA + câmbio) -> dados_precos/Precos_Agro.xlsx
+      # Substitui a planilha manual da aba Commodities. Se Chicago (Yahoo) falhar,
+      # restaura o Precos_Agro.xlsx da execução anterior (salvo no repositório).
+      - name: 3c. Preços agro automáticos (precos_agro.py)
+        continue-on-error: true
+        env:
+          PYTHONUNBUFFERED: "1"
+        run: |
+          mkdir -p dados_precos
+          [ -e dados_precos/Precos_Agro.xlsx ] && cp dados_precos/Precos_Agro.xlsx /tmp/Precos_Agro_anterior.xlsx || true
+          python precos_agro.py --desde 2016-01 || echo "⚠ precos_agro.py terminou com erro"
+          python - <<'PY'
+          import shutil
+          from pathlib import Path
+          import openpyxl
+          novo, ant = Path("dados_precos/Precos_Agro.xlsx"), Path("/tmp/Precos_Agro_anterior.xlsx")
+          ok = False
+          if novo.exists():
+              try:
+                  ok = "Chicago_Mensal" in openpyxl.load_workbook(novo, read_only=True).sheetnames
+              except Exception:
+                  ok = False
+          if ok:
+              print("✅ Precos_Agro.xlsx novo com Chicago_Mensal.")
+          elif ant.exists():
+              shutil.copy2(ant, novo)
+              print("↩ Precos_Agro.xlsx novo sem Chicago_Mensal -> mantida a versão anterior.")
+          else:
+              print("⚠ Sem Precos_Agro.xlsx válido (aba Commodities ficará sem dados).")
+          PY
+
       - name: 4. Gerar o arquivo index.html
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
@@ -129,22 +161,21 @@ jobs:
 
       # Salva MESMO se o passo 4 falhar, para não perder o cache já gerado.
       # Sem conflito: guarda os arquivos gerados, pega a versão mais nova do repositório
-      # (preservando qualquer alteração feita por você durante a execução) e grava por cima
-      # apenas os arquivos gerados. Tenta até 3 vezes.
+      # e grava por cima apenas os arquivos gerados. Tenta até 3 vezes.
       - name: 5. Salvar index.html, dados e cache no repositório
         if: always()
         run: |
           git config --global user.name 'github-actions[bot]'
           git config --global user.email 'github-actions[bot]@users.noreply.github.com'
-          mkdir -p /tmp/gerados/data
-          for f in index.html dados_paises.json cache_*.json data/custos_margens_latest.csv; do
+          mkdir -p /tmp/gerados/data /tmp/gerados/dados_precos
+          for f in index.html dados_paises.json cache_*.json data/custos_margens_latest.csv dados_precos/Precos_Agro.xlsx; do
             [ -e "$f" ] && cp "$f" "/tmp/gerados/$f"
           done
           for tentativa in 1 2 3; do
             git fetch origin "${GITHUB_REF_NAME}"
             git reset --hard "origin/${GITHUB_REF_NAME}"
             cp -r /tmp/gerados/. .
-            for f in index.html dados_paises.json cache_*.json data/custos_margens_latest.csv; do
+            for f in index.html dados_paises.json cache_*.json data/custos_margens_latest.csv dados_precos/Precos_Agro.xlsx; do
               [ -e "$f" ] && git add -f "$f"
             done
             if git diff --staged --quiet; then
